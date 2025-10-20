@@ -1,0 +1,9 @@
+owner = FRC
+controller = FRC
+add_core = FRC
+add_core = NGF
+add_core = LRG
+#add_core = GER
+trade_goods = cattle
+life_rating = 38
+

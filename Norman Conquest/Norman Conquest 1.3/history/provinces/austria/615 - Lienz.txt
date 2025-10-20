@@ -1,0 +1,8 @@
+owner = BAV
+controller = BAV
+add_core = BAV
+add_core = NGF
+add_core = SMA
+trade_goods = timber
+life_rating = 38
+

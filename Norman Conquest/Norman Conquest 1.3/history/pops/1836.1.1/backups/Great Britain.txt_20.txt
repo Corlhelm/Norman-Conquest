@@ -1,0 +1,3880 @@
+#Tayside-Highlands Region : 864000
+#Aberdeen (172000/43000 POPS)
+266 = {
+    farmers = {
+        culture = scottish
+        religion = orthodox
+        size = 2530
+    }
+
+    aristocrats = {
+        culture = scottish
+        religion = orthodox
+        size = 126
+    }
+
+    officers = {
+        culture = scottish
+        religion = orthodox
+        size = 632
+    }
+
+    soldiers = {
+        culture = scottish
+        religion = orthodox
+        size = 1391
+    }
+
+    artisans = {
+        culture = scottish
+        religion = orthodox
+        size = 10626
+    }
+
+    labourers = {
+        culture = scottish
+        religion = orthodox
+        size = 39215
+    }
+}
+#Inverness (328000/82000 POPS)
+267 = {
+    aristocrats = {
+        culture = scottish
+        religion = orthodox
+        size = 253
+    }
+
+    clergymen = {
+        culture = scottish
+        religion = orthodox
+        size = 630
+    }
+
+    craftsmen = {
+        culture = scottish
+        religion = orthodox
+        size = 5300
+    }
+
+    soldiers = {
+        culture = scottish
+        religion = orthodox
+        size = 2530
+    }
+
+    artisans = {
+        culture = scottish
+        religion = orthodox
+        size = 5060
+    }
+
+    farmers = {
+        culture = scottish
+        religion = orthodox
+        size = 95570
+    }
+}
+#Dundee (364000/91000 POPS)
+268 = {
+    aristocrats = {
+        culture = scottish
+        religion = orthodox
+        size = 379
+    }
+
+    bureaucrats = {
+        culture = scottish
+        religion = orthodox
+        size = 3162
+    }
+
+    artisans = {
+        culture = scottish
+        religion = orthodox
+        size = 10120
+    }
+
+    soldiers = {
+        culture = scottish
+        religion = orthodox
+        size = 2530
+    }
+
+    farmers = {
+        culture = scottish
+        religion = orthodox
+        size = 98923
+    }
+}
+#Strathclyde-Lothian Region : 1632000
+#Edinburgh (480000/120000 POPS)
+269 = {
+    aristocrats = {
+        culture = scottish
+        religion = orthodox
+        size = 632
+    }
+
+    officers = {
+        culture = scottish
+        religion = orthodox
+        size = 1391
+    }
+
+    clergymen = {
+        culture = scottish
+        religion = orthodox
+        size = 948
+    }
+
+    capitalists = {
+        culture = scottish
+        religion = orthodox
+        size = 695
+    }
+
+    bureaucrats = {
+        culture = scottish
+        religion = orthodox
+        size = 6957
+    }
+
+    clerks = {
+        culture = scottish
+        religion = orthodox
+        size = 506
+    }
+
+    craftsmen = {
+        culture = scottish
+        religion = orthodox
+        size = 5363
+    }
+
+    artisans = {
+        culture = scottish
+        religion = orthodox
+        size = 12650
+    }
+
+    artisans = {
+        culture = scottish
+        religion = orthodox
+        size = 7590
+    }
+
+    soldiers = {
+        culture = scottish
+        religion = orthodox
+        size = 2530
+    }
+
+    farmers = {
+        culture = scottish
+        religion = orthodox
+        size = 72326
+    }
+
+    clergymen = {
+        culture = scottish
+        religion = orthodox
+        size = 252
+    }
+
+    craftsmen = {
+        culture = scottish
+        religion = orthodox
+        size = 2010
+    }
+
+    artisans = {
+        culture = scottish
+        religion = orthodox
+        size = 6325
+    }
+
+    farmers = {
+        culture = scottish
+        religion = orthodox
+        size = 33396
+    }
+
+    craftsmen = {
+        culture = scandinavian
+        religion = orthodox
+        size = 106
+    }
+
+    artisans = {
+        culture = scandinavian
+        religion = orthodox
+        size = 1000
+    }
+}
+#Stirling (364000/91000 POPS)
+270 = {
+    aristocrats = {
+        culture = scottish
+        religion = orthodox
+        size = 253
+    }
+
+    clergymen = {
+        culture = scottish
+        religion = orthodox
+        size = 506
+    }
+
+    artisans = {
+        culture = scottish
+        religion = orthodox
+        size = 8222
+    }
+
+    soldiers = {
+        culture = scottish
+        religion = orthodox
+        size = 1391
+    }
+
+    farmers = {
+        culture = scottish
+        religion = orthodox
+        size = 100061
+    }
+
+    farmers = {
+        culture = scottish
+        religion = orthodox
+        size = 5060
+    }
+}
+#Glasgow (620000/155000 POPS)
+271 = {
+    aristocrats = {
+        culture = scottish
+        religion = orthodox
+        size = 632
+    }
+
+    clergymen = {
+        culture = scottish
+        religion = orthodox
+        size = 1264
+    }
+
+    clerks = {
+        culture = scottish
+        religion = orthodox
+        size = 1074
+    }
+
+    craftsmen = {
+        culture = scottish
+        religion = orthodox
+        size = 18101
+    }
+
+    artisans = {
+        culture = scottish
+        religion = orthodox
+        size = 12650
+    }
+
+    artisans = {
+        culture = scottish
+        religion = orthodox
+        size = 12650
+    }
+
+    soldiers = {
+        culture = scottish
+        religion = orthodox
+        size = 5060
+    }
+
+    farmers = {
+        culture = scottish
+        religion = orthodox
+        size = 110876
+    }
+
+    clergymen = {
+        culture = scottish
+        religion = orthodox
+        size = 252
+    }
+
+    farmers = {
+        culture = scottish
+        religion = orthodox
+        size = 6198
+    }
+
+    craftsmen = {
+        culture = scandinavian
+        religion = orthodox
+        size = 10600
+    }
+
+    artisans = {
+        culture = scandinavian
+        religion = orthodox
+        size = 10000
+    }
+
+    artisans = {
+        culture = scandinavian
+        religion = orthodox
+        size = 2000
+    }
+}
+#Dumfries (168000/42000 POPS)
+272 = {
+    aristocrats = {
+        culture = scottish
+        religion = orthodox
+        size = 126
+    }
+
+    clergymen = {
+        culture = scottish
+        religion = orthodox
+        size = 252
+    }
+
+    artisans = {
+        culture = scottish
+        religion = orthodox
+        size = 5060
+    }
+
+    farmers = {
+        culture = scottish
+        religion = orthodox
+        size = 42757
+    }
+
+    farmers = {
+        culture = scottish
+        religion = orthodox
+        size = 6325
+    }
+}
+# Wales Region : 970000
+#Cardiff (380000/95000 POPS)
+273 = {
+    aristocrats = {
+        culture = welsh
+        religion = orthodox
+        size = 500
+    }
+
+    capitalists = {
+        culture = welsh
+        religion = orthodox
+        size = 100
+    }
+
+    bureaucrats = {
+        culture = welsh
+        religion = orthodox
+        size = 3125
+    }
+
+    officers = {
+        culture = welsh
+        religion = orthodox
+        size = 350
+    }
+
+    clergymen = {
+        culture = welsh
+        religion = orthodox
+        size = 375
+    }
+
+    clerks = {
+        culture = welsh
+        religion = orthodox
+        size = 250
+    }
+
+    craftsmen = {
+        culture = welsh
+        religion = orthodox
+        size = 2686
+    }
+
+    artisans = {
+        culture = welsh
+        religion = orthodox
+        size = 3300
+    }
+
+    soldiers = {
+        culture = welsh
+        religion = orthodox
+        size = 100
+    }
+
+    labourers = {
+        culture = welsh
+        religion = orthodox
+        size = 84000
+    }
+}
+#Cardigan (168000/42000 POPS)
+274 = {
+    aristocrats = {
+        culture = welsh
+        religion = orthodox
+        size = 250
+    }
+
+    clergymen = {
+        culture = welsh
+        religion = orthodox
+        size = 125
+    }
+
+    soldiers = {
+        culture = welsh
+        religion = orthodox
+        size = 100
+    }
+
+    artisans = {
+        culture = welsh
+        religion = orthodox
+        size = 2000
+    }
+
+    farmers = {
+        culture = welsh
+        religion = orthodox
+        size = 38625
+    }
+}
+#Llandrindod (182000/45500 POPS)
+275 = {
+    aristocrats = {
+        culture = welsh
+        religion = orthodox
+        size = 250
+    }
+
+    clergymen = {
+        culture = welsh
+        religion = orthodox
+        size = 250
+    }
+
+    soldiers = {
+        culture = welsh
+        religion = orthodox
+        size = 500
+    }
+
+    artisans = {
+        culture = welsh
+        religion = orthodox
+        size = 2250
+    }
+
+    farmers = {
+        culture = welsh
+        religion = orthodox
+        size = 42250
+    }
+}
+#Holyhead (240000/60000 POPS)
+276 = {
+    aristocrats = {
+        culture = welsh
+        religion = orthodox
+        size = 250
+    }
+
+    clergymen = {
+        culture = welsh
+        religion = orthodox
+        size = 250
+    }
+
+    soldiers = {
+        culture = welsh
+        religion = orthodox
+        size = 750
+    }
+
+    clerks = {
+        culture = welsh
+        religion = orthodox
+        size = 150
+    }
+
+    craftsmen = {
+        culture = welsh
+        religion = orthodox
+        size = 2158
+    }
+
+    artisans = {
+        culture = welsh
+        religion = orthodox
+        size = 3100
+    }
+
+    farmers = {
+        culture = welsh
+        religion = orthodox
+        size = 51500
+    }
+}
+#Lancashire Region : 1896000
+#Liverpool (936000/234000 POPS)
+277 = {
+    aristocrats = {
+        culture = english
+        religion = orthodox
+        size = 1152
+    }
+
+    officers = {
+        culture = english
+        religion = orthodox
+        size = 523
+    }
+
+    bureaucrats = {
+        culture = english
+        religion = orthodox
+        size = 6023
+    }
+
+    clergymen = {
+        culture = english
+        religion = orthodox
+        size = 1152
+    }
+
+    capitalists = {
+        culture = english
+        religion = orthodox
+        size = 1308
+    }
+
+    clerks = {
+        culture = english
+        religion = orthodox
+        size = 1832
+    }
+
+    craftsmen = {
+        culture = english
+        religion = orthodox
+        size = 16573
+    }
+
+    artisans = {
+        culture = english
+        religion = orthodox
+        size = 10476
+    }
+
+    artisans = {
+        culture = english
+        religion = orthodox
+        size = 10476
+    }
+
+    artisans = {
+        culture = english
+        religion = orthodox
+        size = 2619
+    }
+
+    soldiers = {
+        culture = english
+        religion = orthodox
+        size = 3142
+    }
+
+    labourers = {
+        culture = english
+        religion = orthodox
+        size = 145458
+    }
+
+    clergymen = {
+        culture = english
+        religion = orthodox
+        size = 51
+    }
+
+    craftsmen = {
+        culture = english
+        religion = orthodox
+        size = 605
+    }
+
+    artisans = {
+        culture = english
+        religion = orthodox
+        size = 1571
+    }
+
+    labourers = {
+        culture = english
+        religion = orthodox
+        size = 6756
+    }
+
+    clergymen = {
+        culture = english
+        religion = orthodox
+        size = 130
+    }
+
+    craftsmen = {
+        culture = english
+        religion = orthodox
+        size = 1239
+    }
+
+    artisans = {
+        culture = english
+        religion = orthodox
+        size = 10476
+    }
+
+    artisans = {
+        culture = english
+        religion = orthodox
+        size = 3927
+    }
+
+    farmers = {
+        culture = english
+        religion = orthodox
+        size = 8250
+    }
+
+    aristocrats = {
+        culture = anglois
+        religion = orthodox
+        size = 33
+    }
+
+    officers = {
+        culture = anglois
+        religion = orthodox
+        size = 15
+    }
+
+    bureaucrats = {
+        culture = anglois
+        religion = orthodox
+        size = 173
+    }
+
+    clergymen = {
+        culture = anglois
+        religion = orthodox
+        size = 33
+    }
+
+    capitalists = {
+        culture = anglois
+        religion = orthodox
+        size = 38
+    }
+
+    clerks = {
+        culture = anglois
+        religion = orthodox
+        size = 53
+    }
+
+    craftsmen = {
+        culture = anglois
+        religion = orthodox
+        size = 475
+    }
+
+    artisans = {
+        culture = anglois
+        religion = orthodox
+        size = 300
+    }
+
+    artisans = {
+        culture = anglois
+        religion = orthodox
+        size = 300
+    }
+
+    artisans = {
+        culture = anglois
+        religion = orthodox
+        size = 75
+    }
+
+    soldiers = {
+        culture = anglois
+        religion = orthodox
+        size = 90
+    }
+
+    labourers = {
+        culture = anglois
+        religion = orthodox
+        size = 4166
+    }
+
+    clergymen = {
+        culture = anglois
+        religion = orthodox
+        size = 2
+    }
+
+    craftsmen = {
+        culture = anglois
+        religion = orthodox
+        size = 17
+    }
+
+    artisans = {
+        culture = anglois
+        religion = orthodox
+        size = 45
+    }
+
+    labourers = {
+        culture = anglois
+        religion = orthodox
+        size = 194
+    }
+
+    clergymen = {
+        culture = anglois
+        religion = orthodox
+        size = 4
+    }
+
+    craftsmen = {
+        culture = anglois
+        religion = orthodox
+        size = 35
+    }
+
+    artisans = {
+        culture = anglois
+        religion = orthodox
+        size = 300
+    }
+
+    artisans = {
+        culture = anglois
+        religion = orthodox
+        size = 113
+    }
+
+    farmers = {
+        culture = anglois
+        religion = orthodox
+        size = 236
+    }
+}
+#Manchester (744000/186000 POPS)
+278 = {
+    aristocrats = {
+        culture = english
+        religion = orthodox
+        size = 1571
+    }
+
+    clergymen = {
+        culture = english
+        religion = orthodox
+        size = 1152
+    }
+
+    clerks = {
+        culture = english
+        religion = orthodox
+        size = 1623
+    }
+
+    craftsmen = {
+        culture = english
+        religion = orthodox
+        size = 13533
+    }
+
+    artisans = {
+        culture = english
+        religion = orthodox
+        size = 10476
+    }
+
+    artisans = {
+        culture = english
+        religion = orthodox
+        size = 5342
+    }
+
+    soldiers = {
+        culture = english
+        religion = orthodox
+        size = 4190
+    }
+
+    labourers = {
+        culture = english
+        religion = orthodox
+        size = 131316
+    }
+
+    clergymen = {
+        culture = english
+        religion = orthodox
+        size = 78
+    }
+
+    clerks = {
+        culture = english
+        religion = orthodox
+        size = 51
+    }
+
+    craftsmen = {
+        culture = english
+        religion = orthodox
+        size = 272
+    }
+
+    labourers = {
+        culture = english
+        religion = orthodox
+        size = 8695
+    }
+
+    craftsmen = {
+        culture = english
+        religion = orthodox
+        size = 547
+    }
+
+    artisans = {
+        culture = english
+        religion = orthodox
+        size = 1047
+    }
+
+    labourers = {
+        culture = english
+        religion = orthodox
+        size = 2174
+    }
+
+    aristocrats = {
+        culture = anglois
+        religion = orthodox
+        size = 45
+    }
+
+    clergymen = {
+        culture = anglois
+        religion = orthodox
+        size = 33
+    }
+
+    clerks = {
+        culture = anglois
+        religion = orthodox
+        size = 47
+    }
+
+    craftsmen = {
+        culture = anglois
+        religion = orthodox
+        size = 388
+    }
+
+    artisans = {
+        culture = anglois
+        religion = orthodox
+        size = 300
+    }
+
+    artisans = {
+        culture = anglois
+        religion = orthodox
+        size = 153
+    }
+
+    soldiers = {
+        culture = anglois
+        religion = orthodox
+        size = 120
+    }
+
+    labourers = {
+        culture = anglois
+        religion = orthodox
+        size = 3761
+    }
+
+    clergymen = {
+        culture = anglois
+        religion = orthodox
+        size = 2
+    }
+
+    clerks = {
+        culture = anglois
+        religion = orthodox
+        size = 2
+    }
+
+    craftsmen = {
+        culture = anglois
+        religion = orthodox
+        size = 8
+    }
+
+    labourers = {
+        culture = anglois
+        religion = orthodox
+        size = 249
+    }
+
+    craftsmen = {
+        culture = anglois
+        religion = orthodox
+        size = 16
+    }
+
+    artisans = {
+        culture = anglois
+        religion = orthodox
+        size = 30
+    }
+
+    labourers = {
+        culture = anglois
+        religion = orthodox
+        size = 62
+    }
+}
+#Carlisle (216000/54000 POPS)
+279 = {
+    aristocrats = {
+        culture = english
+        religion = orthodox
+        size = 261
+    }
+
+    clergymen = {
+        culture = english
+        religion = orthodox
+        size = 261
+    }
+
+    artisans = {
+        culture = english
+        religion = orthodox
+        size = 4190
+    }
+
+    soldiers = {
+        culture = english
+        religion = orthodox
+        size = 523
+    }
+
+    farmers = {
+        culture = english
+        religion = orthodox
+        size = 48189
+    }
+
+    farmers = {
+        culture = english
+        religion = orthodox
+        size = 2095
+    }
+
+    artisans = {
+        culture = english
+        religion = orthodox
+        size = 785
+    }
+
+    farmers = {
+        culture = english
+        religion = orthodox
+        size = 261
+    }
+
+    aristocrats = {
+        culture = anglois
+        religion = orthodox
+        size = 8
+    }
+
+    clergymen = {
+        culture = anglois
+        religion = orthodox
+        size = 8
+    }
+
+    artisans = {
+        culture = anglois
+        religion = orthodox
+        size = 120
+    }
+
+    soldiers = {
+        culture = anglois
+        religion = orthodox
+        size = 15
+    }
+
+    farmers = {
+        culture = anglois
+        religion = orthodox
+        size = 1380
+    }
+
+    farmers = {
+        culture = anglois
+        religion = orthodox
+        size = 60
+    }
+
+    artisans = {
+        culture = anglois
+        religion = orthodox
+        size = 23
+    }
+
+    farmers = {
+        culture = anglois
+        religion = orthodox
+        size = 8
+    }
+}
+#Yorkshire-Northumbria Region : 2190000
+#Newcastle-upon-Tyne (552000/138000 POPS)
+280 = {
+    aristocrats = {
+        culture = english
+        religion = orthodox
+        size = 1047
+    }
+
+    clergymen = {
+        culture = english
+        religion = orthodox
+        size = 785
+    }
+
+    clerks = {
+        culture = english
+        religion = orthodox
+        size = 419
+    }
+
+    craftsmen = {
+        culture = english
+        religion = orthodox
+        size = 6076
+    }
+
+    artisans = {
+        culture = english
+        religion = orthodox
+        size = 10476
+    }
+
+    artisans = {
+        culture = english
+        religion = orthodox
+        size = 2514
+    }
+
+    soldiers = {
+        culture = english
+        religion = orthodox
+        size = 1571
+    }
+
+    labourers = {
+        culture = english
+        religion = orthodox
+        size = 112145
+    }
+
+    craftsmen = {
+        culture = english
+        religion = orthodox
+        size = 106
+    }
+
+    labourers = {
+        culture = english
+        religion = orthodox
+        size = 3980
+    }
+
+    aristocrats = {
+        culture = anglois
+        religion = orthodox
+        size = 30
+    }
+
+    clergymen = {
+        culture = anglois
+        religion = orthodox
+        size = 23
+    }
+
+    clerks = {
+        culture = anglois
+        religion = orthodox
+        size = 12
+    }
+
+    craftsmen = {
+        culture = anglois
+        religion = orthodox
+        size = 174
+    }
+
+    artisans = {
+        culture = anglois
+        religion = orthodox
+        size = 300
+    }
+
+    artisans = {
+        culture = anglois
+        religion = orthodox
+        size = 72
+    }
+
+    soldiers = {
+        culture = anglois
+        religion = orthodox
+        size = 45
+    }
+
+    labourers = {
+        culture = anglois
+        religion = orthodox
+        size = 3212
+    }
+
+    craftsmen = {
+        culture = anglois
+        religion = orthodox
+        size = 3
+    }
+
+    labourers = {
+        culture = anglois
+        religion = orthodox
+        size = 114
+    }
+}
+#Hull (512000/128000 POPS)
+281 = {
+    aristocrats = {
+        culture = english
+        religion = orthodox
+        size = 1152
+    }
+
+    clergymen = {
+        culture = english
+        religion = orthodox
+        size = 785
+    }
+
+    artisans = {
+        culture = english
+        religion = orthodox
+        size = 10476
+    }
+
+    artisans = {
+        culture = english
+        religion = orthodox
+        size = 1361
+    }
+
+    craftsmen = {
+        culture = english
+        religion = orthodox
+        size = 2096
+    }
+
+    soldiers = {
+        culture = english
+        religion = orthodox
+        size = 1152
+    }
+
+    labourers = {
+        culture = english
+        religion = orthodox
+        size = 105964
+    }
+
+    craftsmen = {
+        culture = english
+        religion = orthodox
+        size = 106
+    }
+
+    labourers = {
+        culture = english
+        religion = orthodox
+        size = 5028
+    }
+
+    aristocrats = {
+        culture = anglois
+        religion = orthodox
+        size = 33
+    }
+
+    clergymen = {
+        culture = anglois
+        religion = orthodox
+        size = 23
+    }
+
+    artisans = {
+        culture = anglois
+        religion = orthodox
+        size = 300
+    }
+
+    artisans = {
+        culture = anglois
+        religion = orthodox
+        size = 39
+    }
+
+    craftsmen = {
+        culture = anglois
+        religion = orthodox
+        size = 60
+    }
+
+    soldiers = {
+        culture = anglois
+        religion = orthodox
+        size = 33
+    }
+
+    labourers = {
+        culture = anglois
+        religion = orthodox
+        size = 3035
+    }
+
+    craftsmen = {
+        culture = anglois
+        religion = orthodox
+        size = 3
+    }
+
+    labourers = {
+        culture = anglois
+        religion = orthodox
+        size = 144
+    }
+}
+#Leeds (468000/117000 POPS)
+282 = {
+    aristocrats = {
+        culture = english
+        religion = orthodox
+        size = 575
+    }
+
+    clergymen = {
+        culture = english
+        religion = orthodox
+        size = 654
+    }
+
+    clerks = {
+        culture = english
+        religion = orthodox
+        size = 419
+    }
+
+    craftsmen = {
+        culture = english
+        religion = orthodox
+        size = 4747
+    }
+
+    artisans = {
+        culture = english
+        religion = orthodox
+        size = 10476
+    }
+
+    artisans = {
+        culture = english
+        religion = orthodox
+        size = 2670
+    }
+
+    soldiers = {
+        culture = english
+        religion = orthodox
+        size = 1308
+    }
+
+    labourers = {
+        culture = english
+        religion = orthodox
+        size = 94309
+    }
+
+    craftsmen = {
+        culture = english
+        religion = orthodox
+        size = 51
+    }
+
+    farmers = {
+        culture = english
+        religion = orthodox
+        size = 4085
+    }
+
+    aristocrats = {
+        culture = anglois
+        religion = orthodox
+        size = 17
+    }
+
+    clergymen = {
+        culture = anglois
+        religion = orthodox
+        size = 19
+    }
+
+    clerks = {
+        culture = anglois
+        religion = orthodox
+        size = 12
+    }
+
+    craftsmen = {
+        culture = anglois
+        religion = orthodox
+        size = 136
+    }
+
+    artisans = {
+        culture = anglois
+        religion = orthodox
+        size = 300
+    }
+
+    artisans = {
+        culture = anglois
+        religion = orthodox
+        size = 77
+    }
+
+    soldiers = {
+        culture = anglois
+        religion = orthodox
+        size = 38
+    }
+
+    labourers = {
+        culture = anglois
+        religion = orthodox
+        size = 2701
+    }
+
+    craftsmen = {
+        culture = anglois
+        religion = orthodox
+        size = 2
+    }
+
+    farmers = {
+        culture = anglois
+        religion = orthodox
+        size = 117
+    }
+}
+#Sheffield (658000/164500 POPS)
+283 = {
+    aristocrats = {
+        culture = english
+        religion = orthodox
+        size = 1937
+    }
+
+    officers = {
+        culture = english
+        religion = orthodox
+        size = 1308
+    }
+
+    bureaucrats = {
+        culture = english
+        religion = orthodox
+        size = 6546
+    }
+
+    officers = {
+        culture = english
+        religion = orthodox
+        size = 1152
+    }
+
+    clergymen = {
+        culture = english
+        religion = orthodox
+        size = 916
+    }
+
+    clerks = {
+        culture = english
+        religion = orthodox
+        size = 523
+    }
+
+    craftsmen = {
+        culture = english
+        religion = orthodox
+        size = 8009
+    }
+
+    artisans = {
+        culture = english
+        religion = orthodox
+        size = 10476
+    }
+
+    artisans = {
+        culture = english
+        religion = orthodox
+        size = 2461
+    }
+
+    soldiers = {
+        culture = english
+        religion = orthodox
+        size = 1571
+    }
+
+    labourers = {
+        culture = english
+        religion = orthodox
+        size = 152242
+    }
+
+    craftsmen = {
+        culture = english
+        religion = orthodox
+        size = 106
+    }
+
+    farmers = {
+        culture = english
+        religion = orthodox
+        size = 3980
+    }
+
+    aristocrats = {
+        culture = anglois
+        religion = orthodox
+        size = 56
+    }
+
+    officers = {
+        culture = anglois
+        religion = orthodox
+        size = 38
+    }
+
+    bureaucrats = {
+        culture = anglois
+        religion = orthodox
+        size = 188
+    }
+
+    officers = {
+        culture = anglois
+        religion = orthodox
+        size = 33
+    }
+
+    clergymen = {
+        culture = anglois
+        religion = orthodox
+        size = 26
+    }
+
+    clerks = {
+        culture = anglois
+        religion = orthodox
+        size = 15
+    }
+
+    craftsmen = {
+        culture = anglois
+        religion = orthodox
+        size = 229
+    }
+
+    artisans = {
+        culture = anglois
+        religion = orthodox
+        size = 300
+    }
+
+    artisans = {
+        culture = anglois
+        religion = orthodox
+        size = 71
+    }
+
+    soldiers = {
+        culture = anglois
+        religion = orthodox
+        size = 45
+    }
+
+    labourers = {
+        culture = anglois
+        religion = orthodox
+        size = 4360
+    }
+
+    craftsmen = {
+        culture = anglois
+        religion = orthodox
+        size = 3
+    }
+
+    farmers = {
+        culture = anglois
+        religion = orthodox
+        size = 114
+    }
+}
+#West Midlands Region : 1760000
+#Birmingham (644000/161000 POPS)
+284 = {
+    aristocrats = {
+        culture = english
+        religion = orthodox
+        size = 523
+    }
+
+    officers = {
+        culture = english
+        religion = orthodox
+        size = 523
+    }
+
+    bureaucrats = {
+        culture = english
+        religion = orthodox
+        size = 5892
+    }
+
+    capitalists = {
+        culture = english
+        religion = orthodox
+        size = 366
+    }
+
+    clergymen = {
+        culture = english
+        religion = orthodox
+        size = 654
+    }
+
+    clerks = {
+        culture = english
+        religion = orthodox
+        size = 3247
+    }
+
+    craftsmen = {
+        culture = english
+        religion = orthodox
+        size = 9389
+    }
+
+    artisans = {
+        culture = english
+        religion = orthodox
+        size = 9428
+    }
+
+    soldiers = {
+        culture = english
+        religion = orthodox
+        size = 3142
+    }
+
+    labourers = {
+        culture = english
+        religion = orthodox
+        size = 127702
+    }
+
+    craftsmen = {
+        culture = english
+        religion = orthodox
+        size = 106
+    }
+
+    farmers = {
+        culture = english
+        religion = orthodox
+        size = 942
+    }
+
+    craftsmen = {
+        culture = english
+        religion = orthodox
+        size = 1101
+    }
+
+    farmers = {
+        culture = english
+        religion = orthodox
+        size = 1047
+    }
+
+    aristocrats = {
+        culture = anglois
+        religion = orthodox
+        size = 15
+    }
+
+    officers = {
+        culture = anglois
+        religion = orthodox
+        size = 15
+    }
+
+    bureaucrats = {
+        culture = anglois
+        religion = orthodox
+        size = 169
+    }
+
+    capitalists = {
+        culture = anglois
+        religion = orthodox
+        size = 11
+    }
+
+    clergymen = {
+        culture = anglois
+        religion = orthodox
+        size = 19
+    }
+
+    clerks = {
+        culture = anglois
+        religion = orthodox
+        size = 93
+    }
+
+    craftsmen = {
+        culture = anglois
+        religion = orthodox
+        size = 269
+    }
+
+    artisans = {
+        culture = anglois
+        religion = orthodox
+        size = 270
+    }
+
+    soldiers = {
+        culture = anglois
+        religion = orthodox
+        size = 90
+    }
+
+    labourers = {
+        culture = anglois
+        religion = orthodox
+        size = 3657
+    }
+
+    craftsmen = {
+        culture = anglois
+        religion = orthodox
+        size = 3
+    }
+
+    farmers = {
+        culture = anglois
+        religion = orthodox
+        size = 27
+    }
+
+    craftsmen = {
+        culture = anglois
+        religion = orthodox
+        size = 32
+    }
+
+    farmers = {
+        culture = anglois
+        religion = orthodox
+        size = 30
+    }
+}
+#Chester (368000/92000 POPS)
+285 = {
+    aristocrats = {
+        culture = english
+        religion = orthodox
+        size = 785
+    }
+
+    clergymen = {
+        culture = english
+        religion = orthodox
+        size = 654
+    }
+
+    artisans = {
+        culture = english
+        religion = orthodox
+        size = 5238
+    }
+
+    soldiers = {
+        culture = english
+        religion = orthodox
+        size = 1152
+    }
+
+    labourers = {
+        culture = english
+        religion = orthodox
+        size = 86557
+    }
+
+    farmers = {
+        culture = english
+        religion = orthodox
+        size = 1152
+    }
+
+    artisans = {
+        culture = english
+        religion = orthodox
+        size = 1152
+    }
+
+    aristocrats = {
+        culture = anglois
+        religion = orthodox
+        size = 23
+    }
+
+    clergymen = {
+        culture = anglois
+        religion = orthodox
+        size = 19
+    }
+
+    artisans = {
+        culture = anglois
+        religion = orthodox
+        size = 150
+    }
+
+    soldiers = {
+        culture = anglois
+        religion = orthodox
+        size = 33
+    }
+
+    labourers = {
+        culture = anglois
+        religion = orthodox
+        size = 2479
+    }
+
+    farmers = {
+        culture = anglois
+        religion = orthodox
+        size = 33
+    }
+
+    artisans = {
+        culture = anglois
+        religion = orthodox
+        size = 33
+    }
+}
+#Shrewsbury (316000/79000 POPS)
+286 = {
+    aristocrats = {
+        culture = english
+        religion = orthodox
+        size = 523
+    }
+
+    clergymen = {
+        culture = english
+        religion = orthodox
+        size = 393
+    }
+
+    craftsmen = {
+        culture = english
+        religion = orthodox
+        size = 1239
+    }
+
+    artisans = {
+        culture = english
+        religion = orthodox
+        size = 6285
+    }
+
+    soldiers = {
+        culture = english
+        religion = orthodox
+        size = 1152
+    }
+
+    labourers = {
+        culture = english
+        religion = orthodox
+        size = 72153
+    }
+
+    aristocrats = {
+        culture = anglois
+        religion = orthodox
+        size = 15
+    }
+
+    clergymen = {
+        culture = anglois
+        religion = orthodox
+        size = 11
+    }
+
+    craftsmen = {
+        culture = anglois
+        religion = orthodox
+        size = 35
+    }
+
+    artisans = {
+        culture = anglois
+        religion = orthodox
+        size = 180
+    }
+
+    soldiers = {
+        culture = anglois
+        religion = orthodox
+        size = 33
+    }
+
+    labourers = {
+        culture = anglois
+        religion = orthodox
+        size = 2066
+    }
+}
+#Coventry (432000/108000 POPS)
+287 = {
+    aristocrats = {
+        culture = english
+        religion = orthodox
+        size = 1152
+    }
+
+    clergymen = {
+        culture = english
+        religion = orthodox
+        size = 523
+    }
+
+    clerks = {
+        culture = english
+        religion = orthodox
+        size = 1152
+    }
+
+    craftsmen = {
+        culture = english
+        religion = orthodox
+        size = 4693
+    }
+
+    artisans = {
+        culture = english
+        religion = orthodox
+        size = 5238
+    }
+
+    soldiers = {
+        culture = english
+        religion = orthodox
+        size = 1152
+    }
+
+    labourers = {
+        culture = english
+        religion = orthodox
+        size = 95331
+    }
+
+    aristocrats = {
+        culture = anglois
+        religion = orthodox
+        size = 33
+    }
+
+    clergymen = {
+        culture = anglois
+        religion = orthodox
+        size = 15
+    }
+
+    clerks = {
+        culture = anglois
+        religion = orthodox
+        size = 33
+    }
+
+    craftsmen = {
+        culture = anglois
+        religion = orthodox
+        size = 134
+    }
+
+    artisans = {
+        culture = anglois
+        religion = orthodox
+        size = 150
+    }
+
+    soldiers = {
+        culture = anglois
+        religion = orthodox
+        size = 33
+    }
+
+    labourers = {
+        culture = anglois
+        religion = orthodox
+        size = 2730
+    }
+}
+#East Midlands Region : 1224000
+#Nottingham (484000/121000 POPS)
+288 = {
+    aristocrats = {
+        culture = english
+        religion = orthodox
+        size = 785
+    }
+
+    officers = {
+        culture = english
+        religion = orthodox
+        size = 1152
+    }
+
+    bureaucrats = {
+        culture = english
+        religion = orthodox
+        size = 3927
+    }
+
+    clergymen = {
+        culture = english
+        religion = orthodox
+        size = 523
+    }
+
+    capitalists = {
+        culture = english
+        religion = orthodox
+        size = 104
+    }
+
+    clerks = {
+        culture = english
+        religion = orthodox
+        size = 209
+    }
+
+    craftsmen = {
+        culture = english
+        religion = orthodox
+        size = 3864
+    }
+
+    artisans = {
+        culture = english
+        religion = orthodox
+        size = 7333
+    }
+
+    soldiers = {
+        culture = english
+        religion = orthodox
+        size = 1152
+    }
+
+    labourers = {
+        culture = english
+        religion = orthodox
+        size = 102350
+    }
+
+    craftsmen = {
+        culture = english
+        religion = orthodox
+        size = 272
+    }
+
+    farmers = {
+        culture = english
+        religion = orthodox
+        size = 4714
+    }
+
+    aristocrats = {
+        culture = anglois
+        religion = orthodox
+        size = 23
+    }
+
+    officers = {
+        culture = anglois
+        religion = orthodox
+        size = 33
+    }
+
+    bureaucrats = {
+        culture = anglois
+        religion = orthodox
+        size = 113
+    }
+
+    clergymen = {
+        culture = anglois
+        religion = orthodox
+        size = 15
+    }
+
+    capitalists = {
+        culture = anglois
+        religion = orthodox
+        size = 3
+    }
+
+    clerks = {
+        culture = anglois
+        religion = orthodox
+        size = 6
+    }
+
+    craftsmen = {
+        culture = anglois
+        religion = orthodox
+        size = 111
+    }
+
+    artisans = {
+        culture = anglois
+        religion = orthodox
+        size = 210
+    }
+
+    soldiers = {
+        culture = anglois
+        religion = orthodox
+        size = 33
+    }
+
+    labourers = {
+        culture = anglois
+        religion = orthodox
+        size = 2931
+    }
+
+    craftsmen = {
+        culture = anglois
+        religion = orthodox
+        size = 8
+    }
+
+    farmers = {
+        culture = anglois
+        religion = orthodox
+        size = 135
+    }
+}
+#Leicester (404000/101000 POPS)
+289 = {
+    aristocrats = {
+        culture = english
+        religion = orthodox
+        size = 261
+    }
+
+    clergymen = {
+        culture = english
+        religion = orthodox
+        size = 393
+    }
+
+    clerks = {
+        culture = english
+        religion = orthodox
+        size = 130
+    }
+
+    craftsmen = {
+        culture = english
+        religion = orthodox
+        size = 1364
+    }
+
+    artisans = {
+        culture = english
+        religion = orthodox
+        size = 7857
+    }
+
+    soldiers = {
+        culture = english
+        religion = orthodox
+        size = 1152
+    }
+
+    labourers = {
+        culture = english
+        religion = orthodox
+        size = 93524
+    }
+
+    aristocrats = {
+        culture = anglois
+        religion = orthodox
+        size = 8
+    }
+
+    clergymen = {
+        culture = anglois
+        religion = orthodox
+        size = 11
+    }
+
+    clerks = {
+        culture = anglois
+        religion = orthodox
+        size = 4
+    }
+
+    craftsmen = {
+        culture = anglois
+        religion = orthodox
+        size = 39
+    }
+
+    artisans = {
+        culture = anglois
+        religion = orthodox
+        size = 225
+    }
+
+    soldiers = {
+        culture = anglois
+        religion = orthodox
+        size = 33
+    }
+
+    labourers = {
+        culture = anglois
+        religion = orthodox
+        size = 2678
+    }
+}
+#Lincoln (336000/84000 POPS)
+290 = {
+    aristocrats = {
+        culture = english
+        religion = orthodox
+        size = 523
+    }
+
+    clergymen = {
+        culture = english
+        religion = orthodox
+        size = 523
+    }
+
+    craftsmen = {
+        culture = english
+        religion = orthodox
+        size = 825
+    }
+
+    artisans = {
+        culture = english
+        religion = orthodox
+        size = 5238
+    }
+
+    soldiers = {
+        culture = english
+        religion = orthodox
+        size = 1152
+    }
+
+    labourers = {
+        culture = english
+        religion = orthodox
+        size = 79093
+    }
+
+    aristocrats = {
+        culture = anglois
+        religion = orthodox
+        size = 15
+    }
+
+    clergymen = {
+        culture = anglois
+        religion = orthodox
+        size = 15
+    }
+
+    craftsmen = {
+        culture = anglois
+        religion = orthodox
+        size = 24
+    }
+
+    artisans = {
+        culture = anglois
+        religion = orthodox
+        size = 150
+    }
+
+    soldiers = {
+        culture = anglois
+        religion = orthodox
+        size = 33
+    }
+
+    labourers = {
+        culture = anglois
+        religion = orthodox
+        size = 2265
+    }
+}
+#East Anglia Region : 1260000
+#Cambridge (308000/77000 POPS)
+291 = {
+    aristocrats = {
+        culture = english
+        religion = orthodox
+        size = 523
+    }
+
+    officers = {
+        culture = english
+        religion = orthodox
+        size = 261
+    }
+
+    bureaucrats = {
+        culture = english
+        religion = orthodox
+        size = 3927
+    }
+
+    clergymen = {
+        culture = english
+        religion = orthodox
+        size = 523
+    }
+
+    clerks = {
+        culture = english
+        religion = orthodox
+        size = 104
+    }
+
+    craftsmen = {
+        culture = english
+        religion = orthodox
+        size = 1655
+    }
+
+    artisans = {
+        culture = english
+        religion = orthodox
+        size = 5761
+    }
+
+    soldiers = {
+        culture = english
+        religion = orthodox
+        size = 1152
+    }
+
+    labourers = {
+        culture = english
+        religion = orthodox
+        size = 71760
+    }
+
+    aristocrats = {
+        culture = anglois
+        religion = orthodox
+        size = 15
+    }
+
+    officers = {
+        culture = anglois
+        religion = orthodox
+        size = 8
+    }
+
+    bureaucrats = {
+        culture = anglois
+        religion = orthodox
+        size = 113
+    }
+
+    clergymen = {
+        culture = anglois
+        religion = orthodox
+        size = 15
+    }
+
+    clerks = {
+        culture = anglois
+        religion = orthodox
+        size = 3
+    }
+
+    craftsmen = {
+        culture = anglois
+        religion = orthodox
+        size = 47
+    }
+
+    artisans = {
+        culture = anglois
+        religion = orthodox
+        size = 165
+    }
+
+    soldiers = {
+        culture = anglois
+        religion = orthodox
+        size = 33
+    }
+
+    labourers = {
+        culture = anglois
+        religion = orthodox
+        size = 2055
+    }
+}
+#Ipswich (676000/169000 POPS)
+292 = {
+    aristocrats = {
+        culture = english
+        religion = orthodox
+        size = 1571
+    }
+
+    clergymen = {
+        culture = english
+        religion = orthodox
+        size = 1152
+    }
+
+    clerks = {
+        culture = english
+        religion = orthodox
+        size = 104
+    }
+
+    craftsmen = {
+        culture = english
+        religion = orthodox
+        size = 3312
+    }
+
+    artisans = {
+        culture = english
+        religion = orthodox
+        size = 8799
+    }
+
+    soldiers = {
+        culture = english
+        religion = orthodox
+        size = 1571
+    }
+
+    labourers = {
+        culture = english
+        religion = orthodox
+        size = 157663
+    }
+
+    aristocrats = {
+        culture = anglois
+        religion = orthodox
+        size = 45
+    }
+
+    clergymen = {
+        culture = anglois
+        religion = orthodox
+        size = 33
+    }
+
+    clerks = {
+        culture = anglois
+        religion = orthodox
+        size = 3
+    }
+
+    craftsmen = {
+        culture = anglois
+        religion = orthodox
+        size = 95
+    }
+
+    artisans = {
+        culture = anglois
+        religion = orthodox
+        size = 252
+    }
+
+    soldiers = {
+        culture = anglois
+        religion = orthodox
+        size = 45
+    }
+
+    labourers = {
+        culture = anglois
+        religion = orthodox
+        size = 4515
+    }
+}
+#Chelmsford (276000/69000 POPS)
+293 = {
+    aristocrats = {
+        culture = english
+        religion = orthodox
+        size = 523
+    }
+
+    clergymen = {
+        culture = english
+        religion = orthodox
+        size = 393
+    }
+
+    clerks = {
+        culture = english
+        religion = orthodox
+        size = 51
+    }
+
+    craftsmen = {
+        culture = english
+        religion = orthodox
+        size = 547
+    }
+
+    artisans = {
+        culture = english
+        religion = orthodox
+        size = 7857
+    }
+
+    soldiers = {
+        culture = english
+        religion = orthodox
+        size = 571
+    }
+
+    labourers = {
+        culture = english
+        religion = orthodox
+        size = 58744
+    }
+
+    labourers = {
+        culture = english
+        religion = orthodox
+        size = 2095
+    }
+
+    aristocrats = {
+        culture = anglois
+        religion = orthodox
+        size = 15
+    }
+
+    clergymen = {
+        culture = anglois
+        religion = orthodox
+        size = 11
+    }
+
+    clerks = {
+        culture = anglois
+        religion = orthodox
+        size = 2
+    }
+
+    craftsmen = {
+        culture = anglois
+        religion = orthodox
+        size = 16
+    }
+
+    artisans = {
+        culture = anglois
+        religion = orthodox
+        size = 225
+    }
+
+    soldiers = {
+        culture = anglois
+        religion = orthodox
+        size = 45
+    }
+
+    labourers = {
+        culture = anglois
+        religion = orthodox
+        size = 1682
+    }
+
+    labourers = {
+        culture = anglois
+        religion = orthodox
+        size = 60
+    }
+}
+#Oxfordshire/Buckinghamshire Region : 616000
+#294 : Oxford (304000/76000 POPS)
+294 = {
+    aristocrats = {
+        culture = english
+        religion = orthodox
+        size = 785
+    }
+
+    officers = {
+        culture = english
+        religion = orthodox
+        size = 261
+    }
+
+    bureaucrats = {
+        culture = english
+        religion = orthodox
+        size = 1964
+    }
+
+    clergymen = {
+        culture = english
+        religion = orthodox
+        size = 523
+    }
+
+    artisans = {
+        culture = english
+        religion = orthodox
+        size = 5761
+    }
+
+    craftsmen = {
+        culture = english
+        religion = orthodox
+        size = 272
+    }
+
+    soldiers = {
+        culture = english
+        religion = orthodox
+        size = 1571
+    }
+
+    labourers = {
+        culture = english
+        religion = orthodox
+        size = 69796
+    }
+
+    aristocrats = {
+        culture = anglois
+        religion = orthodox
+        size = 23
+    }
+
+    officers = {
+        culture = anglois
+        religion = orthodox
+        size = 8
+    }
+
+    bureaucrats = {
+        culture = anglois
+        religion = orthodox
+        size = 56
+    }
+
+    clergymen = {
+        culture = anglois
+        religion = orthodox
+        size = 15
+    }
+
+    artisans = {
+        culture = anglois
+        religion = orthodox
+        size = 165
+    }
+
+    craftsmen = {
+        culture = anglois
+        religion = orthodox
+        size = 8
+    }
+
+    soldiers = {
+        culture = anglois
+        religion = orthodox
+        size = 45
+    }
+
+    labourers = {
+        culture = anglois
+        religion = orthodox
+        size = 1999
+    }
+}
+#St. Albans (312000/78000 POPS)
+295 = {
+    aristocrats = {
+        culture = english
+        religion = orthodox
+        size = 785
+    }
+
+    clergymen = {
+        culture = english
+        religion = orthodox
+        size = 523
+    }
+
+    artisans = {
+        culture = english
+        religion = orthodox
+        size = 3666
+    }
+
+    craftsmen = {
+        culture = english
+        religion = orthodox
+        size = 272
+    }
+
+    soldiers = {
+        culture = english
+        religion = orthodox
+        size = 1152
+    }
+
+    labourers = {
+        culture = english
+        religion = orthodox
+        size = 75164
+    }
+
+    aristocrats = {
+        culture = anglois
+        religion = orthodox
+        size = 23
+    }
+
+    clergymen = {
+        culture = anglois
+        religion = orthodox
+        size = 15
+    }
+
+    artisans = {
+        culture = anglois
+        religion = orthodox
+        size = 105
+    }
+
+    craftsmen = {
+        culture = anglois
+        religion = orthodox
+        size = 8
+    }
+
+    soldiers = {
+        culture = anglois
+        religion = orthodox
+        size = 33
+    }
+
+    labourers = {
+        culture = anglois
+        religion = orthodox
+        size = 2153
+    }
+}
+#Cornwall-Dorset Region : 2032000
+#Bristol (404000/101000 POPS)
+296 = {
+    aristocrats = {
+        culture = english
+        religion = orthodox
+        size = 523
+    }
+
+    officers = {
+        culture = english
+        religion = orthodox
+        size = 523
+    }
+
+    bureaucrats = {
+        culture = english
+        religion = orthodox
+        size = 6546
+    }
+
+    clergymen = {
+        culture = english
+        religion = orthodox
+        size = 654
+    }
+
+    capitalists = {
+        culture = english
+        religion = orthodox
+        size = 261
+    }
+
+    clerks = {
+        culture = english
+        religion = orthodox
+        size = 1676
+    }
+
+    craftsmen = {
+        culture = english
+        religion = orthodox
+        size = 8284
+    }
+
+    artisans = {
+        culture = english
+        religion = orthodox
+        size = 10476
+    }
+
+    artisans = {
+        culture = english
+        religion = orthodox
+        size = 4190
+    }
+
+    soldiers = {
+        culture = english
+        religion = orthodox
+        size = 1152
+    }
+
+    labourers = {
+        culture = english
+        religion = orthodox
+        size = 67334
+    }
+
+    farmers = {
+        culture = english
+        religion = orthodox
+        size = 2095
+    }
+
+    aristocrats = {
+        culture = anglois
+        religion = orthodox
+        size = 15
+    }
+
+    officers = {
+        culture = anglois
+        religion = orthodox
+        size = 15
+    }
+
+    bureaucrats = {
+        culture = anglois
+        religion = orthodox
+        size = 188
+    }
+
+    clergymen = {
+        culture = anglois
+        religion = orthodox
+        size = 19
+    }
+
+    capitalists = {
+        culture = anglois
+        religion = orthodox
+        size = 8
+    }
+
+    clerks = {
+        culture = anglois
+        religion = orthodox
+        size = 48
+    }
+
+    craftsmen = {
+        culture = anglois
+        religion = orthodox
+        size = 237
+    }
+
+    artisans = {
+        culture = anglois
+        religion = orthodox
+        size = 300
+    }
+
+    artisans = {
+        culture = anglois
+        religion = orthodox
+        size = 120
+    }
+
+    soldiers = {
+        culture = anglois
+        religion = orthodox
+        size = 33
+    }
+
+    labourers = {
+        culture = anglois
+        religion = orthodox
+        size = 1928
+    }
+
+    farmers = {
+        culture = anglois
+        religion = orthodox
+        size = 60
+    }
+}
+#Salisbury (408000/102000 POPS)
+297 = {
+    aristocrats = {
+        culture = english
+        religion = orthodox
+        size = 1152
+    }
+
+    clergymen = {
+        culture = english
+        religion = orthodox
+        size = 654
+    }
+
+    craftsmen = {
+        culture = english
+        religion = orthodox
+        size = 2208
+    }
+
+    artisans = {
+        culture = english
+        religion = orthodox
+        size = 5238
+    }
+
+    soldiers = {
+        culture = english
+        religion = orthodox
+        size = 1152
+    }
+
+    labourers = {
+        culture = english
+        religion = orthodox
+        size = 94677
+    }
+
+    aristocrats = {
+        culture = anglois
+        religion = orthodox
+        size = 33
+    }
+
+    clergymen = {
+        culture = anglois
+        religion = orthodox
+        size = 19
+    }
+
+    craftsmen = {
+        culture = anglois
+        religion = orthodox
+        size = 63
+    }
+
+    artisans = {
+        culture = anglois
+        religion = orthodox
+        size = 150
+    }
+
+    soldiers = {
+        culture = anglois
+        religion = orthodox
+        size = 33
+    }
+
+    labourers = {
+        culture = anglois
+        religion = orthodox
+        size = 2711
+    }
+}
+#Bath (408000/102000 POPS)
+298 = {
+    aristocrats = {
+        culture = english
+        religion = orthodox
+        size = 785
+    }
+
+    clergymen = {
+        culture = english
+        religion = orthodox
+        size = 654
+    }
+
+    craftsmen = {
+        culture = english
+        religion = orthodox
+        size = 2759
+    }
+
+    artisans = {
+        culture = english
+        religion = orthodox
+        size = 10476
+    }
+
+    artisans = {
+        culture = english
+        religion = orthodox
+        size = 1047
+    }
+
+    soldiers = {
+        culture = english
+        religion = orthodox
+        size = 1152
+    }
+
+    labourers = {
+        culture = english
+        religion = orthodox
+        size = 87605
+    }
+
+    aristocrats = {
+        culture = anglois
+        religion = orthodox
+        size = 23
+    }
+
+    clergymen = {
+        culture = anglois
+        religion = orthodox
+        size = 19
+    }
+
+    craftsmen = {
+        culture = anglois
+        religion = orthodox
+        size = 79
+    }
+
+    artisans = {
+        culture = anglois
+        religion = orthodox
+        size = 300
+    }
+
+    artisans = {
+        culture = anglois
+        religion = orthodox
+        size = 30
+    }
+
+    soldiers = {
+        culture = anglois
+        religion = orthodox
+        size = 33
+    }
+
+    labourers = {
+        culture = anglois
+        religion = orthodox
+        size = 2509
+    }
+}
+#Plymouth (812000/203000 POPS)
+299 = {
+    aristocrats = {
+        culture = english
+        religion = orthodox
+        size = 1571
+    }
+
+    clergymen = {
+        culture = english
+        religion = orthodox
+        size = 1308
+    }
+
+    clerks = {
+        culture = english
+        religion = orthodox
+        size = 1571
+    }
+
+    craftsmen = {
+        culture = english
+        religion = orthodox
+        size = 6076
+    }
+
+    artisans = {
+        culture = english
+        religion = orthodox
+        size = 8380
+    }
+
+    soldiers = {
+        culture = english
+        religion = orthodox
+        size = 1571
+    }
+
+    labourers = {
+        culture = english
+        religion = orthodox
+        size = 184638
+    }
+
+    craftsmen = {
+        culture = english
+        religion = orthodox
+        size = 51
+    }
+
+    farmers = {
+        culture = english
+        religion = orthodox
+        size = 1047
+    }
+
+    craftsmen = {
+        culture = english
+        religion = orthodox
+        size = 328
+    }
+
+    farmers = {
+        culture = english
+        religion = orthodox
+        size = 523
+    }
+
+    aristocrats = {
+        culture = anglois
+        religion = orthodox
+        size = 45
+    }
+
+    clergymen = {
+        culture = anglois
+        religion = orthodox
+        size = 38
+    }
+
+    clerks = {
+        culture = anglois
+        religion = orthodox
+        size = 45
+    }
+
+    craftsmen = {
+        culture = anglois
+        religion = orthodox
+        size = 174
+    }
+
+    artisans = {
+        culture = anglois
+        religion = orthodox
+        size = 240
+    }
+
+    soldiers = {
+        culture = anglois
+        religion = orthodox
+        size = 45
+    }
+
+    labourers = {
+        culture = anglois
+        religion = orthodox
+        size = 5288
+    }
+
+    craftsmen = {
+        culture = anglois
+        religion = orthodox
+        size = 2
+    }
+
+    farmers = {
+        culture = anglois
+        religion = orthodox
+        size = 30
+    }
+
+    craftsmen = {
+        culture = anglois
+        religion = orthodox
+        size = 9
+    }
+
+    farmers = {
+        culture = anglois
+        religion = orthodox
+        size = 15
+    }
+}
+# Metro London Region - 2052000
+#London (2052000/513000 POPS)
+300 = {
+    aristocrats = {
+        culture = anglois
+        religion = orthodox
+        size = 1500
+    }
+
+    officers = {
+        culture = anglois
+        religion = orthodox
+        size = 2000
+    }
+
+    bureaucrats = {
+        culture = anglois
+        religion = orthodox
+        size = 10000
+    }
+
+    clergymen = {
+        culture = anglois
+        religion = orthodox
+        size = 3250
+    }
+
+    capitalists = {
+        culture = anglois
+        religion = orthodox
+        size = 2500
+    }
+
+    clerks = {
+        culture = anglois
+        religion = orthodox
+        size = 10000
+    }
+
+    craftsmen = {
+        culture = anglois
+        religion = orthodox
+        size = 83596
+    }
+
+    artisans = {
+        culture = anglois
+        religion = orthodox
+        size = 10000
+    }
+
+    artisans = {
+        culture = anglois
+        religion = orthodox
+        size = 10000
+    }
+
+    artisans = {
+        culture = anglois
+        religion = orthodox
+        size = 10000
+    }
+
+    artisans = {
+        culture = anglois
+        religion = orthodox
+        size = 10000
+    }
+
+    artisans = {
+        culture = anglois
+        religion = orthodox
+        size = 10000
+    }
+
+    artisans = {
+        culture = anglois
+        religion = orthodox
+        size = 10000
+    }
+
+    artisans = {
+        culture = anglois
+        religion = orthodox
+        size = 10000
+    }
+
+    artisans = {
+        culture = anglois
+        religion = orthodox
+        size = 10000
+    }
+
+    artisans = {
+        culture = anglois
+        religion = orthodox
+        size = 10000
+    }
+
+    artisans = {
+        culture = anglois
+        religion = orthodox
+        size = 10000
+    }
+
+    artisans = {
+        culture = anglois
+        religion = orthodox
+        size = 10000
+    }
+
+    artisans = {
+        culture = anglois
+        religion = orthodox
+        size = 10000
+    }
+
+    artisans = {
+        culture = anglois
+        religion = orthodox
+        size = 10000
+    }
+
+    artisans = {
+        culture = anglois
+        religion = orthodox
+        size = 10000
+    }
+
+    artisans = {
+        culture = anglois
+        religion = orthodox
+        size = 10000
+    }
+
+    soldiers = {
+        culture = anglois
+        religion = orthodox
+        size = 9000
+    }
+
+    labourers = {
+        culture = anglois
+        religion = orthodox
+        size = 128250
+    }
+
+    clerks = {
+        culture = anglois
+        religion = orthodox
+        size = 100
+    }
+
+    craftsmen = {
+        culture = anglois
+        religion = orthodox
+        size = 1052
+    }
+
+    artisans = {
+        culture = anglois
+        religion = orthodox
+        size = 6000
+    }
+
+    labourers = {
+        culture = anglois
+        religion = orthodox
+        size = 16900
+    }
+
+    clerks = {
+        culture = anglois
+        religion = orthodox
+        size = 100
+    }
+
+    craftsmen = {
+        culture = anglois
+        religion = orthodox
+        size = 893
+    }
+
+    artisans = {
+        culture = anglois
+        religion = orthodox
+        size = 3200
+    }
+
+    clergymen = {
+        culture = anglois
+        religion = orthodox
+        size = 100
+    }
+
+    craftsmen = {
+        culture = anglois
+        religion = orthodox
+        size = 3320
+    }
+
+    artisans = {
+        culture = anglois
+        religion = orthodox
+        size = 9600
+    }
+}
+#Sussex-Kent Region : 1212000
+#Canterbury (476000/98000 POPS)
+301 = {
+    aristocrats = {
+        culture = english
+        religion = orthodox
+        size = 785
+    }
+
+    bureaucrats = {
+        culture = english
+        religion = orthodox
+        size = 3927
+    }
+
+    clergymen = {
+        culture = english
+        religion = orthodox
+        size = 654
+    }
+
+    clerks = {
+        culture = english
+        religion = orthodox
+        size = 419
+    }
+
+    craftsmen = {
+        culture = english
+        religion = orthodox
+        size = 2260
+    }
+
+    artisans = {
+        culture = english
+        religion = orthodox
+        size = 4190
+    }
+
+    soldiers = {
+        culture = english
+        religion = orthodox
+        size = 1152
+    }
+
+    labourers = {
+        culture = english
+        religion = orthodox
+        size = 89439
+    }
+
+    craftsmen = {
+        culture = english
+        religion = orthodox
+        size = 51
+    }
+
+    artisans = {
+        culture = english
+        religion = orthodox
+        size = 1152
+    }
+
+    aristocrats = {
+        culture = anglois
+        religion = orthodox
+        size = 23
+    }
+
+    bureaucrats = {
+        culture = anglois
+        religion = orthodox
+        size = 113
+    }
+
+    clergymen = {
+        culture = anglois
+        religion = orthodox
+        size = 19
+    }
+
+    clerks = {
+        culture = anglois
+        religion = orthodox
+        size = 12
+    }
+
+    craftsmen = {
+        culture = anglois
+        religion = orthodox
+        size = 65
+    }
+
+    artisans = {
+        culture = anglois
+        religion = orthodox
+        size = 120
+    }
+
+    soldiers = {
+        culture = anglois
+        religion = orthodox
+        size = 33
+    }
+
+    labourers = {
+        culture = anglois
+        religion = orthodox
+        size = 2561
+    }
+
+    craftsmen = {
+        culture = anglois
+        religion = orthodox
+        size = 2
+    }
+
+    artisans = {
+        culture = anglois
+        religion = orthodox
+        size = 33
+    }
+}
+#Brighton (404000/101000 POPS)
+302 = {
+    aristocrats = {
+        culture = english
+        religion = orthodox
+        size = 785
+    }
+
+    clergymen = {
+        culture = english
+        religion = orthodox
+        size = 523
+    }
+
+    clerks = {
+        culture = english
+        religion = orthodox
+        size = 209
+    }
+
+    craftsmen = {
+        culture = english
+        religion = orthodox
+        size = 3754
+    }
+
+    artisans = {
+        culture = english
+        religion = orthodox
+        size = 9689
+    }
+
+    soldiers = {
+        culture = english
+        religion = orthodox
+        size = 1152
+    }
+
+    labourers = {
+        culture = english
+        religion = orthodox
+        size = 88522
+    }
+
+    aristocrats = {
+        culture = anglois
+        religion = orthodox
+        size = 23
+    }
+
+    clergymen = {
+        culture = anglois
+        religion = orthodox
+        size = 15
+    }
+
+    clerks = {
+        culture = anglois
+        religion = orthodox
+        size = 6
+    }
+
+    craftsmen = {
+        culture = anglois
+        religion = orthodox
+        size = 107
+    }
+
+    artisans = {
+        culture = anglois
+        religion = orthodox
+        size = 278
+    }
+
+    soldiers = {
+        culture = anglois
+        religion = orthodox
+        size = 33
+    }
+
+    labourers = {
+        culture = anglois
+        religion = orthodox
+        size = 2535
+    }
+}
+#Southampton (332000/83000 POPS)
+303 = {
+    aristocrats = {
+        culture = english
+        religion = orthodox
+        size = 785
+    }
+
+    officers = {
+        culture = english
+        religion = orthodox
+        size = 1152
+    }
+
+    clergymen = {
+        culture = english
+        religion = orthodox
+        size = 523
+    }
+
+    artisans = {
+        culture = english
+        religion = orthodox
+        size = 5499
+    }
+
+    craftsmen = {
+        culture = english
+        religion = orthodox
+        size = 825
+    }
+
+    soldiers = {
+        culture = english
+        religion = orthodox
+        size = 1152
+    }
+
+    labourers = {
+        culture = english
+        religion = orthodox
+        size = 76474
+    }
+
+    aristocrats = {
+        culture = anglois
+        religion = orthodox
+        size = 23
+    }
+
+    officers = {
+        culture = anglois
+        religion = orthodox
+        size = 33
+    }
+
+    clergymen = {
+        culture = anglois
+        religion = orthodox
+        size = 15
+    }
+
+    artisans = {
+        culture = anglois
+        religion = orthodox
+        size = 158
+    }
+
+    craftsmen = {
+        culture = anglois
+        religion = orthodox
+        size = 24
+    }
+
+    soldiers = {
+        culture = anglois
+        religion = orthodox
+        size = 33
+    }
+
+    labourers = {
+        culture = anglois
+        religion = orthodox
+        size = 2190
+    }
+}
+#Isle Of Man Region - 46000
+#Douglas (46000/11500 POPS)
+304 = {
+    aristocrats = {
+        culture = english
+        religion = orthodox
+        size = 104
+    }
+
+    bureaucrats = {
+        culture = english
+        religion = orthodox
+        size = 130
+    }
+
+    clergymen = {
+        culture = english
+        religion = orthodox
+        size = 130
+    }
+
+    artisans = {
+        culture = english
+        religion = orthodox
+        size = 3404
+    }
+
+    soldiers = {
+        culture = english
+        religion = orthodox
+        size = 104
+    }
+
+    labourers = {
+        culture = english
+        religion = orthodox
+        size = 7961
+    }
+
+    labourers = {
+        culture = english
+        religion = orthodox
+        size = 314
+    }
+
+    aristocrats = {
+        culture = anglois
+        religion = orthodox
+        size = 3
+    }
+
+    bureaucrats = {
+        culture = anglois
+        religion = orthodox
+        size = 4
+    }
+
+    clergymen = {
+        culture = anglois
+        religion = orthodox
+        size = 4
+    }
+
+    artisans = {
+        culture = anglois
+        religion = orthodox
+        size = 98
+    }
+
+    soldiers = {
+        culture = anglois
+        religion = orthodox
+        size = 3
+    }
+
+    labourers = {
+        culture = anglois
+        religion = orthodox
+        size = 228
+    }
+
+    labourers = {
+        culture = anglois
+        religion = orthodox
+        size = 9
+    }
+}
+#Normandie Region
+#Channel Islands (72000/18000 POPS)
+419 = {
+    aristocrats = {
+        culture = english
+        religion = orthodox
+        size = 104
+    }
+
+    bureaucrats = {
+        culture = english
+        religion = orthodox
+        size = 261
+    }
+
+    clergymen = {
+        culture = english
+        religion = orthodox
+        size = 130
+    }
+
+    artisans = {
+        culture = english
+        religion = orthodox
+        size = 3561
+    }
+
+    soldiers = {
+        culture = english
+        religion = orthodox
+        size = 261
+    }
+
+    farmers = {
+        culture = english
+        religion = orthodox
+        size = 14745
+    }
+
+    aristocrats = {
+        culture = anglois
+        religion = orthodox
+        size = 3
+    }
+
+    bureaucrats = {
+        culture = anglois
+        religion = orthodox
+        size = 8
+    }
+
+    clergymen = {
+        culture = anglois
+        religion = orthodox
+        size = 4
+    }
+
+    artisans = {
+        culture = anglois
+        religion = orthodox
+        size = 102
+    }
+
+    soldiers = {
+        culture = anglois
+        religion = orthodox
+        size = 8
+    }
+
+    farmers = {
+        culture = anglois
+        religion = orthodox
+        size = 422
+    }
+}

@@ -1,0 +1,2316 @@
+#Tonkin Region (2784000)
+#under the rule of Annam in 1836
+#Hanoi (808000/202000 POPS)
+1369 = {
+    aristocrats = {
+        culture = thai
+        religion = orthodox
+        size = 3420
+    }
+
+    bureaucrats = {
+        culture = thai
+        religion = orthodox
+        size = 1045
+    }
+
+    officers = {
+        culture = thai
+        religion = orthodox
+        size = 594
+    }
+
+    clergymen = {
+        culture = thai
+        religion = orthodox
+        size = 1544
+    }
+
+    artisans = {
+        culture = thai
+        religion = orthodox
+        size = 9500
+    }
+
+    artisans = {
+        culture = thai
+        religion = orthodox
+        size = 9500
+    }
+
+    artisans = {
+        culture = thai
+        religion = orthodox
+        size = 4275
+    }
+
+    soldiers = {
+        culture = thai
+        religion = orthodox
+        size = 1591
+    }
+
+    farmers = {
+        culture = thai
+        religion = orthodox
+        size = 126231
+    }
+
+    slaves = {
+        culture = thai
+        religion = orthodox
+        size = 7600
+    }
+
+    clergymen = {
+        culture = thai
+        religion = orthodox
+        size = 47
+    }
+
+    artisans = {
+        culture = thai
+        religion = orthodox
+        size = 1187
+    }
+
+    farmers = {
+        culture = thai
+        religion = orthodox
+        size = 665
+    }
+
+    clergymen = {
+        culture = thai
+        religion = orthodox
+        size = 47
+    }
+
+    artisans = {
+        culture = thai
+        religion = orthodox
+        size = 1187
+    }
+
+    farmers = {
+        culture = thai
+        religion = orthodox
+        size = 665
+    }
+
+    clergymen = {
+        culture = thai
+        religion = orthodox
+        size = 166
+    }
+
+    artisans = {
+        culture = thai
+        religion = orthodox
+        size = 3325
+    }
+
+    farmers = {
+        culture = thai
+        religion = orthodox
+        size = 19309
+    }
+
+    aristocrats = {
+        culture = thai
+        religion = orthodox
+        size = 180
+    }
+
+    bureaucrats = {
+        culture = thai
+        religion = orthodox
+        size = 55
+    }
+
+    officers = {
+        culture = thai
+        religion = orthodox
+        size = 31
+    }
+
+    clergymen = {
+        culture = thai
+        religion = orthodox
+        size = 81
+    }
+
+    artisans = {
+        culture = thai
+        religion = orthodox
+        size = 500
+    }
+
+    artisans = {
+        culture = thai
+        religion = orthodox
+        size = 500
+    }
+
+    artisans = {
+        culture = thai
+        religion = orthodox
+        size = 225
+    }
+
+    soldiers = {
+        culture = thai
+        religion = orthodox
+        size = 84
+    }
+
+    farmers = {
+        culture = thai
+        religion = orthodox
+        size = 6644
+    }
+
+    slaves = {
+        culture = thai
+        religion = orthodox
+        size = 400
+    }
+
+    clergymen = {
+        culture = thai
+        religion = orthodox
+        size = 3
+    }
+
+    artisans = {
+        culture = thai
+        religion = orthodox
+        size = 63
+    }
+
+    farmers = {
+        culture = thai
+        religion = orthodox
+        size = 35
+    }
+
+    clergymen = {
+        culture = thai
+        religion = orthodox
+        size = 3
+    }
+
+    artisans = {
+        culture = thai
+        religion = orthodox
+        size = 63
+    }
+
+    farmers = {
+        culture = thai
+        religion = orthodox
+        size = 35
+    }
+
+    clergymen = {
+        culture = thai
+        religion = orthodox
+        size = 9
+    }
+
+    artisans = {
+        culture = thai
+        religion = orthodox
+        size = 175
+    }
+
+    farmers = {
+        culture = thai
+        religion = orthodox
+        size = 1016
+    }
+}
+#Haiphong (596000/149000 POPS)
+1370 = {
+    aristocrats = {
+        culture = thai
+        religion = orthodox
+        size = 2612
+    }
+
+    farmers = {
+        culture = thai
+        religion = orthodox
+        size = 106400
+    }
+
+    clergymen = {
+        culture = thai
+        religion = orthodox
+        size = 1259
+    }
+
+    artisans = {
+        culture = thai
+        religion = orthodox
+        size = 6222
+    }
+
+    soldiers = {
+        culture = thai
+        religion = orthodox
+        size = 1259
+    }
+
+    farmers = {
+        culture = thai
+        religion = orthodox
+        size = 113097
+    }
+
+    clergymen = {
+        culture = thai
+        religion = orthodox
+        size = 47
+    }
+
+    artisans = {
+        culture = thai
+        religion = orthodox
+        size = 1187
+    }
+
+    farmers = {
+        culture = thai
+        religion = orthodox
+        size = 665
+    }
+
+    clergymen = {
+        culture = thai
+        religion = orthodox
+        size = 47
+    }
+
+    artisans = {
+        culture = thai
+        religion = orthodox
+        size = 1187
+    }
+
+    farmers = {
+        culture = thai
+        religion = orthodox
+        size = 665
+    }
+
+    clergymen = {
+        culture = thai
+        religion = orthodox
+        size = 95
+    }
+
+    artisans = {
+        culture = thai
+        religion = orthodox
+        size = 665
+    }
+
+    farmers = {
+        culture = thai
+        religion = orthodox
+        size = 12540
+    }
+
+    aristocrats = {
+        culture = thai
+        religion = orthodox
+        size = 138
+    }
+
+    farmers = {
+        culture = thai
+        religion = orthodox
+        size = 5600
+    }
+
+    clergymen = {
+        culture = thai
+        religion = orthodox
+        size = 66
+    }
+
+    artisans = {
+        culture = thai
+        religion = orthodox
+        size = 328
+    }
+
+    soldiers = {
+        culture = thai
+        religion = orthodox
+        size = 66
+    }
+
+    farmers = {
+        culture = thai
+        religion = orthodox
+        size = 5953
+    }
+
+    clergymen = {
+        culture = thai
+        religion = orthodox
+        size = 3
+    }
+
+    artisans = {
+        culture = thai
+        religion = orthodox
+        size = 63
+    }
+
+    farmers = {
+        culture = thai
+        religion = orthodox
+        size = 35
+    }
+
+    clergymen = {
+        culture = thai
+        religion = orthodox
+        size = 3
+    }
+
+    artisans = {
+        culture = thai
+        religion = orthodox
+        size = 63
+    }
+
+    farmers = {
+        culture = thai
+        religion = orthodox
+        size = 35
+    }
+
+    clergymen = {
+        culture = thai
+        religion = orthodox
+        size = 5
+    }
+
+    artisans = {
+        culture = thai
+        religion = orthodox
+        size = 35
+    }
+
+    farmers = {
+        culture = thai
+        religion = orthodox
+        size = 660
+    }
+}
+#Cao Bang (272000/68000 POPS)
+1371 = {
+    aristocrats = {
+        culture = thai
+        religion = orthodox
+        size = 997
+    }
+
+    clergymen = {
+        culture = thai
+        religion = orthodox
+        size = 475
+    }
+
+    artisans = {
+        culture = thai
+        religion = orthodox
+        size = 2470
+    }
+
+    soldiers = {
+        culture = thai
+        religion = orthodox
+        size = 1045
+    }
+
+    farmers = {
+        culture = thai
+        religion = orthodox
+        size = 44460
+    }
+
+    slaves = {
+        culture = thai
+        religion = orthodox
+        size = 1900
+    }
+
+    clergymen = {
+        culture = thai
+        religion = orthodox
+        size = 71
+    }
+
+    artisans = {
+        culture = thai
+        religion = orthodox
+        size = 285
+    }
+
+    farmers = {
+        culture = thai
+        religion = orthodox
+        size = 5344
+    }
+
+    aristocrats = {
+        culture = thai
+        religion = orthodox
+        size = 190
+    }
+
+    clergymen = {
+        culture = thai
+        religion = orthodox
+        size = 95
+    }
+
+    artisans = {
+        culture = thai
+        religion = orthodox
+        size = 475
+    }
+
+    soldiers = {
+        culture = thai
+        religion = orthodox
+        size = 95
+    }
+
+    farmers = {
+        culture = thai
+        religion = orthodox
+        size = 8645
+    }
+
+    aristocrats = {
+        culture = thai
+        religion = orthodox
+        size = 53
+    }
+
+    clergymen = {
+        culture = thai
+        religion = orthodox
+        size = 25
+    }
+
+    artisans = {
+        culture = thai
+        religion = orthodox
+        size = 130
+    }
+
+    soldiers = {
+        culture = thai
+        religion = orthodox
+        size = 55
+    }
+
+    farmers = {
+        culture = thai
+        religion = orthodox
+        size = 2340
+    }
+
+    slaves = {
+        culture = thai
+        religion = orthodox
+        size = 100
+    }
+
+    clergymen = {
+        culture = thai
+        religion = orthodox
+        size = 4
+    }
+
+    artisans = {
+        culture = thai
+        religion = orthodox
+        size = 15
+    }
+
+    farmers = {
+        culture = thai
+        religion = orthodox
+        size = 281
+    }
+
+    aristocrats = {
+        culture = thai
+        religion = orthodox
+        size = 10
+    }
+
+    clergymen = {
+        culture = thai
+        religion = orthodox
+        size = 5
+    }
+
+    artisans = {
+        culture = thai
+        religion = orthodox
+        size = 25
+    }
+
+    soldiers = {
+        culture = thai
+        religion = orthodox
+        size = 5
+    }
+
+    farmers = {
+        culture = thai
+        religion = orthodox
+        size = 455
+    }
+}
+#Son La (300000/75000 POPS)
+1372 = {
+    aristocrats = {
+        culture = thai
+        religion = orthodox
+        size = 1045
+    }
+
+    clergymen = {
+        culture = thai
+        religion = orthodox
+        size = 522
+    }
+
+    artisans = {
+        culture = thai
+        religion = orthodox
+        size = 2565
+    }
+
+    soldiers = {
+        culture = thai
+        religion = orthodox
+        size = 1045
+    }
+
+    farmers = {
+        culture = thai
+        religion = orthodox
+        size = 46217
+    }
+
+    slaves = {
+        culture = thai
+        religion = orthodox
+        size = 1045
+    }
+
+    clergymen = {
+        culture = thai
+        religion = orthodox
+        size = 71
+    }
+
+    artisans = {
+        culture = thai
+        religion = orthodox
+        size = 285
+    }
+
+    farmers = {
+        culture = thai
+        religion = orthodox
+        size = 5344
+    }
+
+    aristocrats = {
+        culture = thai
+        religion = orthodox
+        size = 261
+    }
+
+    clergymen = {
+        culture = thai
+        religion = orthodox
+        size = 119
+    }
+
+    artisans = {
+        culture = thai
+        religion = orthodox
+        size = 665
+    }
+
+    soldiers = {
+        culture = thai
+        religion = orthodox
+        size = 142
+    }
+
+    farmers = {
+        culture = thai
+        religion = orthodox
+        size = 12112
+    }
+
+    aristocrats = {
+        culture = thai
+        religion = orthodox
+        size = 55
+    }
+
+    clergymen = {
+        culture = thai
+        religion = orthodox
+        size = 28
+    }
+
+    artisans = {
+        culture = thai
+        religion = orthodox
+        size = 135
+    }
+
+    soldiers = {
+        culture = thai
+        religion = orthodox
+        size = 55
+    }
+
+    farmers = {
+        culture = thai
+        religion = orthodox
+        size = 2433
+    }
+
+    slaves = {
+        culture = thai
+        religion = orthodox
+        size = 55
+    }
+
+    clergymen = {
+        culture = thai
+        religion = orthodox
+        size = 4
+    }
+
+    artisans = {
+        culture = thai
+        religion = orthodox
+        size = 15
+    }
+
+    farmers = {
+        culture = thai
+        religion = orthodox
+        size = 281
+    }
+
+    aristocrats = {
+        culture = thai
+        religion = orthodox
+        size = 14
+    }
+
+    clergymen = {
+        culture = thai
+        religion = orthodox
+        size = 6
+    }
+
+    artisans = {
+        culture = thai
+        religion = orthodox
+        size = 35
+    }
+
+    soldiers = {
+        culture = thai
+        religion = orthodox
+        size = 8
+    }
+
+    farmers = {
+        culture = thai
+        religion = orthodox
+        size = 638
+    }
+}
+#Lang Son (324000/81000 POPS)
+1373 = {
+    aristocrats = {
+        culture = thai
+        religion = orthodox
+        size = 1354
+    }
+
+    clergymen = {
+        culture = thai
+        religion = orthodox
+        size = 665
+    }
+
+    artisans = {
+        culture = thai
+        religion = orthodox
+        size = 3277
+    }
+
+    soldiers = {
+        culture = thai
+        religion = orthodox
+        size = 1045
+    }
+
+    farmers = {
+        culture = thai
+        religion = orthodox
+        size = 59285
+    }
+
+    slaves = {
+        culture = thai
+        religion = orthodox
+        size = 1900
+    }
+
+    clergymen = {
+        culture = thai
+        religion = orthodox
+        size = 47
+    }
+
+    artisans = {
+        culture = thai
+        religion = orthodox
+        size = 332
+    }
+
+    farmers = {
+        culture = thai
+        religion = orthodox
+        size = 6270
+    }
+
+    clergymen = {
+        culture = thai
+        religion = orthodox
+        size = 71
+    }
+
+    artisans = {
+        culture = thai
+        religion = orthodox
+        size = 1567
+    }
+
+    farmers = {
+        culture = thai
+        religion = orthodox
+        size = 1211
+    }
+
+    aristocrats = {
+        culture = thai
+        religion = orthodox
+        size = 71
+    }
+
+    clergymen = {
+        culture = thai
+        religion = orthodox
+        size = 35
+    }
+
+    artisans = {
+        culture = thai
+        religion = orthodox
+        size = 173
+    }
+
+    soldiers = {
+        culture = thai
+        religion = orthodox
+        size = 55
+    }
+
+    farmers = {
+        culture = thai
+        religion = orthodox
+        size = 3120
+    }
+
+    slaves = {
+        culture = thai
+        religion = orthodox
+        size = 100
+    }
+
+    clergymen = {
+        culture = thai
+        religion = orthodox
+        size = 3
+    }
+
+    artisans = {
+        culture = thai
+        religion = orthodox
+        size = 18
+    }
+
+    farmers = {
+        culture = thai
+        religion = orthodox
+        size = 330
+    }
+
+    clergymen = {
+        culture = thai
+        religion = orthodox
+        size = 4
+    }
+
+    artisans = {
+        culture = thai
+        religion = orthodox
+        size = 83
+    }
+
+    farmers = {
+        culture = thai
+        religion = orthodox
+        size = 64
+    }
+}
+#Thanh Hoa (484000/121000 POPS)
+1374 = {
+    aristocrats = {
+        culture = thai
+        religion = orthodox
+        size = 2137
+    }
+
+    clergymen = {
+        culture = thai
+        religion = orthodox
+        size = 1069
+    }
+
+    artisans = {
+        culture = thai
+        religion = orthodox
+        size = 5225
+    }
+
+    soldiers = {
+        culture = thai
+        religion = orthodox
+        size = 1045
+    }
+
+    farmers = {
+        culture = thai
+        religion = orthodox
+        size = 95024
+    }
+
+    slaves = {
+        culture = thai
+        religion = orthodox
+        size = 2850
+    }
+
+    clergymen = {
+        culture = thai
+        religion = orthodox
+        size = 47
+    }
+
+    artisans = {
+        culture = thai
+        religion = orthodox
+        size = 522
+    }
+
+    farmers = {
+        culture = thai
+        religion = orthodox
+        size = 9880
+    }
+
+    aristocrats = {
+        culture = thai
+        religion = orthodox
+        size = 113
+    }
+
+    clergymen = {
+        culture = thai
+        religion = orthodox
+        size = 56
+    }
+
+    artisans = {
+        culture = thai
+        religion = orthodox
+        size = 275
+    }
+
+    soldiers = {
+        culture = thai
+        religion = orthodox
+        size = 55
+    }
+
+    farmers = {
+        culture = thai
+        religion = orthodox
+        size = 5001
+    }
+
+    slaves = {
+        culture = thai
+        religion = orthodox
+        size = 150
+    }
+
+    clergymen = {
+        culture = thai
+        religion = orthodox
+        size = 3
+    }
+
+    artisans = {
+        culture = thai
+        religion = orthodox
+        size = 28
+    }
+
+    farmers = {
+        culture = thai
+        religion = orthodox
+        size = 520
+    }
+}
+#Annam Region (2148000)
+#under the rule of Annam in 1836
+#Hue (1080000/270000 POPS)
+1375 = {
+    aristocrats = {
+        culture = thai
+        religion = orthodox
+        size = 4512
+    }
+
+    bureaucrats = {
+        culture = thai
+        religion = orthodox
+        size = 807
+    }
+
+    officers = {
+        culture = thai
+        religion = orthodox
+        size = 499
+    }
+
+    clergymen = {
+        culture = thai
+        religion = orthodox
+        size = 2137
+    }
+
+    artisans = {
+        culture = thai
+        religion = orthodox
+        size = 7101
+    }
+
+    soldiers = {
+        culture = thai
+        religion = orthodox
+        size = 2137
+    }
+
+    farmers = {
+        culture = thai
+        religion = orthodox
+        size = 194655
+    }
+
+    slaves = {
+        culture = thai
+        religion = orthodox
+        size = 8550
+    }
+
+    clergymen = {
+        culture = thai
+        religion = orthodox
+        size = 214
+    }
+
+    artisans = {
+        culture = thai
+        religion = orthodox
+        size = 974
+    }
+
+    farmers = {
+        culture = thai
+        religion = orthodox
+        size = 28262
+    }
+
+    clergymen = {
+        culture = thai
+        religion = orthodox
+        size = 71
+    }
+
+    artisans = {
+        culture = thai
+        religion = orthodox
+        size = 3800
+    }
+
+    farmers = {
+        culture = thai
+        religion = orthodox
+        size = 2779
+    }
+
+    aristocrats = {
+        culture = thai
+        religion = orthodox
+        size = 238
+    }
+
+    bureaucrats = {
+        culture = thai
+        religion = orthodox
+        size = 43
+    }
+
+    officers = {
+        culture = thai
+        religion = orthodox
+        size = 26
+    }
+
+    clergymen = {
+        culture = thai
+        religion = orthodox
+        size = 113
+    }
+
+    artisans = {
+        culture = thai
+        religion = orthodox
+        size = 374
+    }
+
+    soldiers = {
+        culture = thai
+        religion = orthodox
+        size = 113
+    }
+
+    farmers = {
+        culture = thai
+        religion = orthodox
+        size = 10245
+    }
+
+    slaves = {
+        culture = thai
+        religion = orthodox
+        size = 450
+    }
+
+    clergymen = {
+        culture = thai
+        religion = orthodox
+        size = 11
+    }
+
+    artisans = {
+        culture = thai
+        religion = orthodox
+        size = 51
+    }
+
+    farmers = {
+        culture = thai
+        religion = orthodox
+        size = 1488
+    }
+
+    clergymen = {
+        culture = thai
+        religion = orthodox
+        size = 4
+    }
+
+    artisans = {
+        culture = thai
+        religion = orthodox
+        size = 200
+    }
+
+    farmers = {
+        culture = thai
+        religion = orthodox
+        size = 146
+    }
+}
+#Vinh (524000/131000 POPS)
+1376 = {
+    aristocrats = {
+        culture = thai
+        religion = orthodox
+        size = 2375
+    }
+
+    clergymen = {
+        culture = thai
+        religion = orthodox
+        size = 1164
+    }
+
+    artisans = {
+        culture = thai
+        religion = orthodox
+        size = 5842
+    }
+
+    soldiers = {
+        culture = thai
+        religion = orthodox
+        size = 1187
+    }
+
+    farmers = {
+        culture = thai
+        religion = orthodox
+        size = 106281
+    }
+
+    clergymen = {
+        culture = thai
+        religion = orthodox
+        size = 47
+    }
+
+    artisans = {
+        culture = thai
+        religion = orthodox
+        size = 380
+    }
+
+    farmers = {
+        culture = thai
+        religion = orthodox
+        size = 7172
+    }
+
+    aristocrats = {
+        culture = thai
+        religion = orthodox
+        size = 125
+    }
+
+    clergymen = {
+        culture = thai
+        religion = orthodox
+        size = 61
+    }
+
+    artisans = {
+        culture = thai
+        religion = orthodox
+        size = 308
+    }
+
+    soldiers = {
+        culture = thai
+        religion = orthodox
+        size = 63
+    }
+
+    farmers = {
+        culture = thai
+        religion = orthodox
+        size = 5594
+    }
+
+    clergymen = {
+        culture = thai
+        religion = orthodox
+        size = 3
+    }
+
+    artisans = {
+        culture = thai
+        religion = orthodox
+        size = 20
+    }
+
+    farmers = {
+        culture = thai
+        religion = orthodox
+        size = 378
+    }
+}
+#Tourane (276000/69000 POPS)
+1377 = {
+    aristocrats = {
+        culture = thai
+        religion = orthodox
+        size = 760
+    }
+
+    clergymen = {
+        culture = thai
+        religion = orthodox
+        size = 380
+    }
+
+    artisans = {
+        culture = thai
+        religion = orthodox
+        size = 1900
+    }
+
+    soldiers = {
+        culture = thai
+        religion = orthodox
+        size = 1045
+    }
+
+    farmers = {
+        culture = thai
+        religion = orthodox
+        size = 34010
+    }
+
+    slaves = {
+        culture = thai
+        religion = orthodox
+        size = 1900
+    }
+
+    clergymen = {
+        culture = thai
+        religion = orthodox
+        size = 47
+    }
+
+    artisans = {
+        culture = thai
+        religion = orthodox
+        size = 190
+    }
+
+    farmers = {
+        culture = thai
+        religion = orthodox
+        size = 3562
+    }
+
+    aristocrats = {
+        culture = thai
+        religion = orthodox
+        size = 427
+    }
+
+    clergymen = {
+        culture = thai
+        religion = orthodox
+        size = 214
+    }
+
+    artisans = {
+        culture = thai
+        religion = orthodox
+        size = 1045
+    }
+
+    soldiers = {
+        culture = thai
+        religion = orthodox
+        size = 214
+    }
+
+    farmers = {
+        culture = thai
+        religion = orthodox
+        size = 18976
+    }
+
+    clergymen = {
+        culture = thai
+        religion = orthodox
+        size = 24
+    }
+
+    artisans = {
+        culture = thai
+        religion = orthodox
+        size = 522
+    }
+
+    farmers = {
+        culture = thai
+        religion = orthodox
+        size = 404
+    }
+
+    aristocrats = {
+        culture = thai
+        religion = orthodox
+        size = 40
+    }
+
+    clergymen = {
+        culture = thai
+        religion = orthodox
+        size = 20
+    }
+
+    artisans = {
+        culture = thai
+        religion = orthodox
+        size = 100
+    }
+
+    soldiers = {
+        culture = thai
+        religion = orthodox
+        size = 55
+    }
+
+    farmers = {
+        culture = thai
+        religion = orthodox
+        size = 1790
+    }
+
+    slaves = {
+        culture = thai
+        religion = orthodox
+        size = 100
+    }
+
+    clergymen = {
+        culture = thai
+        religion = orthodox
+        size = 3
+    }
+
+    artisans = {
+        culture = thai
+        religion = orthodox
+        size = 10
+    }
+
+    farmers = {
+        culture = thai
+        religion = orthodox
+        size = 188
+    }
+
+    aristocrats = {
+        culture = thai
+        religion = orthodox
+        size = 23
+    }
+
+    clergymen = {
+        culture = thai
+        religion = orthodox
+        size = 11
+    }
+
+    artisans = {
+        culture = thai
+        religion = orthodox
+        size = 55
+    }
+
+    soldiers = {
+        culture = thai
+        religion = orthodox
+        size = 11
+    }
+
+    farmers = {
+        culture = thai
+        religion = orthodox
+        size = 999
+    }
+
+    clergymen = {
+        culture = thai
+        religion = orthodox
+        size = 1
+    }
+
+    artisans = {
+        culture = thai
+        religion = orthodox
+        size = 28
+    }
+
+    farmers = {
+        culture = thai
+        religion = orthodox
+        size = 21
+    }
+}
+#Pleiku (148000 37000 POPS)
+1378 = {
+    aristocrats = {
+        culture = thai
+        religion = orthodox
+        size = 665
+    }
+
+    clergymen = {
+        culture = thai
+        religion = orthodox
+        size = 309
+    }
+
+    artisans = {
+        culture = thai
+        religion = orthodox
+        size = 1615
+    }
+
+    soldiers = {
+        culture = thai
+        religion = orthodox
+        size = 332
+    }
+
+    farmers = {
+        culture = thai
+        religion = orthodox
+        size = 29379
+    }
+
+    slaves = {
+        culture = thai
+        religion = orthodox
+        size = 1900
+    }
+
+    clergymen = {
+        culture = thai
+        religion = orthodox
+        size = 47
+    }
+
+    artisans = {
+        culture = thai
+        religion = orthodox
+        size = 190
+    }
+
+    farmers = {
+        culture = thai
+        religion = orthodox
+        size = 3562
+    }
+
+    aristocrats = {
+        culture = thai
+        religion = orthodox
+        size = 35
+    }
+
+    clergymen = {
+        culture = thai
+        religion = orthodox
+        size = 16
+    }
+
+    artisans = {
+        culture = thai
+        religion = orthodox
+        size = 85
+    }
+
+    soldiers = {
+        culture = thai
+        religion = orthodox
+        size = 18
+    }
+
+    farmers = {
+        culture = thai
+        religion = orthodox
+        size = 1546
+    }
+
+    slaves = {
+        culture = thai
+        religion = orthodox
+        size = 100
+    }
+
+    clergymen = {
+        culture = thai
+        religion = orthodox
+        size = 3
+    }
+
+    artisans = {
+        culture = thai
+        religion = orthodox
+        size = 10
+    }
+
+    farmers = {
+        culture = thai
+        religion = orthodox
+        size = 188
+    }
+}
+#Quinhon (120000/30000 POPS)
+1379 = {
+    aristocrats = {
+        culture = thai
+        religion = orthodox
+        size = 142
+    }
+
+    clergymen = {
+        culture = thai
+        religion = orthodox
+        size = 47
+    }
+
+    artisans = {
+        culture = thai
+        religion = orthodox
+        size = 285
+    }
+
+    soldiers = {
+        culture = thai
+        religion = orthodox
+        size = 71
+    }
+
+    farmers = {
+        culture = thai
+        religion = orthodox
+        size = 5154
+    }
+
+    aristocrats = {
+        culture = thai
+        religion = orthodox
+        size = 475
+    }
+
+    clergymen = {
+        culture = thai
+        religion = orthodox
+        size = 214
+    }
+
+    artisans = {
+        culture = thai
+        religion = orthodox
+        size = 1140
+    }
+
+    soldiers = {
+        culture = thai
+        religion = orthodox
+        size = 237
+    }
+
+    farmers = {
+        culture = thai
+        religion = orthodox
+        size = 20734
+    }
+
+    aristocrats = {
+        culture = thai
+        religion = orthodox
+        size = 8
+    }
+
+    clergymen = {
+        culture = thai
+        religion = orthodox
+        size = 3
+    }
+
+    artisans = {
+        culture = thai
+        religion = orthodox
+        size = 15
+    }
+
+    soldiers = {
+        culture = thai
+        religion = orthodox
+        size = 4
+    }
+
+    farmers = {
+        culture = thai
+        religion = orthodox
+        size = 271
+    }
+
+    aristocrats = {
+        culture = thai
+        religion = orthodox
+        size = 25
+    }
+
+    clergymen = {
+        culture = thai
+        religion = orthodox
+        size = 11
+    }
+
+    artisans = {
+        culture = thai
+        religion = orthodox
+        size = 60
+    }
+
+    soldiers = {
+        culture = thai
+        religion = orthodox
+        size = 13
+    }
+
+    farmers = {
+        culture = thai
+        religion = orthodox
+        size = 1091
+    }
+}
+#Cochinchina Region (1384000)
+#under the rule of Annam in 1836
+#Saigon (848000/212000 POPS)
+1380 = {
+    aristocrats = {
+        culture = thai
+        religion = orthodox
+        size = 3420
+    }
+
+    farmers = {
+        culture = thai
+        religion = orthodox
+        size = 87400
+    }
+
+    bureaucrats = {
+        culture = thai
+        religion = orthodox
+        size = 309
+    }
+
+    officers = {
+        culture = thai
+        religion = orthodox
+        size = 285
+    }
+
+    clergymen = {
+        culture = thai
+        religion = orthodox
+        size = 1686
+    }
+
+    artisans = {
+        culture = thai
+        religion = orthodox
+        size = 7125
+    }
+
+    soldiers = {
+        culture = thai
+        religion = orthodox
+        size = 1686
+    }
+
+    farmers = {
+        culture = thai
+        religion = orthodox
+        size = 153639
+    }
+
+    slaves = {
+        culture = thai
+        religion = orthodox
+        size = 7600
+    }
+
+    clergymen = {
+        culture = thai
+        religion = orthodox
+        size = 71
+    }
+
+    artisans = {
+        culture = thai
+        religion = orthodox
+        size = 1995
+    }
+
+    farmers = {
+        culture = thai
+        religion = orthodox
+        size = 1734
+    }
+
+    clergymen = {
+        culture = thai
+        religion = orthodox
+        size = 47
+    }
+
+    artisans = {
+        culture = thai
+        religion = orthodox
+        size = 1520
+    }
+
+    farmers = {
+        culture = thai
+        religion = orthodox
+        size = 1282
+    }
+
+    clergymen = {
+        culture = thai
+        religion = orthodox
+        size = 119
+    }
+
+    artisans = {
+        culture = thai
+        religion = orthodox
+        size = 1045
+    }
+
+    farmers = {
+        culture = thai
+        religion = orthodox
+        size = 17931
+    }
+
+    aristocrats = {
+        culture = thai
+        religion = orthodox
+        size = 180
+    }
+
+    farmers = {
+        culture = thai
+        religion = orthodox
+        size = 4600
+    }
+
+    bureaucrats = {
+        culture = thai
+        religion = orthodox
+        size = 16
+    }
+
+    officers = {
+        culture = thai
+        religion = orthodox
+        size = 15
+    }
+
+    clergymen = {
+        culture = thai
+        religion = orthodox
+        size = 89
+    }
+
+    artisans = {
+        culture = thai
+        religion = orthodox
+        size = 375
+    }
+
+    soldiers = {
+        culture = thai
+        religion = orthodox
+        size = 89
+    }
+
+    farmers = {
+        culture = thai
+        religion = orthodox
+        size = 8086
+    }
+
+    slaves = {
+        culture = thai
+        religion = orthodox
+        size = 400
+    }
+
+    clergymen = {
+        culture = thai
+        religion = orthodox
+        size = 4
+    }
+
+    artisans = {
+        culture = thai
+        religion = orthodox
+        size = 105
+    }
+
+    farmers = {
+        culture = thai
+        religion = orthodox
+        size = 91
+    }
+
+    clergymen = {
+        culture = thai
+        religion = orthodox
+        size = 3
+    }
+
+    artisans = {
+        culture = thai
+        religion = orthodox
+        size = 80
+    }
+
+    farmers = {
+        culture = thai
+        religion = orthodox
+        size = 68
+    }
+
+    clergymen = {
+        culture = thai
+        religion = orthodox
+        size = 6
+    }
+
+    artisans = {
+        culture = thai
+        religion = orthodox
+        size = 55
+    }
+
+    farmers = {
+        culture = thai
+        religion = orthodox
+        size = 944
+    }
+}
+#Dongquai (244000/61000 POPS)
+1381 = {
+    aristocrats = {
+        culture = thai
+        religion = orthodox
+        size = 855
+    }
+
+    clergymen = {
+        culture = thai
+        religion = orthodox
+        size = 451
+    }
+
+    artisans = {
+        culture = thai
+        religion = orthodox
+        size = 2280
+    }
+
+    soldiers = {
+        culture = thai
+        religion = orthodox
+        size = 451
+    }
+
+    farmers = {
+        culture = thai
+        religion = orthodox
+        size = 41562
+    }
+
+    clergymen = {
+        culture = thai
+        religion = orthodox
+        size = 47
+    }
+
+    artisans = {
+        culture = thai
+        religion = orthodox
+        size = 237
+    }
+
+    farmers = {
+        culture = thai
+        religion = orthodox
+        size = 4465
+    }
+
+    aristocrats = {
+        culture = thai
+        religion = orthodox
+        size = 166
+    }
+
+    clergymen = {
+        culture = thai
+        religion = orthodox
+        size = 71
+    }
+
+    artisans = {
+        culture = thai
+        religion = orthodox
+        size = 380
+    }
+
+    soldiers = {
+        culture = thai
+        religion = orthodox
+        size = 71
+    }
+
+    farmers = {
+        culture = thai
+        religion = orthodox
+        size = 6911
+    }
+
+    aristocrats = {
+        culture = thai
+        religion = orthodox
+        size = 45
+    }
+
+    clergymen = {
+        culture = thai
+        religion = orthodox
+        size = 24
+    }
+
+    artisans = {
+        culture = thai
+        religion = orthodox
+        size = 120
+    }
+
+    soldiers = {
+        culture = thai
+        religion = orthodox
+        size = 24
+    }
+
+    farmers = {
+        culture = thai
+        religion = orthodox
+        size = 2188
+    }
+
+    clergymen = {
+        culture = thai
+        religion = orthodox
+        size = 3
+    }
+
+    artisans = {
+        culture = thai
+        religion = orthodox
+        size = 13
+    }
+
+    farmers = {
+        culture = thai
+        religion = orthodox
+        size = 235
+    }
+
+    aristocrats = {
+        culture = thai
+        religion = orthodox
+        size = 9
+    }
+
+    clergymen = {
+        culture = thai
+        religion = orthodox
+        size = 4
+    }
+
+    artisans = {
+        culture = thai
+        religion = orthodox
+        size = 20
+    }
+
+    soldiers = {
+        culture = thai
+        religion = orthodox
+        size = 4
+    }
+
+    farmers = {
+        culture = thai
+        religion = orthodox
+        size = 364
+    }
+}
+#Hatien (172000/43000 POPS)
+1382 = {
+    aristocrats = {
+        culture = thai
+        religion = orthodox
+        size = 285
+    }
+
+    clergymen = {
+        culture = thai
+        religion = orthodox
+        size = 119
+    }
+
+    artisans = {
+        culture = thai
+        religion = orthodox
+        size = 665
+    }
+
+    soldiers = {
+        culture = thai
+        religion = orthodox
+        size = 142
+    }
+
+    farmers = {
+        culture = thai
+        religion = orthodox
+        size = 12089
+    }
+
+    clergymen = {
+        culture = thai
+        religion = orthodox
+        size = 285
+    }
+
+    artisans = {
+        culture = thai
+        religion = orthodox
+        size = 1377
+    }
+
+    soldiers = {
+        culture = thai
+        religion = orthodox
+        size = 237
+    }
+
+    farmers = {
+        culture = thai
+        religion = orthodox
+        size = 25650
+    }
+
+    aristocrats = {
+        culture = thai
+        religion = orthodox
+        size = 15
+    }
+
+    clergymen = {
+        culture = thai
+        religion = orthodox
+        size = 6
+    }
+
+    artisans = {
+        culture = thai
+        religion = orthodox
+        size = 35
+    }
+
+    soldiers = {
+        culture = thai
+        religion = orthodox
+        size = 8
+    }
+
+    farmers = {
+        culture = thai
+        religion = orthodox
+        size = 636
+    }
+
+    clergymen = {
+        culture = thai
+        religion = orthodox
+        size = 15
+    }
+
+    artisans = {
+        culture = thai
+        religion = orthodox
+        size = 73
+    }
+
+    soldiers = {
+        culture = thai
+        religion = orthodox
+        size = 13
+    }
+
+    farmers = {
+        culture = thai
+        religion = orthodox
+        size = 1350
+    }
+}
+#Vinhlong (120000/30000 POPS)
+1383 = {
+    aristocrats = {
+        culture = thai
+        religion = orthodox
+        size = 285
+    }
+
+    clergymen = {
+        culture = thai
+        religion = orthodox
+        size = 119
+    }
+
+    artisans = {
+        culture = thai
+        religion = orthodox
+        size = 665
+    }
+
+    soldiers = {
+        culture = thai
+        religion = orthodox
+        size = 1045
+    }
+
+    farmers = {
+        culture = thai
+        religion = orthodox
+        size = 11281
+    }
+
+    clergymen = {
+        culture = thai
+        religion = orthodox
+        size = 142
+    }
+
+    artisans = {
+        culture = thai
+        religion = orthodox
+        size = 760
+    }
+
+    soldiers = {
+        culture = thai
+        religion = orthodox
+        size = 142
+    }
+
+    farmers = {
+        culture = thai
+        religion = orthodox
+        size = 14155
+    }
+
+    aristocrats = {
+        culture = thai
+        religion = orthodox
+        size = 15
+    }
+
+    clergymen = {
+        culture = thai
+        religion = orthodox
+        size = 6
+    }
+
+    artisans = {
+        culture = thai
+        religion = orthodox
+        size = 35
+    }
+
+    soldiers = {
+        culture = thai
+        religion = orthodox
+        size = 55
+    }
+
+    farmers = {
+        culture = thai
+        religion = orthodox
+        size = 594
+    }
+
+    clergymen = {
+        culture = thai
+        religion = orthodox
+        size = 8
+    }
+
+    artisans = {
+        culture = thai
+        religion = orthodox
+        size = 40
+    }
+
+    soldiers = {
+        culture = thai
+        religion = orthodox
+        size = 8
+    }
+
+    farmers = {
+        culture = thai
+        religion = orthodox
+        size = 745
+    }
+}

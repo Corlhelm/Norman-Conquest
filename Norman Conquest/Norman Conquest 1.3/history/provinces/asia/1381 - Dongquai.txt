@@ -1,0 +1,6 @@
+owner = SPA
+controller = SPA
+add_core = DAI
+trade_goods = tea
+life_rating = 35
+

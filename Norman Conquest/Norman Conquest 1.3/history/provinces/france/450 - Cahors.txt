@@ -1,0 +1,7 @@
+owner = APR
+controller = APR
+add_core = APR
+trade_goods = timber
+life_rating = 34
+
+

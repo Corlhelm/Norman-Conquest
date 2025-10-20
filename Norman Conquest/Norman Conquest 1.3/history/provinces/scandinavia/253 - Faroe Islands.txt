@@ -1,0 +1,5 @@
+owner = ICL
+controller = ICL
+add_core = ICL
+life_rating = 35
+trade_goods = fish

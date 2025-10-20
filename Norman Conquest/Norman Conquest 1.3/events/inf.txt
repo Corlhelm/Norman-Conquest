@@ -1,0 +1,22 @@
+country_event = {
+	id = 9999999
+	title = "EVTNAME9999999"
+	desc = "EVTDESC9999999"
+	picture = "Celebration"
+
+	trigger = {
+		year = 2000
+	}
+
+	mean_time_to_happen = {
+		months = 1
+	}
+
+	option = {
+		name = "EVTOPTA9999999"
+		badboy = -100
+		ai_chance = {
+			factor = 1
+		}
+	}
+}

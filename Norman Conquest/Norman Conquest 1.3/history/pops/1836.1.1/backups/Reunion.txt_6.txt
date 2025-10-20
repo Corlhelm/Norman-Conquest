@@ -1,0 +1,142 @@
+#Reunion (98000)
+#Ruled by France 1836
+#Reunion (98000/24500 POPS)
+2126 = {
+    aristocrats = {
+        culture = french
+        religion = orthodox
+        size = 874
+    }
+
+    bureaucrats = {
+        culture = french
+        religion = orthodox
+        size = 108
+    }
+
+    clergymen = {
+        culture = french
+        religion = orthodox
+        size = 88
+    }
+
+    artisans = {
+        culture = french
+        religion = orthodox
+        size = 582
+    }
+
+    soldiers = {
+        culture = french
+        religion = orthodox
+        size = 349
+    }
+
+    farmers = {
+        culture = french
+        religion = orthodox
+        size = 6795
+    }
+
+    clergymen = {
+        culture = afro_antillean
+        religion = orthodox
+        size = 125
+    }
+
+    artisans = {
+        culture = afro_antillean
+        religion = orthodox
+        size = 850
+    }
+
+    soldiers = {
+        culture = afro_antillean
+        religion = orthodox
+        size = 200
+    }
+
+    farmers = {
+        culture = afro_antillean
+        religion = orthodox
+        size = 1825
+    }
+
+    slaves = {
+        culture = afro_antillean
+        religion = orthodox
+        size = 14000
+    }
+
+    aristocrats = {
+        culture = anglois
+        religion = orthodox
+        size = 23
+    }
+
+    bureaucrats = {
+        culture = anglois
+        religion = orthodox
+        size = 3
+    }
+
+    clergymen = {
+        culture = anglois
+        religion = orthodox
+        size = 2
+    }
+
+    artisans = {
+        culture = anglois
+        religion = orthodox
+        size = 15
+    }
+
+    soldiers = {
+        culture = anglois
+        religion = orthodox
+        size = 9
+    }
+
+    farmers = {
+        culture = anglois
+        religion = orthodox
+        size = 175
+    }
+
+    aristocrats = {
+        culture = provencal
+        religion = orthodox
+        size = 22
+    }
+
+    bureaucrats = {
+        culture = provencal
+        religion = orthodox
+        size = 2
+    }
+
+    clergymen = {
+        culture = provencal
+        religion = orthodox
+        size = 2
+    }
+
+    artisans = {
+        culture = provencal
+        religion = orthodox
+        size = 15
+    }
+
+    soldiers = {
+        culture = provencal
+        religion = orthodox
+        size = 9
+    }
+
+    farmers = {
+        culture = provencal
+        religion = orthodox
+        size = 170
+    }
+}

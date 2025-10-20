@@ -1,0 +1,563 @@
+#Cambodia Region (864000)
+#under the rule of Cambodia in 1836
+#Phnom Penh (468000/117000 POPS)
+1364 = {
+    aristocrats = {
+        culture = thai
+        religion = orthodox
+        size = 1900
+    }
+
+    bureaucrats = {
+        culture = thai
+        religion = orthodox
+        size = 142
+    }
+
+    officers = {
+        culture = thai
+        religion = orthodox
+        size = 190
+    }
+
+    clergymen = {
+        culture = thai
+        religion = orthodox
+        size = 1069
+    }
+
+    artisans = {
+        culture = thai
+        religion = orthodox
+        size = 5225
+    }
+
+    soldiers = {
+        culture = thai
+        religion = orthodox
+        size = 3800
+    }
+
+    farmers = {
+        culture = thai
+        religion = orthodox
+        size = 93124
+    }
+
+    slaves = {
+        culture = thai
+        religion = orthodox
+        size = 1900
+    }
+
+    clergymen = {
+        culture = thai
+        religion = orthodox
+        size = 71
+    }
+
+    artisans = {
+        culture = thai
+        religion = orthodox
+        size = 1187
+    }
+
+    farmers = {
+        culture = thai
+        religion = orthodox
+        size = 2541
+    }
+
+    aristocrats = {
+        culture = beifaren
+        religion = orthodox
+        size = 100
+    }
+
+    bureaucrats = {
+        culture = beifaren
+        religion = orthodox
+        size = 8
+    }
+
+    officers = {
+        culture = beifaren
+        religion = orthodox
+        size = 10
+    }
+
+    clergymen = {
+        culture = beifaren
+        religion = orthodox
+        size = 56
+    }
+
+    artisans = {
+        culture = beifaren
+        religion = orthodox
+        size = 275
+    }
+
+    soldiers = {
+        culture = beifaren
+        religion = orthodox
+        size = 200
+    }
+
+    farmers = {
+        culture = beifaren
+        religion = orthodox
+        size = 4901
+    }
+
+    slaves = {
+        culture = beifaren
+        religion = orthodox
+        size = 100
+    }
+
+    clergymen = {
+        culture = beifaren
+        religion = orthodox
+        size = 4
+    }
+
+    artisans = {
+        culture = beifaren
+        religion = orthodox
+        size = 63
+    }
+
+    farmers = {
+        culture = beifaren
+        religion = orthodox
+        size = 134
+    }
+}
+#Kampot (160000/40000 POPS)
+1367 = {
+    aristocrats = {
+        culture = thai
+        religion = orthodox
+        size = 689
+    }
+
+    clergymen = {
+        culture = thai
+        religion = orthodox
+        size = 356
+    }
+
+    artisans = {
+        culture = thai
+        religion = orthodox
+        size = 1662
+    }
+
+    soldiers = {
+        culture = thai
+        religion = orthodox
+        size = 1045
+    }
+
+    farmers = {
+        culture = thai
+        religion = orthodox
+        size = 32442
+    }
+
+    clergymen = {
+        culture = thai
+        religion = orthodox
+        size = 24
+    }
+
+    artisans = {
+        culture = thai
+        religion = orthodox
+        size = 475
+    }
+
+    farmers = {
+        culture = thai
+        religion = orthodox
+        size = 1401
+    }
+
+    aristocrats = {
+        culture = beifaren
+        religion = orthodox
+        size = 36
+    }
+
+    clergymen = {
+        culture = beifaren
+        religion = orthodox
+        size = 19
+    }
+
+    artisans = {
+        culture = beifaren
+        religion = orthodox
+        size = 88
+    }
+
+    soldiers = {
+        culture = beifaren
+        religion = orthodox
+        size = 55
+    }
+
+    farmers = {
+        culture = beifaren
+        religion = orthodox
+        size = 1708
+    }
+
+    clergymen = {
+        culture = beifaren
+        religion = orthodox
+        size = 1
+    }
+
+    artisans = {
+        culture = beifaren
+        religion = orthodox
+        size = 25
+    }
+
+    farmers = {
+        culture = beifaren
+        religion = orthodox
+        size = 74
+    }
+}
+#Stongtreng (84000/21000 POPS)
+1368 = {
+    aristocrats = {
+        culture = thai
+        religion = orthodox
+        size = 285
+    }
+
+    clergymen = {
+        culture = thai
+        religion = orthodox
+        size = 166
+    }
+
+    artisans = {
+        culture = thai
+        religion = orthodox
+        size = 855
+    }
+
+    soldiers = {
+        culture = thai
+        religion = orthodox
+        size = 166
+    }
+
+    farmers = {
+        culture = thai
+        religion = orthodox
+        size = 15627
+    }
+
+    aristocrats = {
+        culture = thai
+        religion = orthodox
+        size = 47
+    }
+
+    clergymen = {
+        culture = thai
+        religion = orthodox
+        size = 47
+    }
+
+    artisans = {
+        culture = thai
+        religion = orthodox
+        size = 119
+    }
+
+    soldiers = {
+        culture = thai
+        religion = orthodox
+        size = 24
+    }
+
+    farmers = {
+        culture = thai
+        religion = orthodox
+        size = 2612
+    }
+
+    aristocrats = {
+        culture = beifaren
+        religion = orthodox
+        size = 15
+    }
+
+    clergymen = {
+        culture = beifaren
+        religion = orthodox
+        size = 9
+    }
+
+    artisans = {
+        culture = beifaren
+        religion = orthodox
+        size = 45
+    }
+
+    soldiers = {
+        culture = beifaren
+        religion = orthodox
+        size = 9
+    }
+
+    farmers = {
+        culture = beifaren
+        religion = orthodox
+        size = 823
+    }
+
+    aristocrats = {
+        culture = beifaren
+        religion = orthodox
+        size = 3
+    }
+
+    clergymen = {
+        culture = beifaren
+        religion = orthodox
+        size = 3
+    }
+
+    artisans = {
+        culture = beifaren
+        religion = orthodox
+        size = 6
+    }
+
+    soldiers = {
+        culture = beifaren
+        religion = orthodox
+        size = 1
+    }
+
+    farmers = {
+        culture = beifaren
+        religion = orthodox
+        size = 138
+    }
+}
+#under the rule of Siam in 1836
+#Battambang (152000/48000 POPS)
+1366 = {
+    aristocrats = {
+        culture = thai
+        religion = orthodox
+        size = 24
+    }
+
+    bureaucrats = {
+        culture = thai
+        religion = orthodox
+        size = 47
+    }
+
+    officers = {
+        culture = thai
+        religion = orthodox
+        size = 71
+    }
+
+    clergymen = {
+        culture = thai
+        religion = orthodox
+        size = 24
+    }
+
+    artisans = {
+        culture = thai
+        religion = orthodox
+        size = 47
+    }
+
+    soldiers = {
+        culture = thai
+        religion = orthodox
+        size = 47
+    }
+
+    farmers = {
+        culture = thai
+        religion = orthodox
+        size = 689
+    }
+
+    aristocrats = {
+        culture = thai
+        religion = orthodox
+        size = 712
+    }
+
+    clergymen = {
+        culture = thai
+        religion = orthodox
+        size = 380
+    }
+
+    artisans = {
+        culture = thai
+        religion = orthodox
+        size = 1900
+    }
+
+    soldiers = {
+        culture = thai
+        religion = orthodox
+        size = 404
+    }
+
+    farmers = {
+        culture = thai
+        religion = orthodox
+        size = 37454
+    }
+
+    slaves = {
+        culture = thai
+        religion = orthodox
+        size = 1045
+    }
+
+    clergymen = {
+        culture = thai
+        religion = orthodox
+        size = 47
+    }
+
+    artisans = {
+        culture = thai
+        religion = orthodox
+        size = 712
+    }
+
+    soldiers = {
+        culture = thai
+        religion = orthodox
+        size = 47
+    }
+
+    farmers = {
+        culture = thai
+        religion = orthodox
+        size = 2042
+    }
+
+    aristocrats = {
+        culture = beifaren
+        religion = orthodox
+        size = 1
+    }
+
+    bureaucrats = {
+        culture = beifaren
+        religion = orthodox
+        size = 3
+    }
+
+    officers = {
+        culture = beifaren
+        religion = orthodox
+        size = 4
+    }
+
+    clergymen = {
+        culture = beifaren
+        religion = orthodox
+        size = 1
+    }
+
+    artisans = {
+        culture = beifaren
+        religion = orthodox
+        size = 3
+    }
+
+    soldiers = {
+        culture = beifaren
+        religion = orthodox
+        size = 3
+    }
+
+    farmers = {
+        culture = beifaren
+        religion = orthodox
+        size = 36
+    }
+
+    aristocrats = {
+        culture = beifaren
+        religion = orthodox
+        size = 38
+    }
+
+    clergymen = {
+        culture = beifaren
+        religion = orthodox
+        size = 20
+    }
+
+    artisans = {
+        culture = beifaren
+        religion = orthodox
+        size = 100
+    }
+
+    soldiers = {
+        culture = beifaren
+        religion = orthodox
+        size = 21
+    }
+
+    farmers = {
+        culture = beifaren
+        religion = orthodox
+        size = 1971
+    }
+
+    slaves = {
+        culture = beifaren
+        religion = orthodox
+        size = 55
+    }
+
+    clergymen = {
+        culture = beifaren
+        religion = orthodox
+        size = 3
+    }
+
+    artisans = {
+        culture = beifaren
+        religion = orthodox
+        size = 38
+    }
+
+    soldiers = {
+        culture = beifaren
+        religion = orthodox
+        size = 3
+    }
+
+    farmers = {
+        culture = beifaren
+        religion = orthodox
+        size = 108
+    }
+}

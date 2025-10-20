@@ -1,0 +1,16 @@
+owner = ALO
+controller = ALO
+add_core = ALO
+trade_goods = wool
+life_rating = 37
+1861.1.1 = {
+	state_building = {
+		level = 1
+		building = fabric_factory
+		upgrade = yes
+	}
+}
+1861.1.1 = { 
+	railroad = 3 
+}
+

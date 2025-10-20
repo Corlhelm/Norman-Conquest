@@ -1,0 +1,64 @@
+#Bermuda Region - 9000
+#Ruled by Britain 1836
+#Bermuda (9000/2250 POPS)
+203 = {
+    clergymen = {
+        culture = afro_celtic
+        religion = orthodox
+        size = 18
+    }
+
+    artisans = {
+        culture = afro_celtic
+        religion = orthodox
+        size = 125
+    }
+
+    soldiers = {
+        culture = afro_celtic
+        religion = orthodox
+        size = 67
+    }
+
+    farmers = {
+        culture = afro_celtic
+        religion = orthodox
+        size = 1387
+    }
+
+    aristocrats = {
+        culture = scottish
+        religion = orthodox
+        size = 31
+    }
+
+    bureaucrats = {
+        culture = scottish
+        religion = orthodox
+        size = 31
+    }
+
+    clergymen = {
+        culture = scottish
+        religion = orthodox
+        size = 31
+    }
+
+    artisans = {
+        culture = scottish
+        religion = orthodox
+        size = 187
+    }
+
+    soldiers = {
+        culture = scottish
+        religion = orthodox
+        size = 67
+    }
+
+    farmers = {
+        culture = scottish
+        religion = orthodox
+        size = 975
+    }
+}

@@ -1,0 +1,7 @@
+owner = NZE
+controller = NZE
+add_core = NZE
+trade_goods = fish
+life_rating = 35
+
+

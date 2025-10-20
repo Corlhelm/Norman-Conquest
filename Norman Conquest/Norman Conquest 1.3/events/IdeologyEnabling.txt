@@ -1,0 +1,122 @@
+#####################
+# Enable Socialists
+#####################
+country_event = {
+	id = 111001
+	title = "Socialism"
+	desc = "Socialism"
+	trigger = {
+		NOT = {
+			is_ideology_enabled = socialist 
+		}
+		year = 1860
+		civilized = yes
+		literacy = 0.1
+	}
+	major = yes
+	fire_only_once = yes
+
+	mean_time_to_happen = {
+		months = 1
+	}
+
+	option = {
+		name = "Oh Wow!"
+		enable_ideology = socialist
+	}
+}
+
+#####################
+# Enable Communists
+#####################
+country_event = {
+	id = 111002
+	title = "Communists"
+	desc = "Communists"
+	picture = "Socialism"
+	
+	trigger = {
+		NOT = {
+			is_ideology_enabled = communist 
+		}
+		year = 1870
+		civilized = yes
+		literacy = 0.1
+	}
+	
+	major = yes
+	fire_only_once = yes
+
+	mean_time_to_happen = {
+		months = 1
+	}
+
+	option = {
+		name = "Yet Another Holodomor"
+		enable_ideology = communist
+	}
+}
+
+##########################
+# Enable Anarcho-Liberal
+##########################
+country_event = {
+	id = 111003
+	title = "AnarchoLiberals"
+	desc = "AnarchoLiberals"
+	picture = "AnarchoLiberals"
+	
+	trigger = {
+		NOT = {
+			is_ideology_enabled = anarcho_liberal 
+		}
+		year = 1848
+		civilized = yes
+		literacy = 0.1
+	}
+	
+	major = yes
+	fire_only_once = yes
+	
+	mean_time_to_happen = {
+		months = 1
+	}
+
+	option = {
+		name = "Schizo Liberals"
+		enable_ideology = anarcho_liberal
+	}
+}
+
+##################
+# Enable Fascist
+##################
+country_event = {
+	id = 111004
+	title = "Fascist"
+	desc = "Fascist"
+	picture = "Fascist"
+	
+	trigger = {
+		NOT = {
+			is_ideology_enabled = fascist 
+		}
+		
+		year = 1885 
+		literacy = 0.1
+		civilized = yes
+
+	}
+	
+	major = yes
+	fire_only_once = yes
+	
+	mean_time_to_happen =  {
+		months = 1
+	}
+
+	option = {
+		name = "Yet Another Holocaust"
+		enable_ideology = fascist
+	}
+}

@@ -1,0 +1,9 @@
+owner = HAL
+controller = HAL
+add_core = HAL
+add_core = NET
+add_core = FRI
+trade_goods = cattle
+life_rating = 37
+1861.1.1 = { railroad = 3 }
+

@@ -1,0 +1,7 @@
+owner = APR
+controller = APR
+add_core = EMP
+colonial = 2
+trade_goods = tobacco
+life_rating = 35
+

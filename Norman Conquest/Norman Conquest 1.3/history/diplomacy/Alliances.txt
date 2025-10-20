@@ -1,0 +1,41 @@
+	
+alliance=
+	{
+		first="CHI"
+		second="KOR"
+		end_date="1936.1.1"
+		start_date="1836.1.1"
+	
+}
+
+alliance=
+	{
+		first="ALO"
+		second="APR"
+		end_date="1936.1.1"
+		start_date="1836.1.1"
+	}
+
+alliance=
+	{
+		first="SPA"
+		second="NRM"
+		end_date="1936.1.1"
+		start_date="1836.1.1"
+	}
+
+alliance=
+	{
+		first="NRM"
+		second="PAP"
+		end_date="1936.1.1"
+		start_date="1836.1.1"
+	}
+
+alliance=
+	{
+		first="PAP"
+		second="SPA"
+		end_date="1936.1.1"
+		start_date="1836.1.1"
+	}

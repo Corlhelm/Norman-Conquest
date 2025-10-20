@@ -1,0 +1,82 @@
+
+leader = {
+	name = "starter 1"
+	picture = spa_gen_espartero
+	type = land
+	date="1835.1.1"
+	personality = defence_1.1
+	background = attack_1.1
+	prestige = 0.1
+}
+leader = {
+	name = "starter 2"
+	picture = spa_gen_serrano
+	type = land
+	date="1835.1.1"
+	personality = defence_1.1
+	background = attack_1.1
+	prestige = 0.1
+}
+leader = {
+	name = "starter 3"
+	picture = spa_gen_narvaez
+	type = land
+	date="1835.1.1"
+	personality = defence_1.1
+	background = attack_1.1
+}
+leader = {
+	name = "starter 4"
+	picture = spa_adm_ulloa
+	type = sea
+	date="1835.1.1"
+	personality = defence_1.1
+	background = attack_1.1
+	prestige = 0.2
+}
+leader = {
+	name = "starter 5"
+	picture = spa_adm_vigodet
+	type = sea
+	date="1835.1.1"
+	personality = defence_1.1
+	background = attack_1.1
+}
+
+#Army
+army = {
+	name = "Army 1"
+	location = 703
+
+	regiment = {
+		name= "6. Regiment"
+		type = artillery
+		home = 703
+	}
+
+	regiment = {
+		name= "7. Regiment"
+		type = artillery
+		home = 704
+
+	regiment = {
+		name= "8. Regiment"
+		type = artillery
+		home = 716
+	}
+
+	regiment = {
+		name= "9. Regiment"
+		type = artillery
+		home = 714
+	}
+
+	regiment = {
+		name= "10. Regiment"
+		type = artillery
+		home = 705
+	}
+	
+}
+
+	

@@ -1,0 +1,7 @@
+owner = HAL
+controller = HAL
+add_core = BER
+trade_goods = grain
+life_rating = 32
+
+

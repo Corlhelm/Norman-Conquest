@@ -1,0 +1,7 @@
+owner = SPA
+controller = SPA
+add_core = OBM
+colonial = 2
+trade_goods = coal
+life_rating = 32
+

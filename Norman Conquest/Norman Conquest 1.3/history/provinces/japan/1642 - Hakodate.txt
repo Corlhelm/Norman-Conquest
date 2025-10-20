@@ -1,0 +1,7 @@
+owner = NZE
+controller = NZE
+add_core = CHO
+colonial = 2
+trade_goods = coal
+life_rating = 32
+

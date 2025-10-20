@@ -1,0 +1,37 @@
+owner = BYZ
+controller = BYZ
+add_core = BYZ
+trade_goods = fruit
+life_rating = 40
+naval_base = 2
+fort = 4
+state_building = {
+	level = 1
+	building = steel_factory
+	upgrade = yes
+}
+state_building = {
+	level = 1
+	building = artillery_factory
+	upgrade = yes
+}
+state_building = {
+	level = 1
+	building = ammunition_factory
+	upgrade = yes
+}
+state_building = {
+	level = 1
+	building = machine_parts_factory
+	upgrade = yes
+}
+	state_building = {
+		level = 1
+		building = canned_food_factory
+		upgrade = yes
+	}
+}
+}
+1861.1.1 = {
+	naval_base = 2
+}

@@ -1,0 +1,1320 @@
+#Gaza Region (872000)
+#uncolonized in 1836
+#Maputo (244000/61000)
+2049 = {
+    aristocrats = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 400
+    }
+
+    clergymen = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 945
+    }
+
+    artisans = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 1600
+    }
+
+    soldiers = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 400
+    }
+
+    farmers = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 28250
+    }
+
+    slaves = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 5000
+    }
+
+    aristocrats = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 250
+    }
+
+    clergymen = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 607
+    }
+
+    artisans = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 1750
+    }
+
+    soldiers = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 250
+    }
+
+    farmers = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 9525
+    }
+
+    slaves = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 13000
+    }
+}
+#Chaimate (280000/70000 POPS)
+2050 = {
+    aristocrats = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 400
+    }
+
+    clergymen = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 945
+    }
+
+    artisans = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 1600
+    }
+
+    soldiers = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 400
+    }
+
+    farmers = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 23250
+    }
+
+    slaves = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 5000
+    }
+
+    aristocrats = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 300
+    }
+
+    clergymen = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 1012
+    }
+
+    artisans = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 1850
+    }
+
+    soldiers = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 400
+    }
+
+    farmers = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 19075
+    }
+
+    slaves = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 16000
+    }
+}
+#Inhambane (176000/44000 POPS)
+2051 = {
+    aristocrats = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 150
+    }
+
+    clergymen = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 337
+    }
+
+    artisans = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 600
+    }
+
+    soldiers = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 150
+    }
+
+    farmers = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 8975
+    }
+
+    slaves = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 2000
+    }
+
+    aristocrats = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 300
+    }
+
+    clergymen = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 810
+    }
+
+    artisans = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 1400
+    }
+
+    soldiers = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 400
+    }
+
+    farmers = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 18600
+    }
+
+    slaves = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 11000
+    }
+}
+#Massekisse (172000/43000 POPS)
+2052 = {
+    aristocrats = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 50
+    }
+
+    clergymen = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 500
+    }
+
+    artisans = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 200
+    }
+
+    soldiers = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 50
+    }
+
+    farmers = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 3650
+    }
+
+    aristocrats = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 350
+    }
+
+    clergymen = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 375
+    }
+
+    artisans = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 1800
+    }
+
+    soldiers = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 400
+    }
+
+    farmers = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 39375
+    }
+
+    slaves = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 22700
+    }
+}
+#Zambezia Region (912000)
+#Ruled (loosely) by Portugal in 1836)
+#Sena (176000/43000 POPS)
+2053 = {
+    aristocrats = {
+        culture = scandinavian
+        religion = orthodox
+        size = 200
+    }
+
+    clergymen = {
+        culture = scandinavian
+        religion = orthodox
+        size = 162
+    }
+
+    bureaucrats = {
+        culture = scandinavian
+        religion = orthodox
+        size = 90
+    }
+
+    artisans = {
+        culture = scandinavian
+        religion = orthodox
+        size = 1100
+    }
+
+    soldiers = {
+        culture = scandinavian
+        religion = orthodox
+        size = 165
+    }
+
+    aristocrats = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 150
+    }
+
+    clergymen = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 405
+    }
+
+    artisans = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 700
+    }
+
+    soldiers = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 150
+    }
+
+    farmers = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 5850
+    }
+
+    slaves = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 8000
+    }
+
+    aristocrats = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 250
+    }
+
+    clergymen = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 540
+    }
+
+    artisans = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 1100
+    }
+
+    soldiers = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 250
+    }
+
+    farmers = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 16700
+    }
+
+    slaves = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 3500
+    }
+
+    clergymen = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 67
+    }
+
+    artisans = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 975
+    }
+}
+#Quelimane (84000/21000 POPS)
+2059 = {
+    aristocrats = {
+        culture = scandinavian
+        religion = orthodox
+        size = 100
+    }
+
+    clergymen = {
+        culture = scandinavian
+        religion = orthodox
+        size = 67
+    }
+
+    artisans = {
+        culture = scandinavian
+        religion = orthodox
+        size = 325
+    }
+
+    soldiers = {
+        culture = scandinavian
+        religion = orthodox
+        size = 55
+    }
+
+    aristocrats = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 150
+    }
+
+    clergymen = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 337
+    }
+
+    artisans = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 650
+    }
+
+    soldiers = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 150
+    }
+
+    farmers = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 9925
+    }
+
+    slaves = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 2000
+    }
+
+    clergymen = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 67
+    }
+
+    artisans = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 975
+    }
+
+    aristocrats = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 75
+    }
+
+    clergymen = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 202
+    }
+
+    artisans = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 350
+    }
+
+    soldiers = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 75
+    }
+
+    farmers = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 1425
+    }
+
+    slaves = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 5000
+    }
+}
+#Uncolonized in 1836
+#Tete (104000/26000 POPS)
+2054 = {
+    aristocrats = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 100
+    }
+
+    clergymen = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 337
+    }
+
+    artisans = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 500
+    }
+
+    soldiers = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 150
+    }
+
+    farmers = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 7125
+    }
+
+    slaves = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 3000
+    }
+
+    aristocrats = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 75
+    }
+
+    clergymen = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 202
+    }
+
+    artisans = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 400
+    }
+
+    soldiers = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 100
+    }
+
+    farmers = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 4850
+    }
+
+    slaves = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 2500
+    }
+
+    aristocrats = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 75
+    }
+
+    clergymen = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 202
+    }
+
+    artisans = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 350
+    }
+
+    soldiers = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 75
+    }
+
+    farmers = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 6425
+    }
+}
+#Songo (164000/41000 POPS)
+2055 = {
+    aristocrats = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 450
+    }
+
+    clergymen = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 400
+    }
+
+    artisans = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 2000
+    }
+
+    soldiers = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 450
+    }
+
+    farmers = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 27700
+    }
+
+    slaves = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 10000
+    }
+}
+#Zombo (104000/26000 POPS)
+2056 = {
+    aristocrats = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 100
+    }
+
+    clergymen = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 100
+    }
+
+    artisans = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 500
+    }
+
+    soldiers = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 100
+    }
+
+    farmers = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 7100
+    }
+
+    slaves = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 2100
+    }
+
+    aristocrats = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 150
+    }
+
+    clergymen = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 125
+    }
+
+    artisans = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 650
+    }
+
+    soldiers = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 150
+    }
+
+    farmers = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 8925
+    }
+
+    slaves = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 3000
+    }
+
+    aristocrats = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 30
+    }
+
+    clergymen = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 60
+    }
+
+    artisans = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 150
+    }
+
+    soldiers = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 50
+    }
+
+    farmers = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 2710
+    }
+}
+#Sofala (144000/36000 POPS)
+2057 = {
+    aristocrats = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 100
+    }
+
+    clergymen = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 270
+    }
+
+    artisans = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 400
+    }
+
+    soldiers = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 100
+    }
+
+    farmers = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 5800
+    }
+
+    slaves = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 2500
+    }
+
+    aristocrats = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 125
+    }
+
+    clergymen = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 270
+    }
+
+    artisans = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 525
+    }
+
+    soldiers = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 150
+    }
+
+    farmers = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 10100
+    }
+
+    aristocrats = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 150
+    }
+
+    clergymen = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 405
+    }
+
+    artisans = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 700
+    }
+
+    soldiers = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 150
+    }
+
+    farmers = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 7850
+    }
+
+    slaves = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 6000
+    }
+
+    clergymen = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 67
+    }
+
+    artisans = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 975
+    }
+}
+#Mossurize (136000/34000 POPS)
+2058 = {
+    aristocrats = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 350
+    }
+
+    clergymen = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 375
+    }
+
+    artisans = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 1750
+    }
+
+    soldiers = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 350
+    }
+
+    farmers = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 21275
+    }
+
+    slaves = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 10000
+    }
+}
+#Mocambique Region (964000)
+#Ruled by Portugal 1836
+#Mocambique (88000/22000 POPS)
+2060 = {
+    aristocrats = {
+        culture = scandinavian
+        religion = orthodox
+        size = 275
+    }
+
+    clergymen = {
+        culture = scandinavian
+        religion = orthodox
+        size = 135
+    }
+
+    bureaucrats = {
+        culture = scandinavian
+        religion = orthodox
+        size = 25
+    }
+
+    artisans = {
+        culture = scandinavian
+        religion = orthodox
+        size = 600
+    }
+
+    soldiers = {
+        culture = scandinavian
+        religion = orthodox
+        size = 55
+    }
+
+    aristocrats = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 200
+    }
+
+    clergymen = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 540
+    }
+
+    artisans = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 1050
+    }
+
+    soldiers = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 250
+    }
+
+    farmers = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 13300
+    }
+
+    slaves = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 6000
+    }
+}
+#uncolonized in 1836
+#Angoche (128000/32000 POPS)
+2061 = {
+    aristocrats = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 100
+    }
+
+    clergymen = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 270
+    }
+
+    artisans = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 700
+    }
+
+    soldiers = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 200
+    }
+
+    farmers = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 4900
+    }
+
+    slaves = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 9000
+    }
+
+    aristocrats = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 150
+    }
+
+    clergymen = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 405
+    }
+
+    artisans = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 750
+    }
+
+    soldiers = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 200
+    }
+
+    farmers = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 12750
+    }
+
+    clergymen = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 202
+    }
+
+    artisans = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 2925
+    }
+}
+#Ibo (208000/52000 POPS)
+2063 = {
+    aristocrats = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 500
+    }
+
+    clergymen = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 1350
+    }
+
+    artisans = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 2500
+    }
+
+    soldiers = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 500
+    }
+
+    farmers = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 36000
+    }
+
+    slaves = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 10000
+    }
+
+    clergymen = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 135
+    }
+
+    artisans = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 1950
+    }
+}
+#Nampula (208000/52000 POPS)
+2064 = {
+    aristocrats = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 250
+    }
+
+    clergymen = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 250
+    }
+
+    artisans = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 1250
+    }
+
+    soldiers = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 300
+    }
+
+    farmers = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 21950
+    }
+
+    slaves = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 1100
+    }
+
+    aristocrats = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 200
+    }
+
+    clergymen = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 200
+    }
+
+    artisans = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 900
+    }
+
+    soldiers = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 200
+    }
+
+    farmers = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 10500
+    }
+
+    slaves = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 7000
+    }
+
+    slaves = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 8000
+    }
+}
+#Milange (108000/27000 POPS)
+2065 = {
+    aristocrats = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 250
+    }
+
+    clergymen = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 675
+    }
+
+    artisans = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 1250
+    }
+
+    soldiers = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 300
+    }
+
+    farmers = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 18450
+    }
+
+    slaves = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 3500
+    }
+
+    aristocrats = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 25
+    }
+
+    clergymen = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 135
+    }
+
+    artisans = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 150
+    }
+
+    soldiers = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 25
+    }
+
+    farmers = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 750
+    }
+
+    slaves = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 2000
+    }
+}
+#Mataka (224000/56000 POPS)
+2581 = {
+    aristocrats = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 450
+    }
+
+    clergymen = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 400
+    }
+
+    artisans = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 2100
+    }
+
+    soldiers = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 450
+    }
+
+    farmers = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 35600
+    }
+
+    slaves = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 2000
+    }
+
+    slaves = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 15000
+    }
+}

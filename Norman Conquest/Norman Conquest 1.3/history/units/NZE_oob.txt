@@ -1,0 +1,192 @@
+army = {
+	name = "First Army"
+	location = 78
+	regiment = {
+		name= "1.1st Division"
+		type = infantry
+		home = 13
+	}
+	regiment = {
+		name= "2.1st Division"
+		type = infantry
+		home = 14
+	}
+	regiment = {
+		name= "3.1st Division"
+		type = infantry
+		home = 20
+	}
+	regiment = {
+		name= "4.1st Division"
+		type = infantry
+		home = 78
+	}
+	regiment = {
+		name= "1.1st Division"
+		type = artillery
+		home = 79
+	}
+	regiment = {
+		name= "2.1st Division"
+		type = artillery
+		home = 80
+	}
+	regiment = {
+		name= "3.1st Division"
+		type = artillery
+		home = 81
+	}
+	regiment = {
+		name= "4.1st Division"
+		type = artillery
+		home = 82
+	}
+	regiment = {
+		name= "5.1st Division"
+		type = artillery
+		home = 83
+	}
+	regiment = {
+		name= "5.1st Division"
+		type = hussar
+		home = 78
+	}
+}
+army = {
+	name = "Second Army"
+	location = 84
+	regiment = {
+		name= "1.1st Division"
+		type = infantry
+		home = 84
+	}
+	regiment = {
+		name= "2.1st Division"
+		type = infantry
+		home = 85
+	}
+	regiment = {
+		name= "3.1st Division"
+		type = infantry
+		home = 86
+	}
+	regiment = {
+		name= "4.1st Division"
+		type = infantry
+		home = 87
+	}
+	regiment = {
+		name= "1.1st Division"
+		type = artillery
+		home = 88
+	}
+	regiment = {
+		name= "2.1st Division"
+		type = artillery
+		home = 89
+	}
+	regiment = {
+		name= "3.1st Division"
+		type = artillery
+		home = 90
+	}
+	regiment = {
+		name= "4.1st Division"
+		type = artillery
+		home = 84
+	}
+	regiment = {
+		name= "5.1st Division"
+		type = artillery
+		home = 87
+	}
+	regiment = {
+		name= "5.1st Division"
+		type = hussar
+		home = 89
+	}
+}
+navy = {
+	name = "Navy"
+	location = 84
+	ship = {
+		name= "manowar"
+		type = manowar
+	}
+	ship = {
+		name= "manowar"
+		type = manowar
+	}
+	ship = {
+		name= "manowar"
+		type = manowar
+	}
+		ship = {
+		name= "manowar"
+		type = manowar
+	}
+	ship = {
+		name= "manowar"
+		type = manowar
+	}
+	ship = {
+		name= "frigate"
+		type = frigate
+	}
+	ship = {
+		name= "frigate"
+		type = frigate
+	}
+	ship = {
+		name= "frigate"
+		type = frigate
+	}
+	ship = {
+		name= "frigate"
+		type = frigate
+	}
+	ship = {
+		name= "frigate"
+		type = frigate
+	}
+	ship = {
+		name= "transport"
+		type = clipper_transport
+	}
+	ship = {
+		name= "transport"
+		type = clipper_transport
+	}	
+	ship = {
+		name= "transport"
+		type = clipper_transport
+	}	
+	ship = {
+		name= "transport"
+		type = clipper_transport
+	}	
+	ship = {
+		name= "transport"
+		type = clipper_transport
+	}
+	ship = {
+		name= "transport"
+		type = clipper_transport
+	}
+	ship = {
+		name= "transport"
+		type = clipper_transport
+	}	
+	ship = {
+		name= "transport"
+		type = clipper_transport
+	}	
+	ship = {
+		name= "transport"
+		type = clipper_transport
+	}	
+	ship = {
+		name= "transport"
+		type = clipper_transport
+	}
+}

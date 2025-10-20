@@ -1,0 +1,354 @@
+#Panama Region (128000)
+#Ruled by Colombia 1836
+#Balboa (12000/3000 POPS)
+1723 = {
+    aristocrats = {
+        culture = central_american
+        religion = orthodox
+        size = 34
+    }
+
+    clergymen = {
+        culture = central_american
+        religion = orthodox
+        size = 42
+    }
+
+    artisans = {
+        culture = central_american
+        religion = orthodox
+        size = 85
+    }
+
+    soldiers = {
+        culture = central_american
+        religion = orthodox
+        size = 17
+    }
+
+    farmers = {
+        culture = central_american
+        religion = orthodox
+        size = 1521
+    }
+
+    clergymen = {
+        culture = central_american
+        religion = orthodox
+        size = 85
+    }
+
+    artisans = {
+        culture = central_american
+        religion = orthodox
+        size = 170
+    }
+
+    soldiers = {
+        culture = central_american
+        religion = orthodox
+        size = 42
+    }
+
+    farmers = {
+        culture = central_american
+        religion = orthodox
+        size = 2252
+    }
+
+    slaves = {
+        culture = central_american
+        religion = orthodox
+        size = 850
+    }
+}
+#Panama City (52000/13000 POPS)
+2204 = {
+    aristocrats = {
+        culture = central_american
+        religion = orthodox
+        size = 382
+    }
+
+    bureaucrats = {
+        culture = central_american
+        religion = orthodox
+        size = 42
+    }
+
+    officers = {
+        culture = central_american
+        religion = orthodox
+        size = 85
+    }
+
+    clergymen = {
+        culture = central_american
+        religion = orthodox
+        size = 170
+    }
+
+    artisans = {
+        culture = central_american
+        religion = orthodox
+        size = 765
+    }
+
+    soldiers = {
+        culture = central_american
+        religion = orthodox
+        size = 170
+    }
+
+    farmers = {
+        culture = central_american
+        religion = orthodox
+        size = 13685
+    }
+
+    clergymen = {
+        culture = central_american
+        religion = orthodox
+        size = 127
+    }
+
+    artisans = {
+        culture = central_american
+        religion = orthodox
+        size = 340
+    }
+
+    soldiers = {
+        culture = central_american
+        religion = orthodox
+        size = 85
+    }
+
+    farmers = {
+        culture = central_american
+        religion = orthodox
+        size = 4547
+    }
+
+    slaves = {
+        culture = central_american
+        religion = orthodox
+        size = 1870
+    }
+}
+#David (28000/7000 POPS)
+2205 = {
+    aristocrats = {
+        culture = central_american
+        religion = orthodox
+        size = 255
+    }
+
+    clergymen = {
+        culture = central_american
+        religion = orthodox
+        size = 85
+    }
+
+    artisans = {
+        culture = central_american
+        religion = orthodox
+        size = 510
+    }
+
+    soldiers = {
+        culture = central_american
+        religion = orthodox
+        size = 127
+    }
+
+    farmers = {
+        culture = central_american
+        religion = orthodox
+        size = 9137
+    }
+
+    clergymen = {
+        culture = central_american
+        religion = orthodox
+        size = 34
+    }
+
+    artisans = {
+        culture = central_american
+        religion = orthodox
+        size = 85
+    }
+
+    soldiers = {
+        culture = central_american
+        religion = orthodox
+        size = 17
+    }
+
+    farmers = {
+        culture = central_american
+        religion = orthodox
+        size = 1139
+    }
+
+    slaves = {
+        culture = central_american
+        religion = orthodox
+        size = 425
+    }
+}
+#Penonome (24000/6000 POPS)
+2206 = {
+    aristocrats = {
+        culture = central_american
+        religion = orthodox
+        size = 255
+    }
+
+    clergymen = {
+        culture = central_american
+        religion = orthodox
+        size = 85
+    }
+
+    artisans = {
+        culture = central_american
+        religion = orthodox
+        size = 425
+    }
+
+    soldiers = {
+        culture = central_american
+        religion = orthodox
+        size = 85
+    }
+
+    farmers = {
+        culture = central_american
+        religion = orthodox
+        size = 7650
+    }
+
+    clergymen = {
+        culture = central_american
+        religion = orthodox
+        size = 34
+    }
+
+    artisans = {
+        culture = central_american
+        religion = orthodox
+        size = 85
+    }
+
+    soldiers = {
+        culture = central_american
+        religion = orthodox
+        size = 17
+    }
+
+    farmers = {
+        culture = central_american
+        religion = orthodox
+        size = 1139
+    }
+
+    slaves = {
+        culture = central_american
+        religion = orthodox
+        size = 425
+    }
+}
+#Yaviza (12000/3000 POPS)
+2208 = {
+    aristocrats = {
+        culture = central_american
+        religion = orthodox
+        size = 34
+    }
+
+    clergymen = {
+        culture = central_american
+        religion = orthodox
+        size = 42
+    }
+
+    artisans = {
+        culture = central_american
+        religion = orthodox
+        size = 85
+    }
+
+    soldiers = {
+        culture = central_american
+        religion = orthodox
+        size = 17
+    }
+
+    farmers = {
+        culture = central_american
+        religion = orthodox
+        size = 1521
+    }
+
+    aristocrats = {
+        culture = granadan
+        religion = orthodox
+        size = 13
+    }
+
+    clergymen = {
+        culture = granadan
+        religion = orthodox
+        size = 17
+    }
+
+    artisans = {
+        culture = granadan
+        religion = orthodox
+        size = 36
+    }
+
+    soldiers = {
+        culture = granadan
+        religion = orthodox
+        size = 6
+    }
+
+    farmers = {
+        culture = granadan
+        religion = orthodox
+        size = 648
+    }
+
+    aristocrats = {
+        culture = central_american
+        religion = orthodox
+        size = 25
+    }
+
+    clergymen = {
+        culture = central_american
+        religion = orthodox
+        size = 42
+    }
+
+    artisans = {
+        culture = central_american
+        religion = orthodox
+        size = 85
+    }
+
+    soldiers = {
+        culture = central_american
+        religion = orthodox
+        size = 17
+    }
+
+    farmers = {
+        culture = central_american
+        religion = orthodox
+        size = 1530
+    }
+}

@@ -1,0 +1,7 @@
+owner = ALO
+controller = ALO
+trade_goods = tobacco
+life_rating = 35
+colonial = 2
+naval_base = 1
+

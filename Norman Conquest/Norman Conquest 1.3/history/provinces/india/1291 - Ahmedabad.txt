@@ -1,0 +1,7 @@
+owner = HAL
+controller = HAL
+add_core = BER
+trade_goods = tobacco
+life_rating = 32
+
+colonial = 2

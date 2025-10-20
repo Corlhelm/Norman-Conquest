@@ -1,0 +1,19 @@
+owner = ALO
+controller = ALO
+add_core = ALO
+add_core = IRE
+trade_goods = iron
+life_rating = 35
+naval_base = 1 #Base in Cobh, important since pre-Napoleonic times
+1861.1.1 = {
+	state_building = {
+		level = 1
+		building = regular_clothes_factory
+		upgrade = yes
+	}
+}
+1861.1.1 = { 
+	railroad = 3
+	naval_base = 3
+}
+

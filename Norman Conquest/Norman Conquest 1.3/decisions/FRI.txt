@@ -1,0 +1,31 @@
+political_decisions = {
+    we_are_master_of_the_germans = {  
+
+        potential = { 
+            tag = FRI
+            NOT = {has_country_flag = master_german }
+        }
+    
+        allow = {
+            player = yes
+			ai = no
+            state_n_government = 1
+            war = no
+			empiricism = 1
+			prestige = 100
+        }
+    
+        effect = {
+            BAV = {all_core = {add_core = THIS}}
+			FRC = {all_core = {add_core = THIS}}
+			PRU_549 = {add_core = THIS}
+			MEC_545 = {add_core = THIS}
+			HAN_536 = {add_core = THIS}
+			HAN_538 = {add_core = THIS}
+			NGF = {all_core = {add_core = THIS}}
+            add_accepted_culture = north_german
+			add_accepted_culture = south_german
+            set_country_flag = master_german
+        }
+    }
+}

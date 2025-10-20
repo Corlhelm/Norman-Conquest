@@ -1,0 +1,40 @@
+country_event = {
+	id = 120001
+	title = "EVTNAME120001"
+	desc = "EVTDESC120001"
+	picture = "Celebration"
+
+	is_triggered_only = yes
+
+	option = {
+		name = "EVTOPTA120001"
+		RUS_344 = {
+			life_rating = 2    
+ 		}
+		RUS_336 = {
+			life_rating = 2    
+ 		}
+		RUS_338 = {
+                	add_province_modifier = {
+                		name = baby_boom
+                        	duration = 3650
+                	}       
+ 		}
+		ai_chance = {
+			factor = 1
+		}
+	}
+	option = {
+		name = "EVTOPTB120001"
+		RUS_1003 = {
+			life_rating = 2    
+ 		}
+		RUS_998 = {
+			life_rating = 2    
+ 		}
+		add_country_modifier = { name = finland_assim duration = 36500 }
+		ai_chance = {
+			factor = 1
+		}
+	}
+}

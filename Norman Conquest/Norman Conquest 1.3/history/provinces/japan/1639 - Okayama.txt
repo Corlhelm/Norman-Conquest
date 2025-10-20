@@ -1,0 +1,6 @@
+owner = OBM
+controller = OBM
+add_core = OBM
+trade_goods = timber
+life_rating = 32
+

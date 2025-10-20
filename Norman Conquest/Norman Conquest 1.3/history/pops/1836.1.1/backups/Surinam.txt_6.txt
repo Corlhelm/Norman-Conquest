@@ -1,0 +1,90 @@
+#Surinam : 56640
+#Ruled by The Netherlands 1836
+#Paramaribo (48640/12160 POPS)
+2240 = {
+    aristocrats = {
+        culture = dutch
+        religion = orthodox
+        size = 25
+    }
+
+    bureaucrats = {
+        culture = dutch
+        religion = orthodox
+        size = 10
+    }
+
+    artisans = {
+        culture = dutch
+        religion = orthodox
+        size = 50
+    }
+
+    soldiers = {
+        culture = dutch
+        religion = orthodox
+        size = 75
+    }
+
+    clergymen = {
+        culture = granadan
+        religion = orthodox
+        size = 47
+    }
+
+    artisans = {
+        culture = granadan
+        religion = orthodox
+        size = 3416
+    }
+
+    farmers = {
+        culture = granadan
+        religion = orthodox
+        size = 2343
+    }
+
+    soldiers = {
+        culture = granadan
+        religion = orthodox
+        size = 47
+    }
+
+    slaves = {
+        culture = granadan
+        religion = orthodox
+        size = 17577
+    }
+}
+#Aperina (8000/2000 POPS)
+2245 = {
+    aristocrats = {
+        culture = granadan
+        religion = orthodox
+        size = 47
+    }
+
+    clergymen = {
+        culture = granadan
+        religion = orthodox
+        size = 96
+    }
+
+    artisans = {
+        culture = granadan
+        religion = orthodox
+        size = 195
+    }
+
+    soldiers = {
+        culture = granadan
+        religion = orthodox
+        size = 47
+    }
+
+    farmers = {
+        culture = granadan
+        religion = orthodox
+        size = 3416
+    }
+}

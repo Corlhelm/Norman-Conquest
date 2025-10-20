@@ -1,0 +1,7 @@
+owner = SJK
+controller = SJK
+add_core = SJK
+add_core = PER
+trade_goods = cotton
+life_rating = 35
+

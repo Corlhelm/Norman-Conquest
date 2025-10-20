@@ -1,0 +1,40 @@
+owner = ALO
+controller = ALO
+add_core = ALO
+trade_goods = coal
+life_rating = 37
+state_building = {
+	level = 2
+	building = artillery_factory
+	upgrade = yes
+}
+state_building = {
+	level = 2
+	building = steel_factory
+	upgrade = yes
+}
+state_building = {
+	level = 2
+	building = lumber_mill
+	upgrade = yes
+}
+1861.1.1 = {
+	state_building = {
+		level = 2
+		building = steamer_shipyard
+		upgrade = yes
+	}
+	state_building = {
+		level = 3
+		building = steel_factory
+		upgrade = yes
+	}
+	state_building = {
+		level = 1
+		building = fabric_factory
+		upgrade = yes
+	}
+	railroad = 3
+	naval_base = 3
+}
+

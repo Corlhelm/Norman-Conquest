@@ -1,0 +1,7 @@
+owner = SJK
+controller = SJK
+add_core = SJK
+add_core = PER
+trade_goods = fish
+life_rating = 35
+

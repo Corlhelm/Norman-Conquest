@@ -1,0 +1,142 @@
+political_decisions = {	
+	integrate_sibir = {
+		potential = {
+			NOT = {has_country_flag = integrated_sibir}
+			OR = {
+				tag = FIN
+			}
+		}
+		allow = {
+			war = no
+			owns = 1062
+		}
+		effect = { 
+			RUS_1058 = {add_core = FIN}
+			set_country_flag = integrated_sibir
+		}
+	}
+	fin_future = {
+		potential = {
+			NOT = {has_country_flag = fin_futured}
+			OR = {
+				tag = FIN
+			}
+		}
+		allow = {
+			war = no
+			state_n_government = 1
+		}
+		effect = {
+			country_event = { id = 120001 days = 0 }
+			set_country_flag = fin_futured
+		}
+	}
+	protect_lithuania = {
+		potential = {
+			NOT = {has_country_flag = protected_lith}
+			OR = {
+				tag = FIN
+			}
+		}
+		allow = {
+			war = no
+			owns = 359
+			owns = 360
+			nationalism_n_imperialism = 1
+		}
+		effect = {
+			add_accepted_culture = lithuanian 
+			RUS_364 = {add_core = FIN}
+			RUS_360 = {add_core = FIN}
+			set_country_flag = protected_lith
+		}
+	}
+
+	return_step = {
+		potential = {
+			NOT = {has_country_flag = return_step}
+			OR = {
+				tag = FIN
+			}
+		}
+
+		allow = {
+			war = no
+			SIB = {all_core = {owned_by = THIS}}
+			owns = 1008
+			owns = 1012
+			owns = 1034
+			owns = 2610
+			owns = 1181
+			owns = 1197
+			nationalism_n_imperialism = 1
+		}
+
+		effect = {
+		RUS_1182 = {add_core = SIB}
+		RUS_1185 = {add_core = SIB}
+		RUS_1060 = {add_core = SIB}
+		KOK_1190 = {add_core = SIB}
+		RUS_1182 = {
+			secede_province = SIB
+		}
+		RUS_1185 = {
+			secede_province = SIB
+		}
+		RUS_1060 = {
+			secede_province = SIB
+		}
+		KOK_1190 = {
+			secede_province = SIB
+		}
+		create_vassal = SIB
+			any_country = {
+				limit = {
+					tag = SIB
+				}
+				country_event = { id = 18897 days = 0 }
+			}
+			add_country_modifier = {
+				name = wait_fin
+				duration = 3653
+			}
+			set_country_flag = return_step
+		}
+
+	}
+
+	annex_sub_step = {
+		picture = annex_sub_step
+	
+		potential = { 
+			tag = FIN
+			has_country_flag = return_step
+		}
+	
+		allow = {
+			NOT = { has_country_modifier = wait_fin }
+		}
+	
+		effect = {
+			any_country = {
+				limit = {
+					tag = SIB
+				}
+				country_event = { id=11101 days=0 }
+			}
+		RUS_1182 = {add_core = FIN}
+		RUS_1185 = {add_core = FIN}
+		RUS_1060 = {add_core = FIN}
+		KOK_1190 = {add_core = FIN}
+		RUS_1182 = {add_core = SIB}
+		RUS_1185 = {add_core = SIB}
+		RUS_1060 = {add_core = SIB}
+		KOK_1190 = {add_core = SIB}
+		}
+	
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+}

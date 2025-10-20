@@ -1,0 +1,5 @@
+owner = NZE
+controller = NZE
+trade_goods = grain
+life_rating = 25
+

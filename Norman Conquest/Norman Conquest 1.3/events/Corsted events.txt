@@ -1,0 +1,467 @@
+country_event = {
+	title = "Where the Capital"
+	desc = "Mhhhhh...."
+	id = 18880
+	picture = retake_homeland
+
+	is_triggered_only = yes
+	
+	option = {
+		name = "§BWe should stay in the New World"
+		set_country_flag = stay_in_new_world
+	}
+	option = {
+		name = "§RTHE HOMELAND IS THE HOMELAND"
+		set_country_flag = we_go_home
+        capital = 493
+        493 = {
+			life_rating = 2
+            add_province_modifier = {
+			    name = government_sanitarium
+			    duration = 7300
+            }
+        }
+	}
+}
+
+country_event = {
+    id = 18881
+    title = "EVTNAME2600"
+    desc = "EVTDESC2600"
+    is_triggered_only = yes
+
+    option = {
+        name = "EVT2600OPTA"
+        any_owned = {
+            limit = {
+				NOT = { is_core = THIS }
+				controlled_by = THIS
+			OR = {
+				is_primary_culture = yes
+				is_accepted_culture = yes
+			}
+			}
+			add_core = THIS
+		}
+	}
+}
+
+country_event = {
+	title = "failure"
+	desc = "Mhhhhh...."
+	id = 18890
+	
+	
+	trigger = {
+		NOT = {
+			ARM = {all_core = {owned_by = THIS}}
+		}	
+	 	country_modifier = recent_integration
+		has_country_flag = has_accept_arm1
+		tag = BYZ
+	}
+	
+	mean_time_to_happen = {
+		days = 30
+	}
+	
+	option = {
+		name = "so sad!"
+		clr_country_flag = has_accept_arm1
+		remove_country_modifier = recent_integration
+	}
+}
+
+country_event = {
+	title = "YAYA"
+	desc = "Mhhhhh...."
+	id = 18891
+	
+	
+	trigger = {
+		ARM = {all_core = {owned_by = THIS}}
+	 	NOT = { country_modifier = recent_integration }
+		has_country_flag = has_accept_arm1
+		NOT = { has_country_flag = victory }
+		tag = BYZ
+
+	}
+	
+	mean_time_to_happen = {
+		days = 30
+	}
+	
+	option = {
+		name = "so YAY!"
+		set_country_flag = victory
+	}
+}
+
+
+
+country_event = {
+	title = "Where the Capital"
+	desc = "Mhhhhh...."
+	id = 18889
+
+	is_triggered_only = yes
+	
+	option = {
+		name = "§BWe should stay were we are."
+        958 = {
+            add_province_modifier = {
+			    name = baby_boom
+			    duration = 1825
+            }
+        }
+	}
+
+	option = {
+		name = "Moscow"
+        capital = 1008
+        1008 = {
+            add_province_modifier = {
+			    name = baby_boom
+			    duration = 1825
+            }
+        }
+	}
+
+	option = {
+		name = "Ryazan"
+        capital = 1012
+        1012 = {
+            add_province_modifier = {
+			    name = baby_boom
+			    duration = 365
+            }
+        }
+	}
+
+	option = {
+		name = "Novgorod"
+        capital = 1003
+        1003 = {
+            add_province_modifier = {
+			    name = baby_boom
+			    duration = 1825
+            }
+			life_rating = 3
+        }
+	}
+
+	option = {
+		name = "Novgorod"
+        capital = 979
+        979 = {
+            add_province_modifier = {
+			    name = baby_boom
+			    duration = 1825
+            }
+			life_rating = 3
+        }
+	}
+
+}
+
+
+province_event = {
+	id = 18892
+	title = "GER Core Debugging"
+	desc = "If there is an awkward overlapping culture core, this event is intended to clean it up"
+	
+	trigger = {
+		owner = {
+			OR = {
+				tag = BOH
+				tag = NGF
+				tag = BAV
+				tag = FRC
+				tag = HAL
+			}
+			NOT = {
+				war = yes
+			}
+		}
+		AND = {
+			is_core = HAL
+			is_core = MNR
+		}
+		
+	}
+	
+	mean_time_to_happen = {
+		days = 1
+	}
+	
+	option = {
+		name = "Fix me up!"
+		remove_core = MNR
+	}
+}
+province_event = {
+	id = 18893
+	title = "GER Core Debugging"
+	desc = "If there is an awkward overlapping culture core, this event is intended to clean it up"
+	
+	trigger = {
+		owner = {
+			OR = {
+				tag = BOH
+				tag = NGF
+				tag = BAV
+				tag = FRC
+				tag = HAL
+			}
+			NOT = {
+				war = yes
+			}
+		}
+		AND = {
+			is_core = HAL
+			is_core = LIP
+		}
+		
+	}
+	
+	mean_time_to_happen = {
+		days = 1
+	}
+	
+	option = {
+		name = "Fix me up!"
+		remove_core = LIP
+	}
+}
+province_event = {
+	id = 18894`
+	title = "GER Core Debugging"
+	desc = "If there is an awkward overlapping culture core, this event is intended to clean it up"
+	
+	trigger = {
+		owner = {
+			OR = {
+				tag = BOH
+				tag = NGF
+				tag = BAV
+				tag = FRC
+				tag = HAL
+			}
+			NOT = {
+				war = yes
+			}
+		}
+		AND = {
+			is_core = HAL
+			is_core = BRA
+		}
+		
+	}
+	
+	mean_time_to_happen = {
+		days = 1
+	}
+	
+	option = {
+		name = "Fix me up!"
+		remove_core = BRA
+	}
+}
+
+province_event = {
+	id = 18895
+	title = "GER Core Debugging"
+	desc = "If there is an awkward overlapping culture core, this event is intended to clean it up"
+	
+	trigger = {
+		owner = {
+			OR = {
+				tag = BOH
+				tag = NGF
+				tag = BAV
+				tag = FRC
+				tag = HAL
+				tag = ZAP
+			}
+			NOT = {
+				war = yes
+			}
+		}
+		AND = {
+			is_core = HAL
+			is_core = BRN
+		}
+		
+	}
+	
+	mean_time_to_happen = {
+		days = 1
+	}
+	
+	option = {
+		name = "Fix me up!"
+		remove_core = BRN
+	}
+}
+
+province_event = {
+	id = 18896
+	title = "Slavic Core Debugging"
+	desc = "If there is an awkward overlapping culture core, this event is intended to clean it up"
+	
+	trigger = {
+		owner = {
+			OR = {
+				tag = ZAP
+			}
+			NOT = {
+				war = yes
+			}
+		}
+		AND = {
+			is_core = ZAP
+			is_core = BRN
+		}
+		
+	}
+	
+	mean_time_to_happen = {
+		days = 1
+	}
+	
+	option = {
+		name = "Fix me up!"
+		remove_core = PLB
+	}
+}
+
+country_event = {
+	title = "ass"
+	desc = "Mhhhhh...."
+	id = 18897
+
+	is_triggered_only = yes
+
+	option = {
+		name = "Finno-Ugric Supremacy"
+			add_country_modifier = {
+				name = fin_ugr
+				duration = 3653
+			}
+		add_accepted_culture = finnish
+		government = merchant_republic
+		political_reform = underground_parties
+		political_reform = none_voting
+		political_reform = party_appointed
+		add_accepted_culture = estonian
+		RUS_1182 = {remove_core = NOG}
+		RUS_1185 = {remove_core = NOG}
+		RUS_1182 = {remove_core = KZH}
+		RUS_1185 = {remove_core = KZH}
+		RUS_1060 = {remove_core = KZH}
+		KOK_1190 = {remove_core = KZH}
+		RUS_1182 = {remove_core = CHG}
+		RUS_1185 = {remove_core = CHG}
+		RUS_1060 = {remove_core = CHG}
+		KOK_1190 = {remove_core = CHG}
+		money = 100000
+	}
+}
+
+country_event = {
+	id = 18898
+	title = "Who should REALLY get the Statue of Liberty?"
+	desc = "Now you have a choice. If you choose a dead / non-existent nation, it bricks!"
+	picture = "dixie"
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = "New Zeeland"
+		NZE = {
+			country_event = { id=18899 days=0 }
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	option = {
+		name = "Nya Svealand"
+		NSW = {
+			country_event = { id=18899 days=0 }
+		}
+	}
+	
+	option = {
+		name = "Ny Jylland"
+		JUT = {
+			country_event = { id=18899 days=0 }
+		}
+	}
+	
+	option = {
+		name = "Ny Agder"
+		AGD = {
+			country_event = { id=18899 days=0 }
+		}
+	}
+	
+	option = {
+		name = "Azilia"
+		AZI = {
+			country_event = { id=18899 days=0 }
+		}
+	}
+	
+	option = {
+		name = "Liberia"
+		NLI = {
+			country_event = { id=18899 days=0 }
+		}
+	}
+	
+	option = {
+		name = "Israel or smt"
+		ISR = {
+			country_event = { id=18899 days=0 }
+		}
+	}
+	
+	option = {
+		name = "Nouva Liguria"
+		LIG  = {
+			country_event = { id=18899 days=0 }
+		}
+	}
+	
+	option = {
+		name = "MEEEEEE!!!!!"
+		HAL  = {
+			country_event = { id=18899 days=0 }
+		}
+	}
+}
+
+# The Statue of Liberty (fired by HAL decision)
+country_event = {
+	id = 18899
+	title = "The Statue of Liberty"
+	desc = "  "
+
+	is_triggered_only = yes
+	major = yes
+
+	option = {
+		name = "AYYYYY!"
+		prestige = 5
+		relation = {
+			who = HAL
+			value = 199
+		}
+		add_country_modifier = {
+			name = the_statue_of_liberty
+			duration = -1
+		}
+	}
+}

@@ -1,0 +1,8 @@
+owner = LIG
+controller = LIG
+add_core = LIG
+trade_goods = iron
+life_rating = 35
+
+
+

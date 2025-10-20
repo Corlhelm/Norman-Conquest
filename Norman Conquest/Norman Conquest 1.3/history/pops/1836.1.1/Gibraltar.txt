@@ -1,0 +1,64 @@
+#Gibraltar : 16000
+#Ruled by Britain 1836
+#Gibraltar (16000/4000 POPS)
+517 = {
+    officers = {
+        culture = leonese
+        religion = orthodox
+        size = 5
+    }
+
+    bureaucrats = {
+        culture = leonese
+        religion = orthodox
+        size = 25
+    }
+
+    clergymen = {
+        culture = leonese
+        religion = orthodox
+        size = 5
+    }
+
+    soldiers = {
+        culture = leonese
+        religion = orthodox
+        size = 100
+    }
+
+    artisans = {
+        culture = leonese
+        religion = orthodox
+        size = 135
+    }
+
+    artisans = {
+        culture = sephardic
+        religion = orthodox
+        size = 400
+    }
+
+    clergymen = {
+        culture = leonese
+        religion = orthodox
+        size = 50
+    }
+
+    artisans = {
+        culture = leonese
+        religion = orthodox
+        size = 3000
+    }
+
+    soldiers = {
+        culture = leonese
+        religion = orthodox
+        size = 50
+    }
+
+    farmers = {
+        culture = leonese
+        religion = orthodox
+        size = 200
+    }
+}

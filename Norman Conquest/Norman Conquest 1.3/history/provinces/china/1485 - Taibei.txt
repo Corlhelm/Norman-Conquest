@@ -1,0 +1,8 @@
+owner = SPA
+controller = SPA
+add_core = CHI
+colonial = 2
+#add_core = TPG
+trade_goods = tea
+life_rating = 32
+

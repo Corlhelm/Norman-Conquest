@@ -1,0 +1,418 @@
+#Bayrut Region (52000)  #see Lebanon.txt for balance of region
+#under the rule of Egypt in 1836
+#Acre (52000/13000 POPS) #now part of Israel-Palestine  mashriqi-orthodox = druze
+916 = {
+    aristocrats = {
+        culture = mashriqi
+        religion = orthodox
+        size = 78
+    }
+
+    clergymen = {
+        culture = mashriqi
+        religion = orthodox
+        size = 52
+    }
+
+    artisans = {
+        culture = mashriqi
+        religion = orthodox
+        size = 262
+    }
+
+    soldiers = {
+        culture = mashriqi
+        religion = orthodox
+        size = 52
+    }
+
+    farmers = {
+        culture = mashriqi
+        religion = orthodox
+        size = 4803
+    }
+
+    clergymen = {
+        culture = mashriqi
+        religion = orthodox
+        size = 26
+    }
+
+    artisans = {
+        culture = mashriqi
+        religion = orthodox
+        size = 105
+    }
+
+    farmers = {
+        culture = mashriqi
+        religion = orthodox
+        size = 1968
+    }
+
+    clergymen = {
+        culture = mashriqi
+        religion = orthodox
+        size = 52
+    }
+
+    artisans = {
+        culture = mashriqi
+        religion = orthodox
+        size = 210
+    }
+
+    farmers = {
+        culture = mashriqi
+        religion = orthodox
+        size = 3937
+    }
+
+    clergymen = {
+        culture = mashriqi
+        religion = orthodox
+        size = 52
+    }
+
+    artisans = {
+        culture = mashriqi
+        religion = orthodox
+        size = 105
+    }
+
+    farmers = {
+        culture = mashriqi
+        religion = orthodox
+        size = 1942
+    }
+}
+#Palestine Region (236000)  #see Jordan.txt for balance of region
+#under the rule of Egypt in 1836
+#Jerusalem (68000/17000 POPS)
+917 = {
+    aristocrats = {
+        culture = mashriqi
+        religion = orthodox
+        size = 210
+    }
+
+    bureaucrats = {
+        culture = mashriqi
+        religion = orthodox
+        size = 262
+    }
+
+    officers = {
+        culture = mashriqi
+        religion = orthodox
+        size = 78
+    }
+
+    clergymen = {
+        culture = mashriqi
+        religion = orthodox
+        size = 105
+    }
+
+    artisans = {
+        culture = mashriqi
+        religion = orthodox
+        size = 2415
+    }
+
+    soldiers = {
+        culture = mashriqi
+        religion = orthodox
+        size = 183
+    }
+
+    farmers = {
+        culture = mashriqi
+        religion = orthodox
+        size = 8505
+    }
+
+    clergymen = {
+        culture = mashriqi
+        religion = orthodox
+        size = 78
+    }
+
+    artisans = {
+        culture = mashriqi
+        religion = orthodox
+        size = 866
+    }
+
+    farmers = {
+        culture = mashriqi
+        religion = orthodox
+        size = 3255
+    }
+
+    clergymen = {
+        culture = sephardic
+        religion = orthodox
+        size = 50
+    }
+
+    artisans = {
+        culture = sephardic
+        religion = orthodox
+        size = 875
+    }
+
+    farmers = {
+        culture = sephardic
+        religion = orthodox
+        size = 1175
+    }
+}
+#Nablus (44000/11000 POPS)
+918 = {
+    aristocrats = {
+        culture = mashriqi
+        religion = orthodox
+        size = 131
+    }
+
+    clergymen = {
+        culture = mashriqi
+        religion = orthodox
+        size = 105
+    }
+
+    artisans = {
+        culture = mashriqi
+        religion = orthodox
+        size = 1076
+    }
+
+    soldiers = {
+        culture = mashriqi
+        religion = orthodox
+        size = 131
+    }
+
+    farmers = {
+        culture = mashriqi
+        religion = orthodox
+        size = 8006
+    }
+
+    clergymen = {
+        culture = mashriqi
+        religion = orthodox
+        size = 26
+    }
+
+    artisans = {
+        culture = mashriqi
+        religion = orthodox
+        size = 131
+    }
+
+    farmers = {
+        culture = mashriqi
+        religion = orthodox
+        size = 892
+    }
+
+    clergymen = {
+        culture = mashriqi
+        religion = orthodox
+        size = 26
+    }
+
+    artisans = {
+        culture = mashriqi
+        religion = orthodox
+        size = 105
+    }
+
+    farmers = {
+        culture = mashriqi
+        religion = orthodox
+        size = 918
+    }
+}
+#Jaffa (48000/12000 POPS)
+919 = {
+    aristocrats = {
+        culture = mashriqi
+        religion = orthodox
+        size = 131
+    }
+
+    clergymen = {
+        culture = mashriqi
+        religion = orthodox
+        size = 105
+    }
+
+    artisans = {
+        culture = mashriqi
+        religion = orthodox
+        size = 1155
+    }
+
+    soldiers = {
+        culture = mashriqi
+        religion = orthodox
+        size = 131
+    }
+
+    farmers = {
+        culture = mashriqi
+        religion = orthodox
+        size = 7927
+    }
+
+    clergymen = {
+        culture = mashriqi
+        religion = orthodox
+        size = 26
+    }
+
+    artisans = {
+        culture = mashriqi
+        religion = orthodox
+        size = 105
+    }
+
+    farmers = {
+        culture = mashriqi
+        religion = orthodox
+        size = 918
+    }
+
+    clergymen = {
+        culture = sephardic
+        religion = orthodox
+        size = 25
+    }
+
+    artisans = {
+        culture = sephardic
+        religion = orthodox
+        size = 300
+    }
+
+    farmers = {
+        culture = sephardic
+        religion = orthodox
+        size = 1675
+    }
+}
+#Gaza (44000/11000 POPS)
+920 = {
+    aristocrats = {
+        culture = mashriqi
+        religion = orthodox
+        size = 131
+    }
+
+    clergymen = {
+        culture = mashriqi
+        religion = orthodox
+        size = 105
+    }
+
+    artisans = {
+        culture = mashriqi
+        religion = orthodox
+        size = 1312
+    }
+
+    soldiers = {
+        culture = mashriqi
+        religion = orthodox
+        size = 131
+    }
+
+    farmers = {
+        culture = mashriqi
+        religion = orthodox
+        size = 7770
+    }
+
+    clergymen = {
+        culture = mashriqi
+        religion = orthodox
+        size = 26
+    }
+
+    artisans = {
+        culture = mashriqi
+        religion = orthodox
+        size = 262
+    }
+
+    farmers = {
+        culture = mashriqi
+        religion = orthodox
+        size = 1811
+    }
+}
+#Beersheba (36000/9000 POPS)
+921 = {
+    aristocrats = {
+        culture = mashriqi
+        religion = orthodox
+        size = 78
+    }
+
+    clergymen = {
+        culture = mashriqi
+        religion = orthodox
+        size = 52
+    }
+
+    artisans = {
+        culture = mashriqi
+        religion = orthodox
+        size = 367
+    }
+
+    soldiers = {
+        culture = mashriqi
+        religion = orthodox
+        size = 105
+    }
+
+    farmers = {
+        culture = mashriqi
+        religion = orthodox
+        size = 6746
+    }
+
+    aristocrats = {
+        culture = bedouin
+        religion = orthodox
+        size = 25
+    }
+
+    clergymen = {
+        culture = bedouin
+        religion = orthodox
+        size = 25
+    }
+
+    artisans = {
+        culture = bedouin
+        religion = orthodox
+        size = 75
+    }
+
+    soldiers = {
+        culture = bedouin
+        religion = orthodox
+        size = 25
+    }
+
+    farmers = {
+        culture = bedouin
+        religion = orthodox
+        size = 1850
+    }
+}

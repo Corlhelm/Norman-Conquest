@@ -1,0 +1,11 @@
+owner = AGD
+controller = AGD
+add_core = AGD
+add_core = VIN
+trade_goods = timber
+life_rating = 35
+1861.1.1 = {
+	colony = 0
+	}
+1861.1.1 = { railroad = 3 }
+

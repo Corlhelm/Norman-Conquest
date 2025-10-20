@@ -1,0 +1,390 @@
+#Suriye Region (68000)  #see Syria.txt & Jordan.txt for balance of region
+#under the rule of Egypt in 1836
+#Baalbeck (68000/17000 POPS) #now part of Lebanon
+912 = {
+    aristocrats = {
+        culture = mashriqi
+        religion = orthodox
+        size = 249
+    }
+
+    clergymen = {
+        culture = mashriqi
+        religion = orthodox
+        size = 142
+    }
+
+    artisans = {
+        culture = mashriqi
+        religion = orthodox
+        size = 716
+    }
+
+    soldiers = {
+        culture = mashriqi
+        religion = orthodox
+        size = 249
+    }
+
+    farmers = {
+        culture = mashriqi
+        religion = orthodox
+        size = 13001
+    }
+
+    clergymen = {
+        culture = mashriqi
+        religion = orthodox
+        size = 70
+    }
+
+    artisans = {
+        culture = mashriqi
+        religion = orthodox
+        size = 429
+    }
+
+    farmers = {
+        culture = mashriqi
+        religion = orthodox
+        size = 7830
+    }
+
+    clergymen = {
+        culture = mashriqi
+        religion = orthodox
+        size = 33
+    }
+
+    artisans = {
+        culture = mashriqi
+        religion = orthodox
+        size = 70
+    }
+
+    farmers = {
+        culture = mashriqi
+        religion = orthodox
+        size = 1327
+    }
+}
+#Bayrut Region (260000)  #see Israel-Palestine.txt for balance of region
+#under the rule of Egypt in 1836
+#Beirut (128000/32000 POPS) #mashriqi-orthodox = druze; mashriqi-orthodox = maronites
+913 = {
+    aristocrats = {
+        culture = mashriqi
+        religion = orthodox
+        size = 214
+    }
+
+    bureaucrats = {
+        culture = mashriqi
+        religion = orthodox
+        size = 536
+    }
+
+    officers = {
+        culture = mashriqi
+        religion = orthodox
+        size = 70
+    }
+
+    clergymen = {
+        culture = mashriqi
+        religion = orthodox
+        size = 214
+    }
+
+    artisans = {
+        culture = mashriqi
+        religion = orthodox
+        size = 1005
+    }
+
+    soldiers = {
+        culture = mashriqi
+        religion = orthodox
+        size = 466
+    }
+
+    farmers = {
+        culture = mashriqi
+        religion = orthodox
+        size = 7312
+    }
+
+    clergymen = {
+        culture = mashriqi
+        religion = orthodox
+        size = 105
+    }
+
+    artisans = {
+        culture = mashriqi
+        religion = orthodox
+        size = 357
+    }
+
+    farmers = {
+        culture = mashriqi
+        religion = orthodox
+        size = 6715
+    }
+
+    aristocrats = {
+        culture = mashriqi
+        religion = orthodox
+        size = 142
+    }
+
+    clergymen = {
+        culture = mashriqi
+        religion = orthodox
+        size = 142
+    }
+
+    artisans = {
+        culture = mashriqi
+        religion = orthodox
+        size = 644
+    }
+
+    farmers = {
+        culture = mashriqi
+        religion = orthodox
+        size = 11996
+    }
+
+    clergymen = {
+        culture = mashriqi
+        religion = orthodox
+        size = 33
+    }
+
+    artisans = {
+        culture = mashriqi
+        religion = orthodox
+        size = 142
+    }
+
+    farmers = {
+        culture = mashriqi
+        religion = orthodox
+        size = 2692
+    }
+
+    clergymen = {
+        culture = armenian
+        religion = orthodox
+        size = 16
+    }
+
+    artisans = {
+        culture = armenian
+        religion = orthodox
+        size = 68
+    }
+
+    farmers = {
+        culture = armenian
+        religion = orthodox
+        size = 1282
+    }
+
+    clergymen = {
+        culture = turkish
+        religion = orthodox
+        size = 9
+    }
+
+    artisans = {
+        culture = turkish
+        religion = orthodox
+        size = 478
+    }
+
+    clergymen = {
+        culture = turkish
+        religion = orthodox
+        size = 7
+    }
+
+    artisans = {
+        culture = turkish
+        religion = orthodox
+        size = 29
+    }
+
+    farmers = {
+        culture = turkish
+        religion = orthodox
+        size = 10550
+    }
+}
+#Askaleh (48000/12000 POPS)
+914 = {
+    aristocrats = {
+        culture = mashriqi
+        religion = orthodox
+        size = 177
+    }
+
+    clergymen = {
+        culture = mashriqi
+        religion = orthodox
+        size = 142
+    }
+
+    artisans = {
+        culture = mashriqi
+        religion = orthodox
+        size = 716
+    }
+
+    soldiers = {
+        culture = mashriqi
+        religion = orthodox
+        size = 142
+    }
+
+    farmers = {
+        culture = mashriqi
+        religion = orthodox
+        size = 13181
+    }
+
+    clergymen = {
+        culture = mashriqi
+        religion = orthodox
+        size = 33
+    }
+
+    artisans = {
+        culture = mashriqi
+        religion = orthodox
+        size = 142
+    }
+
+    farmers = {
+        culture = mashriqi
+        religion = orthodox
+        size = 2692
+    }
+}
+#Sidon (84000/21000 POPS)
+915 = {
+    aristocrats = {
+        culture = mashriqi
+        religion = orthodox
+        size = 33
+    }
+
+    clergymen = {
+        culture = mashriqi
+        religion = orthodox
+        size = 70
+    }
+
+    artisans = {
+        culture = mashriqi
+        religion = orthodox
+        size = 142
+    }
+
+    soldiers = {
+        culture = mashriqi
+        religion = orthodox
+        size = 33
+    }
+
+    farmers = {
+        culture = mashriqi
+        religion = orthodox
+        size = 2872
+    }
+
+    clergymen = {
+        culture = mashriqi
+        religion = orthodox
+        size = 33
+    }
+
+    artisans = {
+        culture = mashriqi
+        religion = orthodox
+        size = 70
+    }
+
+    farmers = {
+        culture = mashriqi
+        religion = orthodox
+        size = 1327
+    }
+
+    aristocrats = {
+        culture = mashriqi
+        religion = orthodox
+        size = 105
+    }
+
+    clergymen = {
+        culture = mashriqi
+        religion = orthodox
+        size = 70
+    }
+
+    artisans = {
+        culture = mashriqi
+        religion = orthodox
+        size = 357
+    }
+
+    farmers = {
+        culture = mashriqi
+        religion = orthodox
+        size = 7254
+    }
+
+    clergymen = {
+        culture = mashriqi
+        religion = orthodox
+        size = 105
+    }
+
+    artisans = {
+        culture = mashriqi
+        religion = orthodox
+        size = 285
+    }
+
+    farmers = {
+        culture = mashriqi
+        religion = orthodox
+        size = 5350
+    }
+
+    aristocrats = {
+        culture = mashriqi
+        religion = orthodox
+        size = 142
+    }
+
+    clergymen = {
+        culture = mashriqi
+        religion = orthodox
+        size = 105
+    }
+
+    artisans = {
+        culture = mashriqi
+        religion = orthodox
+        size = 644
+    }
+
+    farmers = {
+        culture = mashriqi
+        religion = orthodox
+        size = 11996
+    }
+}

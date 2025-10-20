@@ -1,0 +1,7 @@
+owner = HYD
+controller = HYD
+add_core = HYD
+trade_goods = tea
+life_rating = 32
+
+

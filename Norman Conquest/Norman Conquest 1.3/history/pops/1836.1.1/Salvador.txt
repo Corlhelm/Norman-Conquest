@@ -1,0 +1,90 @@
+#Salvador Region (416000)
+#Ruled by Central America 1836
+#San Salvador (260000/65000 POPS)
+2191 = {
+    aristocrats = {
+        culture = afro_american
+        religion = orthodox
+        size = 3027
+    }
+
+    bureaucrats = {
+        culture = afro_american
+        religion = orthodox
+        size = 318
+    }
+
+    officers = {
+        culture = afro_american
+        religion = orthodox
+        size = 265
+    }
+
+    clergymen = {
+        culture = afro_american
+        religion = orthodox
+        size = 1381
+    }
+
+    artisans = {
+        culture = afro_american
+        religion = orthodox
+        size = 6906
+    }
+
+    soldiers = {
+        culture = afro_american
+        religion = orthodox
+        size = 2471
+    }
+
+    farmers = {
+        culture = afro_american
+        religion = orthodox
+        size = 83993
+    }
+
+    farmers = {
+        culture = plantagenian
+        religion = orthodox
+        size = 40000
+    }
+}
+#San Miguel (156000/44000 POPS)
+2192 = {
+    aristocrats = {
+        culture = afro_american
+        religion = orthodox
+        size = 2018
+    }
+
+    clergymen = {
+        culture = afro_american
+        religion = orthodox
+        size = 956
+    }
+
+    artisans = {
+        culture = afro_american
+        religion = orthodox
+        size = 4675
+    }
+
+    soldiers = {
+        culture = afro_american
+        religion = orthodox
+        size = 1009
+    }
+
+    farmers = {
+        culture = afro_american
+        religion = orthodox
+        size = 54893
+    }
+
+    farmers = {
+        culture = plantagenian
+        religion = orthodox
+        size = 30000
+    }
+}

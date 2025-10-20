@@ -1,0 +1,175 @@
+
+leader = {
+	name = "starter 1"
+	picture = spa_gen_espartero
+	type = land
+	date="1835.1.1"
+	personality = defence_1.1
+	background = attack_1.1
+	prestige = 0.1
+}
+leader = {
+	name = "starter 2"
+	picture = spa_gen_serrano
+	type = land
+	date="1835.1.1"
+	personality = defence_1.1
+	background = attack_1.1
+	prestige = 0.1
+}
+leader = {
+	name = "starter 3"
+	picture = spa_gen_narvaez
+	type = land
+	date="1835.1.1"
+	personality = defence_1.1
+	background = attack_1.1
+}
+leader = {
+	name = "starter 4"
+	picture = spa_adm_ulloa
+	type = sea
+	date="1835.1.1"
+	personality = defence_1.1
+	background = attack_1.1
+	prestige = 0.2
+}
+leader = {
+	name = "starter 5"
+	picture = spa_adm_vigodet
+	type = sea
+	date="1835.1.1"
+	personality = defence_1.1
+	background = attack_1.1
+}
+
+#Army
+army = {
+	name = "Army 1"
+	location = 1019
+	regiment = {
+		name= "1. Regiment"
+		type = hussar
+		home = 1019
+	}
+
+	regiment = {
+		name= "2. Regiment"
+		type = infantry
+		home = 1019
+	}
+
+	regiment = {
+		name= "3. Regiment"
+		type = infantry
+		home = 1016
+	}
+
+	regiment = {
+		name= "4. Regiment'"
+		type = infantry
+		home = 979
+	}
+
+	regiment = {
+		name= "5. Regiment"
+		type = infantry
+		home = 979
+	}
+
+	regiment = {
+		name= "6. Regiment"
+		type = artillery
+		home = 979
+	}
+
+	regiment = {
+		name= "7. Regiment"
+		type = artillery
+		home = 963
+	}
+
+	regiment = {
+		name= "8. Regiment"
+		type = artillery
+		home = 963
+	}
+
+	regiment = {
+		name= "9. Regiment"
+		type = artillery
+		home = 1017
+	}
+
+	regiment = {
+		name= "10. Regiment"
+		type = artillery
+		home = 1018
+	}
+}
+
+army = {
+	name = "Army 2"
+	location = 944
+	regiment = {
+		name= "1. Regiment"
+		type = hussar
+		home = 977
+	}
+
+	regiment = {
+		name= "2. Regiment"
+		type = infantry
+		home = 943
+	}
+
+	regiment = {
+		name= "3. Regiment"
+		type = infantry
+		home = 949
+	}
+
+	regiment = {
+		name= "4. Regiment'"
+		type = infantry
+		home = 954
+	}
+
+	regiment = {
+		name= "5. Regiment"
+		type = infantry
+		home = 958
+	}
+
+	regiment = {
+		name= "6. Regiment"
+		type = artillery
+		home = 960
+	}
+
+	regiment = {
+		name= "7. Regiment"
+		type = artillery
+		home = 961
+	}
+
+	regiment = {
+		name= "8. Regiment"
+		type = artillery
+		home = 962
+	}
+
+	regiment = {
+		name= "9. Regiment"
+		type = artillery
+		home = 969
+	}
+
+	regiment = {
+		name= "10. Regiment"
+		type = artillery
+		home = 968
+	}
+}
+
+	

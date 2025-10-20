@@ -1,0 +1,198 @@
+#French Antilles (319200)
+#Ruled by France 1836
+#Martinique (190800/27450 POPS)
+2228 = {
+    aristocrats = {
+        culture = french
+        religion = orthodox
+        size = 727
+    }
+
+    bureaucrats = {
+        culture = french
+        religion = orthodox
+        size = 485
+    }
+
+    clergymen = {
+        culture = french
+        religion = orthodox
+        size = 48
+    }
+
+    artisans = {
+        culture = french
+        religion = orthodox
+        size = 873
+    }
+
+    soldiers = {
+        culture = french
+        religion = orthodox
+        size = 242
+    }
+
+    farmers = {
+        culture = french
+        religion = orthodox
+        size = 388
+    }
+
+    clergymen = {
+        culture = afro_antillean
+        religion = orthodox
+        size = 125
+    }
+
+    artisans = {
+        culture = afro_antillean
+        religion = orthodox
+        size = 1250
+    }
+
+    soldiers = {
+        culture = afro_antillean
+        religion = orthodox
+        size = 250
+    }
+
+    farmers = {
+        culture = afro_antillean
+        religion = orthodox
+        size = 3400
+    }
+
+    slaves = {
+        culture = afro_antillean
+        religion = orthodox
+        size = 20000
+    }
+
+    aristocrats = {
+        culture = anglois
+        religion = orthodox
+        size = 23
+    }
+
+    bureaucrats = {
+        culture = anglois
+        religion = orthodox
+        size = 15
+    }
+
+    clergymen = {
+        culture = anglois
+        religion = orthodox
+        size = 2
+    }
+
+    artisans = {
+        culture = anglois
+        religion = orthodox
+        size = 27
+    }
+
+    soldiers = {
+        culture = anglois
+        religion = orthodox
+        size = 8
+    }
+
+    farmers = {
+        culture = anglois
+        religion = orthodox
+        size = 12
+    }
+}
+#Guadeloupe (128400/32100 POPS)
+2230 = {
+    aristocrats = {
+        culture = french
+        religion = orthodox
+        size = 824
+    }
+
+    clergymen = {
+        culture = french
+        religion = orthodox
+        size = 48
+    }
+
+    artisans = {
+        culture = french
+        religion = orthodox
+        size = 1261
+    }
+
+    soldiers = {
+        culture = french
+        religion = orthodox
+        size = 291
+    }
+
+    farmers = {
+        culture = french
+        religion = orthodox
+        size = 582
+    }
+
+    clergymen = {
+        culture = afro_antillean
+        religion = orthodox
+        size = 150
+    }
+
+    artisans = {
+        culture = afro_antillean
+        religion = orthodox
+        size = 1500
+    }
+
+    soldiers = {
+        culture = afro_antillean
+        religion = orthodox
+        size = 300
+    }
+
+    farmers = {
+        culture = afro_antillean
+        religion = orthodox
+        size = 3050
+    }
+
+    slaves = {
+        culture = afro_antillean
+        religion = orthodox
+        size = 24000
+    }
+
+    aristocrats = {
+        culture = anglois
+        religion = orthodox
+        size = 26
+    }
+
+    clergymen = {
+        culture = anglois
+        religion = orthodox
+        size = 2
+    }
+
+    artisans = {
+        culture = anglois
+        religion = orthodox
+        size = 39
+    }
+
+    soldiers = {
+        culture = anglois
+        religion = orthodox
+        size = 9
+    }
+
+    farmers = {
+        culture = anglois
+        religion = orthodox
+        size = 18
+    }
+}

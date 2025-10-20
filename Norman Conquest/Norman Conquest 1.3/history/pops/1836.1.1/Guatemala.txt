@@ -1,0 +1,256 @@
+#Guatemala Region (476000)
+#Ruled by Central America 1836
+#Guatemala City (276000/69000 POPS)
+2186 = {
+    aristocrats = {
+        culture = afro_american
+        religion = orthodox
+        size = 1275
+    }
+
+    bureaucrats = {
+        culture = afro_american
+        religion = orthodox
+        size = 371
+    }
+
+    officers = {
+        culture = afro_american
+        religion = orthodox
+        size = 318
+    }
+
+    clergymen = {
+        culture = afro_american
+        religion = orthodox
+        size = 583
+    }
+
+    artisans = {
+        culture = afro_american
+        religion = orthodox
+        size = 2868
+    }
+
+    soldiers = {
+        culture = afro_american
+        religion = orthodox
+        size = 2471
+    }
+
+    farmers = {
+        culture = afro_american
+        religion = orthodox
+        size = 49618
+    }
+
+    clergymen = {
+        culture = afro_american
+        religion = orthodox
+        size = 281
+    }
+
+    artisans = {
+        culture = afro_american
+        religion = orthodox
+        size = 2625
+    }
+
+    soldiers = {
+        culture = afro_american
+        religion = orthodox
+        size = 557
+    }
+
+    farmers = {
+        culture = afro_american
+        religion = orthodox
+        size = 9062
+    }
+
+    farmers = {
+        culture = plantagenian
+        religion = orthodox
+        size = 40000
+    }
+}
+#Quetzaltenango (112000/28000 POPS)
+2187 = {
+    aristocrats = {
+        culture = afro_american
+        religion = orthodox
+        size = 371
+    }
+
+    clergymen = {
+        culture = afro_american
+        religion = orthodox
+        size = 158
+    }
+
+    artisans = {
+        culture = afro_american
+        religion = orthodox
+        size = 743
+    }
+
+    soldiers = {
+        culture = afro_american
+        religion = orthodox
+        size = 2471
+    }
+
+    farmers = {
+        culture = afro_american
+        religion = orthodox
+        size = 41475
+    }
+
+    farmers = {
+        culture = plantagenian
+        religion = orthodox
+        size = 40000
+    }
+
+    clergymen = {
+        culture = afro_american
+        religion = orthodox
+        size = 125
+    }
+
+    artisans = {
+        culture = afro_american
+        religion = orthodox
+        size = 1312
+    }
+
+    soldiers = {
+        culture = afro_american
+        religion = orthodox
+        size = 293
+    }
+
+    farmers = {
+        culture = afro_american
+        religion = orthodox
+        size = 24531
+    }
+}
+#Puerto Barrios (72000/18000 POPS)
+2188 = {
+    aristocrats = {
+        culture = afro_american
+        religion = orthodox
+        size = 318
+    }
+
+    clergymen = {
+        culture = afro_american
+        religion = orthodox
+        size = 106
+    }
+
+    artisans = {
+        culture = afro_american
+        religion = orthodox
+        size = 637
+    }
+
+    soldiers = {
+        culture = afro_american
+        religion = orthodox
+        size = 163
+    }
+
+    farmers = {
+        culture = afro_american
+        religion = orthodox
+        size = 7527
+    }
+
+    farmers = {
+        culture = plantagenian
+        religion = orthodox
+        size = 4000
+    }
+
+    clergymen = {
+        culture = afro_american
+        religion = orthodox
+        size = 62
+    }
+
+    artisans = {
+        culture = afro_american
+        religion = orthodox
+        size = 750
+    }
+
+    soldiers = {
+        culture = afro_american
+        religion = orthodox
+        size = 162
+    }
+
+    farmers = {
+        culture = afro_american
+        religion = orthodox
+        size = 14031
+    }
+}
+#Sayaxche (16000/4000 POPS)
+2189 = {
+    aristocrats = {
+        culture = afro_american
+        religion = orthodox
+        size = 31
+    }
+
+    clergymen = {
+        culture = afro_american
+        religion = orthodox
+        size = 52
+    }
+
+    artisans = {
+        culture = afro_american
+        religion = orthodox
+        size = 106
+    }
+
+    soldiers = {
+        culture = afro_american
+        religion = orthodox
+        size = 18
+    }
+
+    farmers = {
+        culture = afro_american
+        religion = orthodox
+        size = 1912
+    }
+
+    clergymen = {
+        culture = afro_american
+        religion = orthodox
+        size = 31
+    }
+
+    artisans = {
+        culture = afro_american
+        religion = orthodox
+        size = 187
+    }
+
+    soldiers = {
+        culture = afro_american
+        religion = orthodox
+        size = 28
+    }
+
+    farmers = {
+        culture = afro_american
+        religion = orthodox
+        size = 3500
+    }
+}

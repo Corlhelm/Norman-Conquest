@@ -1,0 +1,6 @@
+owner = BAU
+controller = BAU
+add_core = BAU
+trade_goods = cotton
+life_rating = 32
+

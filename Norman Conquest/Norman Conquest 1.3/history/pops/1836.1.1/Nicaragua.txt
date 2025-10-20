@@ -1,0 +1,216 @@
+#Nicaragua Region (292000)
+#Ruled by Central America 1836
+#Managua (192000/48000 POPS)
+2197 = {
+    aristocrats = {
+        culture = caledonian
+        religion = orthodox
+        size = 2231
+         
+    }
+
+    bureaucrats = {
+        culture = caledonian
+        religion = orthodox
+        size = 212
+         
+    }
+
+    officers = {
+        culture = caledonian
+        religion = orthodox
+        size = 158
+         
+    }
+
+    clergymen = {
+        culture = caledonian
+        religion = orthodox
+        size = 1008
+         
+    }
+
+    artisans = {
+        culture = caledonian
+        religion = orthodox
+        size = 5100
+         
+    }
+
+    soldiers = {
+        culture = caledonian
+        religion = orthodox
+        size = 1065
+         
+    }
+
+    farmers = {
+        culture = caledonian
+        religion = orthodox
+        size = 52277
+         
+    }
+
+     farmers = {
+	culture =  afro_celtic
+	religion = orthodox
+	size = 10000
+     }
+}
+#Rivas (40000/10000 POPS)
+2198 = {
+    aristocrats = {
+        culture = caledonian
+        religion = orthodox
+        size = 583
+         
+    }
+
+    clergymen = {
+        culture = caledonian
+        religion = orthodox
+        size = 212
+         
+    }
+
+    artisans = {
+        culture = caledonian
+        religion = orthodox
+        size = 1062
+         
+    }
+
+    soldiers = {
+        culture = caledonian
+        religion = orthodox
+        size = 222
+         
+    }
+
+    farmers = {
+        culture = caledonian
+        religion = orthodox
+        size = 17177
+         
+    }
+
+     farmers = {
+	culture =  afro_celtic
+	religion = orthodox
+	size = 12000
+     }
+}
+#Esteli (48000/12000 POPS)
+2199 = {
+    aristocrats = {
+        culture = caledonian
+        religion = orthodox
+        size = 690
+         
+    }
+
+    clergymen = {
+        culture = caledonian
+        religion = orthodox
+        size = 265
+         
+    }
+
+    artisans = {
+        culture = caledonian
+        religion = orthodox
+        size = 1275
+         
+    }
+
+    soldiers = {
+        culture = caledonian
+        religion = orthodox
+        size = 276
+         
+    }
+
+    farmers = {
+        culture = caledonian
+        religion = orthodox
+        size = 20127
+         
+    }
+
+     farmers = {
+	culture =  afro_celtic
+	religion = orthodox
+	size = 15000
+     }
+}
+#Bluefields (12000/3000 POPS)
+2200 = {
+    aristocrats = {
+        culture = caledonian
+        religion = orthodox
+        size = 31
+         
+    }
+
+    clergymen = {
+        culture = caledonian
+        religion = orthodox
+        size = 52
+         
+    }
+
+    artisans = {
+        culture = caledonian
+        religion = orthodox
+        size = 106
+         
+    }
+
+    soldiers = {
+        culture = caledonian
+        religion = orthodox
+        size = 18
+         
+    }
+
+    farmers = {
+        culture = caledonian
+        religion = orthodox
+        size = 1912
+         
+    }
+
+    clergymen = {
+        culture = caledonian
+        religion = orthodox
+        size = 62
+         
+    }
+
+    artisans = {
+        culture = caledonian
+        religion = orthodox
+        size = 125
+         
+    }
+
+    soldiers = {
+        culture = caledonian
+        religion = orthodox
+        size = 62
+         
+    }
+
+    farmers = {
+        culture = caledonian
+        religion = orthodox
+        size = 2250
+         
+    }
+
+     farmers = {
+	culture =  afro_celtic
+	religion = orthodox
+	size = 8000
+     }
+}

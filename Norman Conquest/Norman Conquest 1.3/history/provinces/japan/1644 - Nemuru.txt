@@ -1,0 +1,7 @@
+owner = NZE
+controller = NZE
+add_core = CHO
+naval_base = 1
+trade_goods = timber
+life_rating = 32
+

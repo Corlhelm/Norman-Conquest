@@ -1,0 +1,160 @@
+#Mawarannahr Region (200000) #see turkichstan.txt, turkicistan.txt, Kirghizstan.txt and turkicistan.txt for balance of region
+#under the rule of Kokand in 1836
+#Khujand (200000/50000 POPS) #now part of turkicistan
+1201 = {
+    aristocrats = {
+        culture = turkic
+        religion = orthodox
+        size = 930
+    }
+
+    clergymen = {
+        culture = turkic
+        religion = orthodox
+        size = 480
+    }
+
+    artisans = {
+        culture = turkic
+        religion = orthodox
+        size = 2400
+    }
+
+    soldiers = {
+        culture = turkic
+        religion = orthodox
+        size = 480
+    }
+
+    farmers = {
+        culture = turkic
+        religion = orthodox
+        size = 43710
+    }
+
+    aristocrats = {
+        culture = turkic
+        religion = orthodox
+        size = 210
+    }
+
+    clergymen = {
+        culture = turkic
+        religion = orthodox
+        size = 90
+    }
+
+    artisans = {
+        culture = turkic
+        religion = orthodox
+        size = 600
+    }
+
+    soldiers = {
+        culture = turkic
+        religion = orthodox
+        size = 120
+    }
+
+    farmers = {
+        culture = turkic
+        religion = orthodox
+        size = 10980
+    }
+}
+#Badakhshan Region (212000)
+#under the rule of Kokand in 1836
+#Kulob (120000/30000 POPS)
+1207 = {
+    aristocrats = {
+        culture = turkic
+        religion = orthodox
+        size = 690
+    }
+
+    clergymen = {
+        culture = turkic
+        religion = orthodox
+        size = 330
+    }
+
+    artisans = {
+        culture = turkic
+        religion = orthodox
+        size = 1740
+    }
+
+    soldiers = {
+        culture = turkic
+        religion = orthodox
+        size = 300
+    }
+
+    farmers = {
+        culture = turkic
+        religion = orthodox
+        size = 32940
+    }
+}
+#Khorugh (92000/23000 POPS)
+1208 = {
+    aristocrats = {
+        culture = turkic
+        religion = orthodox
+        size = 525
+    }
+
+    clergymen = {
+        culture = turkic
+        religion = orthodox
+        size = 262
+    }
+
+    artisans = {
+        culture = turkic
+        religion = orthodox
+        size = 1275
+    }
+
+    soldiers = {
+        culture = turkic
+        religion = orthodox
+        size = 262
+    }
+
+    farmers = {
+        culture = turkic
+        religion = orthodox
+        size = 26175
+    }
+
+    aristocrats = {
+        culture = turkic
+        religion = orthodox
+        size = 112
+    }
+
+    clergymen = {
+        culture = turkic
+        religion = orthodox
+        size = 112
+    }
+
+    artisans = {
+        culture = turkic
+        religion = orthodox
+        size = 262
+    }
+
+    soldiers = {
+        culture = turkic
+        religion = orthodox
+        size = 37
+    }
+
+    farmers = {
+        culture = turkic
+        religion = orthodox
+        size = 5475
+    }
+}

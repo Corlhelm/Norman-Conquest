@@ -1,0 +1,6 @@
+owner = BAU
+controller = BAU
+add_core = BAU
+trade_goods = timber
+life_rating = 32
+

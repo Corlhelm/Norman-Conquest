@@ -1,0 +1,384 @@
+#Panama Region (128000)
+#Ruled by Colombia 1836
+#Balboa (12000/3000 POPS)
+1723 = {
+    aristocrats = {
+        culture = caledonian
+        religion = orthodox
+        size = 42
+    }
+
+    clergymen = {
+        culture = caledonian
+        religion = orthodox
+        size = 52
+    }
+
+    artisans = {
+        culture = caledonian
+        religion = orthodox
+        size = 106
+    }
+
+    soldiers = {
+        culture = caledonian
+        religion = orthodox
+        size = 18
+    }
+
+    farmers = {
+        culture = caledonian
+        religion = orthodox
+        size = 6901
+    }
+
+    clergymen = {
+        culture = caledonian
+        religion = orthodox
+        size = 106
+    }
+
+    artisans = {
+        culture = caledonian
+        religion = orthodox
+        size = 212
+    }
+
+    soldiers = {
+        culture = caledonian
+        religion = orthodox
+        size = 51
+    }
+
+    farmers = {
+        culture = caledonian
+        religion = orthodox
+        size = 2815
+    }
+
+     farmers = {
+	culture =  afro_celtic
+	religion = orthodox
+	size = 10000
+     }
+
+    slaves = {
+        culture = caledonian
+        religion = orthodox
+        size = 1062
+    }
+}
+#Panama City (52000/13000 POPS)
+2204 = {
+    aristocrats = {
+        culture = caledonian
+        religion = orthodox
+        size = 477
+    }
+
+    bureaucrats = {
+        culture = caledonian
+        religion = orthodox
+        size = 52
+    }
+
+    officers = {
+        culture = caledonian
+        religion = orthodox
+        size = 106
+    }
+
+    clergymen = {
+        culture = caledonian
+        religion = orthodox
+        size = 212
+    }
+
+    artisans = {
+        culture = caledonian
+        religion = orthodox
+        size = 956
+    }
+
+    soldiers = {
+        culture = caledonian
+        religion = orthodox
+        size = 222
+    }
+
+    farmers = {
+        culture = caledonian
+        religion = orthodox
+        size = 17106
+    }
+
+    clergymen = {
+        culture = caledonian
+        religion = orthodox
+        size = 158
+    }
+
+    artisans = {
+        culture = caledonian
+        religion = orthodox
+        size = 425
+    }
+
+    soldiers = {
+        culture = caledonian
+        religion = orthodox
+        size = 109
+    }
+
+    farmers = {
+        culture = caledonian
+        religion = orthodox
+        size = 55683
+    }
+
+    slaves = {
+        culture = caledonian
+        religion = orthodox
+        size = 2337
+    }
+
+     farmers = {
+	culture =  afro_celtic
+	religion = orthodox
+	size = 25000
+     }
+}
+#David (28000/7000 POPS)
+2205 = {
+    aristocrats = {
+        culture = caledonian
+        religion = orthodox
+        size = 318
+    }
+
+    clergymen = {
+        culture = caledonian
+        religion = orthodox
+        size = 106
+    }
+
+    artisans = {
+        culture = caledonian
+        religion = orthodox
+        size = 637
+    }
+
+    soldiers = {
+        culture = caledonian
+        religion = orthodox
+        size = 163
+    }
+
+    farmers = {
+        culture = caledonian
+        religion = orthodox
+        size = 16421
+    }
+
+    clergymen = {
+        culture = caledonian
+        religion = orthodox
+        size = 42
+    }
+
+    artisans = {
+        culture = caledonian
+        religion = orthodox
+        size = 106
+    }
+
+    soldiers = {
+        culture = caledonian
+        religion = orthodox
+        size = 18
+    }
+
+    farmers = {
+        culture = caledonian
+        religion = orthodox
+        size = 1423
+    }
+
+    slaves = {
+        culture = caledonian
+        religion = orthodox
+        size = 531
+    }
+
+     farmers = {
+	culture =  afro_celtic
+	religion = orthodox
+	size = 15000
+     }
+}
+#Penonome (24000/6000 POPS)
+2206 = {
+    aristocrats = {
+        culture = caledonian
+        religion = orthodox
+        size = 318
+    }
+
+    clergymen = {
+        culture = caledonian
+        religion = orthodox
+        size = 106
+    }
+
+    artisans = {
+        culture = caledonian
+        religion = orthodox
+        size = 531
+    }
+
+    soldiers = {
+        culture = caledonian
+        religion = orthodox
+        size = 109
+    }
+
+    farmers = {
+        culture = caledonian
+        religion = orthodox
+        size = 9562
+    }
+
+    clergymen = {
+        culture = caledonian
+        religion = orthodox
+        size = 42
+    }
+
+    artisans = {
+        culture = caledonian
+        religion = orthodox
+        size = 106
+    }
+
+    soldiers = {
+        culture = caledonian
+        religion = orthodox
+        size = 18
+    }
+
+    farmers = {
+        culture = caledonian
+        religion = orthodox
+        size = 6423
+    }
+
+    slaves = {
+        culture = caledonian
+        religion = orthodox
+        size = 531
+    }
+
+     farmers = {
+	culture =  afro_celtic
+	religion = orthodox
+	size = 15000
+     }
+}
+#Yaviza (12000/3000 POPS)
+2208 = {
+    aristocrats = {
+        culture = caledonian
+        religion = orthodox
+        size = 42
+    }
+
+    clergymen = {
+        culture = caledonian
+        religion = orthodox
+        size = 52
+    }
+
+    artisans = {
+        culture = caledonian
+        religion = orthodox
+        size = 106
+    }
+
+    soldiers = {
+        culture = caledonian
+        religion = orthodox
+        size = 18
+    }
+
+    farmers = {
+        culture = caledonian
+        religion = orthodox
+        size = 21901
+    }
+
+    aristocrats = {
+        culture = caledonian
+        religion = orthodox
+        size = 25
+    }
+
+    clergymen = {
+        culture = caledonian
+        religion = orthodox
+        size = 32
+    }
+
+    artisans = {
+        culture = caledonian
+        religion = orthodox
+        size = 70
+    }
+
+    soldiers = {
+        culture = caledonian
+        religion = orthodox
+        size = 6
+    }
+
+    farmers = {
+        culture = caledonian
+        religion = orthodox
+        size = 1265
+    }
+
+    aristocrats = {
+        culture = caledonian
+        religion = orthodox
+        size = 31
+    }
+
+    clergymen = {
+        culture = caledonian
+        religion = orthodox
+        size = 52
+    }
+
+    artisans = {
+        culture = caledonian
+        religion = orthodox
+        size = 106
+    }
+
+    soldiers = {
+        culture = caledonian
+        religion = orthodox
+        size = 18
+    }
+
+    farmers = {
+        culture = caledonian
+        religion = orthodox
+        size = 1912
+    }
+
+     farmers = {
+	culture =  afro_celtic
+	religion = orthodox
+	size = 20000
+     }
+}

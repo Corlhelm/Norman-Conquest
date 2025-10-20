@@ -1,0 +1,7 @@
+owner = MKU
+controller = MKU
+add_core = MKU
+trade_goods = wool
+life_rating = 35
+
+

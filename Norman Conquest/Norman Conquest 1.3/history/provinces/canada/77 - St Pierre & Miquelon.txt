@@ -1,0 +1,10 @@
+owner = ALO
+controller = ALO
+add_core = ALO
+add_core = IRE
+add_core = JUT
+add_core = VIN
+trade_goods = fish
+life_rating = 35
+
+

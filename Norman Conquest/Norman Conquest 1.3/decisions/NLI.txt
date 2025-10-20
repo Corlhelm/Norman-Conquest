@@ -1,0 +1,74 @@
+political_decisions = {
+   kill_bel = {
+   
+       potential = { 
+           tag = NLI
+            NOT = { has_country_flag = NLI_kill_bel }
+       }
+   
+       allow = {
+        NOT = { exists = NBE }
+        state_n_government = 1
+		}
+   
+       effect = {
+        set_country_flag = NLI_kill_bel
+           add_accepted_culture = afro_caribbean
+    	    WIF = {all_core = {add_core = NLI remove_core = WIF}}
+            HAI_2213 = {add_core = NLI}
+            ENG_2217 = {add_core = NLI}
+            SPA_2209 = {add_core = NLI}
+            badboy = 5
+       }
+   }
+ 
+ core_move_south = {
+    
+    potential = { 
+            tag = NLI
+            NOT = { has_country_flag = NLI_move_south }
+        }
+
+    allow = {
+            owns = 2254
+            owns = 2206
+            owns = 2200
+            nationalism_n_imperialism = 1
+        }
+    
+        effect = {
+            add_accepted_culture = afro_celtic
+            set_country_flag = NLI_move_south
+            country_event = { id=18881 days=2 }
+            prestige = 25
+            badboy = 5
+        }
+   }
+
+   going_more_south = {
+       picture = going_more_south
+   
+       potential = { 
+           tag = NLI
+           NOT = { has_country_flag = NLI_more_south }
+       }
+   
+       allow = {
+        has_country_flag = NLI_move_south
+           nationalism_n_imperialism = 1
+           iron_steamers = 1
+           owns = 2433
+           owns = 2437
+           owns = 2240
+           owns = 2446
+       }
+   
+       effect = {
+           add_accepted_culture = afro_brazilian
+           set_country_flag = NLI_more_south
+           country_event = { id=18881 days=2 }
+           prestige = 10
+           badboy = 5
+       }
+   }
+}

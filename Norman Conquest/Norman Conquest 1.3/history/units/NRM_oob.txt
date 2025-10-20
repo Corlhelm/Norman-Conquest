@@ -1,0 +1,812 @@
+NBE = {
+	value = 125		
+	level = 5
+	influence_value = 25
+}
+BRG = {
+	value = 125		
+	level = 5
+	influence_value = 25
+}
+PAL = {
+	value = 125		
+	level = 5
+	influence_value = 25
+}
+MNR = {
+	value = 125		
+	level = 5
+	influence_value = 25
+}
+JUT = {
+	value = 125		
+	level = 3
+	influence_value = 25
+}
+
+
+leader = {
+	name = "starter 1"
+	picture = spa_gen_espartero
+	type = land
+	date="1835.1.1"
+	personality = defence_1.1
+	background = attack_1.1
+	prestige = 0.1
+}
+leader = {
+	name = "starter 2"
+	picture = spa_gen_serrano
+	type = land
+	date="1835.1.1"
+	personality = defence_1.1
+	background = attack_1.1
+	prestige = 0.1
+}
+leader = {
+	name = "starter 3"
+	picture = spa_gen_narvaez
+	type = land
+	date="1835.1.1"
+	personality = defence_1.1
+	background = attack_1.1
+}
+leader = {
+	name = "starter 4"
+	picture = spa_adm_ulloa
+	type = sea
+	date="1835.1.1"
+	personality = defence_1.1
+	background = attack_1.1
+	prestige = 0.2
+}
+leader = {
+	name = "starter 5"
+	picture = spa_adm_vigodet
+	type = sea
+	date="1835.1.1"
+	personality = defence_1.1
+	background = attack_1.1
+}
+
+#Army
+army = {
+	name = "Army 1"
+	location = 415
+	regiment = {
+		name= "1. Regiment"
+		type = hussar
+		home = 290
+	}
+
+	regiment = {
+		name= "2. Regiment"
+		type = infantry
+		home = 291
+	}
+
+	regiment = {
+		name= "3. Regiment"
+		type = infantry
+		home = 292
+	}
+
+	regiment = {
+		name= "4. Regiment'"
+		type = infantry
+		home = 294
+	}
+
+	regiment = {
+		name= "5. Regiment"
+		type = infantry
+		home = 297
+	}
+
+	regiment = {
+		name= "6. Regiment"
+		type = artillery
+		home = 295
+	}
+
+	regiment = {
+		name= "7. Regiment"
+		type = artillery
+		home = 300
+	}
+
+	regiment = {
+		name= "8. Regiment"
+		type = artillery
+		home = 300
+	}
+
+	regiment = {
+		name= "9. Regiment"
+		type = artillery
+		home = 300
+	}
+
+	regiment = {
+		name= "10. Regiment"
+		type = artillery
+		home = 300
+	}
+}
+
+army = {
+	name = "Army 2"
+	location = 425
+	regiment = {
+		name= "1. Regiment"
+		type = hussar
+		home = 301
+	}
+
+	regiment = {
+		name= "2. Regiment"
+		type = infantry
+		home = 302
+	}
+
+	regiment = {
+		name= "3. Regiment"
+		type = infantry
+		home = 303
+	}
+
+	regiment = {
+		name= "4. Regiment'"
+		type = infantry
+		home = 375
+	}
+
+	regiment = {
+		name= "5. Regiment"
+		type = infantry
+		home = 376
+	}
+
+	regiment = {
+		name= "6. Regiment"
+		type = artillery
+		home = 377
+	}
+
+	regiment = {
+		name= "7. Regiment"
+		type = artillery
+		home = 378
+	}
+
+	regiment = {
+		name= "8. Regiment"
+		type = artillery
+		home = 379
+	}
+
+	regiment = {
+		name= "9. Regiment"
+		type = artillery
+		home = 380
+	}
+
+	regiment = {
+		name= "10. Regiment"
+		type = artillery
+		home = 381
+	}
+}
+
+army = {
+	name = "Army 3"
+	location = 400
+	regiment = {
+		name= "1. Regiment"
+		type = hussar
+		home = 387
+	}
+
+	regiment = {
+		name= "2. Regiment"
+		type = infantry
+		home = 387
+	}
+
+	regiment = {
+		name= "3. Regiment"
+		type = infantry
+		home = 387
+	}
+
+	regiment = {
+		name= "4. Regiment'"
+		type = infantry
+		home = 388
+	}
+
+	regiment = {
+		name= "5. Regiment"
+		type = infantry
+		home = 389
+	}
+
+	regiment = {
+		name= "6. Regiment"
+		type = artillery
+		home = 390
+	}
+
+	regiment = {
+		name= "7. Regiment"
+		type = artillery
+		home = 391
+	}
+
+	regiment = {
+		name= "8. Regiment"
+		type = artillery
+		home = 392
+	}
+
+	regiment = {
+		name= "9. Regiment"
+		type = artillery
+		home = 392
+	}
+
+	regiment = {
+		name= "10. Regiment"
+		type = artillery
+		home = 393
+	}
+}
+
+army = {
+	name = "Army 4"
+	location = 387
+	regiment = {
+		name= "1. Regiment"
+		type = hussar
+		home = 394
+	}
+
+	regiment = {
+		name= "2. Regiment"
+		type = infantry
+		home = 395
+	}
+
+	regiment = {
+		name= "3. Regiment"
+		type = infantry
+		home = 396
+	}
+
+	regiment = {
+		name= "4. Regiment'"
+		type = infantry
+		home = 397
+	}
+
+	regiment = {
+		name= "5. Regiment"
+		type = infantry
+		home = 398
+	}
+
+	regiment = {
+		name= "6. Regiment"
+		type = artillery
+		home = 399
+	}
+
+	regiment = {
+		name= "7. Regiment"
+		type = artillery
+		home = 400
+	}
+
+	regiment = {
+		name= "8. Regiment"
+		type = artillery
+		home = 401
+	}
+
+	regiment = {
+		name= "9. Regiment"
+		type = artillery
+		home = 402
+	}
+
+	regiment = {
+		name= "10. Regiment"
+		type = artillery
+		home = 403
+	}
+}
+
+army = {
+	name = "Army 5"
+	location = 300
+	regiment = {
+		name= "1. Regiment"
+		type = hussar
+		home = 404
+	}
+
+	regiment = {
+		name= "2. Regiment"
+		type = infantry
+		home = 408
+	}
+
+	regiment = {
+		name= "3. Regiment"
+		type = infantry
+		home = 415
+	}
+
+	regiment = {
+		name= "4. Regiment'"
+		type = infantry
+		home = 416
+	}
+
+	regiment = {
+		name= "5. Regiment"
+		type = infantry
+		home = 417
+	}
+
+	regiment = {
+		name= "6. Regiment"
+		type = artillery
+		home = 418
+	}
+
+	regiment = {
+		name= "7. Regiment"
+		type = artillery
+		home = 418
+	}
+
+	regiment = {
+		name= "8. Regiment"
+		type = artillery
+		home = 418
+	}
+
+	regiment = {
+		name= "9. Regiment"
+		type = artillery
+		home = 418
+	}
+
+	regiment = {
+		name= "10. Regiment"
+		type = artillery
+		home = 418
+	}
+}
+
+army = {
+	name = "Army 6"
+	location = 303
+	regiment = {
+		name= "1. Regiment"
+		type = hussar
+		home = 418
+	}
+
+	regiment = {
+		name= "2. Regiment"
+		type = infantry
+		home = 420
+	}
+
+	regiment = {
+		name= "3. Regiment"
+		type = infantry
+		home = 421
+	}
+
+	regiment = {
+		name= "4. Regiment'"
+		type = infantry
+		home = 422
+	}
+
+	regiment = {
+		name= "5. Regiment"
+		type = infantry
+		home = 423
+	}
+
+	regiment = {
+		name= "6. Regiment"
+		type = artillery
+		home = 424
+	}
+
+	regiment = {
+		name= "7. Regiment"
+		type = artillery
+		home = 425
+	}
+
+	regiment = {
+		name= "8. Regiment"
+		type = artillery
+		home = 425
+	}
+
+	regiment = {
+		name= "9. Regiment"
+		type = artillery
+		home = 425
+	}
+
+	regiment = {
+		name= "10. Regiment"
+		type = artillery
+		home = 425
+	}
+}
+
+
+navy = {
+	name = "Navy"
+	location = 415
+	
+	ship = {
+		name = "1. Manowar"
+		type = manowar
+	}
+	
+	ship = {
+		name = "2. Manowar"
+		type = manowar
+	}
+	
+	ship = {
+		name = "3. Manowar"
+		type = manowar
+	}
+
+	ship = {
+		name = "4. Manowar"
+		type = manowar
+	}
+	
+	ship = {
+		name = "5. Manowar"
+		type = manowar
+	}
+	
+	ship = {
+		name = "6. Manowar"
+		type = manowar
+	}
+
+	ship = {
+		name = "7. Manowar"
+		type = manowar
+	}
+	
+	ship = {
+		name = "8. Manowar"
+		type = manowar
+	}
+	
+	ship = {
+		name = "9. Manowar"
+		type = manowar
+	}
+
+	ship = {
+		name = "10. Manowar"
+		type = manowar
+	}
+	
+	ship = {
+		name = "11. Manowar"
+		type = manowar
+	}
+	
+	ship = {
+		name = "12. Manowar"
+		type = manowar
+	}
+
+	ship = {
+		name = "13. Manowar"
+		type = manowar
+	}
+	
+	ship = {
+		name = "14. Manowar"
+		type = manowar
+	}
+	
+	ship = {
+		name = "15. Manowar"
+		type = manowar
+	}
+
+	ship = {
+		name = "16. Manowar"
+		type = manowar
+	}
+	
+	ship = {
+		name = "17. Manowar"
+		type = manowar
+	}
+	
+	ship = {
+		name = "18. Manowar"
+		type = manowar
+	}
+
+	ship = {
+		name = "19. Manowar"
+		type = manowar
+	}
+	
+	ship = {
+		name = "20. Manowar"
+		type = manowar
+	}
+
+	ship = {
+		name = "21. Manowar"
+		type = manowar
+	}
+	
+	ship = {
+		name = "22. Manowar"
+		type = manowar
+	}
+	
+	ship = {
+		name = "23. Manowar"
+		type = manowar
+	}
+
+	ship = {
+		name = "24. Manowar"
+		type = manowar
+	}
+	
+	ship = {
+		name = "25. Manowar"
+		type = manowar
+	}
+	
+	ship = {
+		name = "1. Frigate"
+		type = frigate
+	}
+	
+	ship = {
+		name = "2. Frigate"
+		type = frigate
+	}
+
+	ship = {
+		name = "3. Frigate"
+		type = frigate
+	}
+
+	ship = {
+		name = "4. Frigate"
+		type = frigate
+	}
+	
+	ship = {
+		name = "5. Frigate"
+		type = frigate
+	}
+
+	ship = {
+		name = "6. Frigate"
+		type = frigate
+	}
+
+	ship = {
+		name = "7. Frigate"
+		type = frigate
+	}
+	
+	ship = {
+		name = "8. Frigate"
+		type = frigate
+	}
+
+	ship = {
+		name = "9. Frigate"
+		type = frigate
+	}
+
+	ship = {
+		name = "10. Frigate"
+		type = frigate
+	}
+	
+	ship = {
+		name = "11. Frigate"
+		type = frigate
+	}
+
+	ship = {
+		name = "12. Frigate"
+		type = frigate
+	}
+
+	ship = {
+		name = "13. Frigate"
+		type = frigate
+	}
+	
+	ship = {
+		name = "14. Frigate"
+		type = frigate
+	}
+
+	ship = {
+		name = "15. Frigate"
+		type = frigate
+	}
+
+	ship = {
+		name = "16. Frigate"
+		type = frigate
+	}
+	
+	ship = {
+		name = "17. Frigate"
+		type = frigate
+	}
+
+	ship = {
+		name = "18. Frigate"
+		type = frigate
+	}
+
+	ship = {
+		name = "19. Frigate"
+		type = frigate
+	}
+	
+	ship = {
+		name = "20. Frigate"
+		type = frigate
+	}
+
+	ship = {
+		name = "21. Frigate"
+		type = frigate
+	}
+
+	ship = {
+		name = "22. Frigate"
+		type = frigate
+	}
+	
+	ship = {
+		name = "23. Frigate"
+		type = frigate
+	}
+
+	ship = {
+		name = "24. Frigate"
+		type = frigate
+	}
+
+	ship = {
+		name = "25. Frigate"
+		type = frigate
+	}
+	
+	ship = {
+		name= "1. Transport"
+		type = clipper_transport
+	}
+
+	ship = {
+		name= "2. Transport"
+		type = clipper_transport
+	}
+
+	ship = {
+		name= "3. Transport"
+		type = clipper_transport
+	}
+
+	ship = {
+		name= "4. Transport"
+		type = clipper_transport
+	}
+
+	ship = {
+		name= "5. Transport"
+		type = clipper_transport
+	}
+
+	ship = {
+		name= "6. Transport"
+		type = clipper_transport
+	}
+
+	ship = {
+		name= "7. Transport"
+		type = clipper_transport
+	}
+
+	ship = {
+		name= "8. Transport"
+		type = clipper_transport
+	}
+
+	ship = {
+		name= "9. Transport"
+		type = clipper_transport
+	}
+
+	ship = {
+		name= "10. Transport"
+		type = clipper_transport
+	}
+
+	ship = {
+		name= "11. Transport"
+		type = clipper_transport
+	}
+
+	ship = {
+		name= "12. Transport"
+		type = clipper_transport
+	}
+
+	ship = {
+		name= "13. Transport"
+		type = clipper_transport
+	}
+
+	ship = {
+		name= "14. Transport"
+		type = clipper_transport
+	}
+
+	ship = {
+		name= "15. Transport"
+		type = clipper_transport
+	}
+
+	ship = {
+		name= "16. Transport"
+		type = clipper_transport
+	}
+
+	ship = {
+		name= "17. Transport"
+		type = clipper_transport
+	}
+
+	ship = {
+		name= "18. Transport"
+		type = clipper_transport
+	}
+
+	ship = {
+		name= "19. Transport"
+		type = clipper_transport
+	}
+
+	ship = {
+		name= "20. Transport"
+		type = clipper_transport
+	}
+	
+}

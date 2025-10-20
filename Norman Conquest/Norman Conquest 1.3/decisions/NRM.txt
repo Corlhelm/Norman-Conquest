@@ -1,0 +1,46 @@
+political_decisions = {	
+	French_claims = {
+		potential = {
+			NOT = {has_country_flag = france_claimed}
+			OR = {
+				tag = NRM
+			}
+		}
+		allow = {
+			war = no
+			state_n_government = 1
+		}
+		effect = {
+			add_accepted_culture = burgundian 
+			FRA_428 = {add_core = NRM}
+			FRA_411 = {add_core = NRM}
+			FRA_438 = {add_core = NRM}
+			FRA_412 = {add_core = NRM}
+			FRA_435 = {add_core = NRM}
+			set_country_flag = france_claimed
+		}
+	}
+	dual_monarchy = {
+		potential = {
+			NOT = {has_country_flag = english_accepted}
+			OR = {
+				tag = NRM
+			}
+		}
+		allow = {
+			war = no
+			nationalism_n_imperialism = 1
+			owns = 300
+			owns = 303
+			owns = 290
+			owns = 284
+			owns = 278
+		}
+		effect = {
+			add_accepted_culture = english 
+			ENG_288 = {add_core = NRM}
+			ENG_281 = {add_core = NRM}
+			set_country_flag = english_accepted
+		}
+	}
+}

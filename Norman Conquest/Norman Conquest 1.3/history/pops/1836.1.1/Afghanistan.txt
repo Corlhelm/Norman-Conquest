@@ -1,0 +1,701 @@
+#Afghanistan Region (3672000)
+#under the rule of Afghanistan in 1836
+#Kabul (996000/249000 POPS)
+1209 = {
+	aristocrats = {
+		culture = pashtun
+		religion = orthodox
+		size = 2750
+	}
+
+	bureaucrats = {
+		culture = pashtun
+		religion = orthodox
+		size = 825
+	}
+
+	officers = {
+		culture = pashtun
+		religion = orthodox
+		size = 625
+	}
+
+	clergymen = {
+		culture = pashtun
+		religion = orthodox
+		size = 1375
+	}
+
+	artisans = {
+		culture = pashtun
+		religion = orthodox
+		size = 5400
+	}
+
+	soldiers = {
+		culture = pashtun
+		religion = orthodox
+		size = 11000
+	}
+
+	farmers = {
+		culture = pashtun
+		religion = orthodox
+		size = 113025
+	}
+
+	aristocrats = {
+		culture = pashtun
+		religion = orthodox
+		size = 2000
+	}
+
+	officers = {
+		culture = pashtun
+		religion = orthodox
+		size = 350
+	}
+
+	clergymen = {
+		culture = pashtun
+		religion = orthodox
+		size = 975
+	}
+
+	artisans = {
+		culture = pashtun
+		religion = orthodox
+		size = 4900
+	}
+
+	soldiers = {
+		culture = pashtun
+		religion = orthodox
+		size = 1100
+	}
+
+	farmers = {
+		culture = pashtun
+		religion = orthodox
+		size = 88775
+	}
+
+	aristocrats = {
+		culture = pashtun
+		religion = orthodox
+		size = 250
+	}
+
+	clergymen = {
+		culture = pashtun
+		religion = orthodox
+		size = 138
+	}
+
+	artisans = {
+		culture = pashtun
+		religion = orthodox
+		size = 800
+	}
+
+	soldiers = {
+		culture = pashtun
+		religion = orthodox
+		size = 150
+	}
+
+	farmers = {
+		culture = pashtun
+		religion = orthodox
+		size = 14662
+	}
+}
+#Balkh (516000/129000 POPS)
+1211 = {
+	aristocrats = {
+		culture = pashtun
+		religion = orthodox
+		size = 1600
+	}
+
+	clergymen = {
+		culture = pashtun
+		religion = orthodox
+		size = 813
+	}
+
+	artisans = {
+		culture = pashtun
+		religion = orthodox
+		size = 1650
+	}
+
+	soldiers = {
+		culture = pashtun
+		religion = orthodox
+		size = 825
+	}
+
+	farmers = {
+		culture = pashtun
+		religion = orthodox
+		size = 76112
+	}
+
+	aristocrats = {
+		culture = turkish
+		religion = orthodox
+		size = 750
+	}
+
+	clergymen = {
+		culture = turkish
+		religion = orthodox
+		size = 388
+	}
+
+	artisans = {
+		culture = turkish
+		religion = orthodox
+		size = 1900
+	}
+
+	soldiers = {
+		culture = turkish
+		religion = orthodox
+		size = 375
+	}
+
+	farmers = {
+		culture = turkish
+		religion = orthodox
+		size = 34587
+	}
+
+	aristocrats = {
+		culture = turkish
+		religion = orthodox
+		size = 150
+	}
+
+	clergymen = {
+		culture = turkish
+		religion = orthodox
+		size = 88
+	}
+
+	artisans = {
+		culture = turkish
+		religion = orthodox
+		size = 500
+	}
+
+	soldiers = {
+		culture = turkish
+		religion = orthodox
+		size = 100
+	}
+
+	farmers = {
+		culture = turkish
+		religion = orthodox
+		size = 9162
+	}
+}
+#Herat (324000/81000 POPS)
+1212 = {
+	aristocrats = {
+		culture = turkish
+		religion = orthodox
+		size = 325
+	}
+
+	clergymen = {
+		culture = turkish
+		religion = orthodox
+		size = 175
+	}
+
+	artisans = {
+		culture = turkish
+		religion = orthodox
+		size = 850
+	}
+
+	soldiers = {
+		culture = turkish
+		religion = orthodox
+		size = 1100
+	}
+
+	farmers = {
+		culture = turkish
+		religion = orthodox
+		size = 26650
+	}
+
+	aristocrats = {
+		culture = pashtun
+		religion = orthodox
+		size = 1250
+	}
+
+	clergymen = {
+		culture = pashtun
+		religion = orthodox
+		size = 638
+	}
+
+	artisans = {
+		culture = pashtun
+		religion = orthodox
+		size = 3200
+	}
+
+	soldiers = {
+		culture = pashtun
+		religion = orthodox
+		size = 4000
+	}
+
+	farmers = {
+		culture = pashtun
+		religion = orthodox
+		size = 42912
+	}
+}
+#Bamyan (412000/103000 POPS)
+1213 = {
+	aristocrats = {
+		culture = turkish
+		religion = orthodox
+		size = 325
+	}
+
+	clergymen = {
+		culture = turkish
+		religion = orthodox
+		size = 175
+	}
+
+	artisans = {
+		culture = turkish
+		religion = orthodox
+		size = 850
+	}
+
+	soldiers = {
+		culture = turkish
+		religion = orthodox
+		size = 1100
+	}
+
+	farmers = {
+		culture = turkish
+		religion = orthodox
+		size = 14650
+	}
+
+	aristocrats = {
+		culture = pashtun
+		religion = orthodox
+		size = 250
+	}
+
+	clergymen = {
+		culture = pashtun
+		religion = orthodox
+		size = 138
+	}
+
+	artisans = {
+		culture = pashtun
+		religion = orthodox
+		size = 700
+	}
+
+	soldiers = {
+		culture = pashtun
+		religion = orthodox
+		size = 1100
+	}
+
+	farmers = {
+		culture = pashtun
+		religion = orthodox
+		size = 11912
+	}
+
+	aristocrats = {
+		culture = pashtun
+		religion = orthodox
+		size = 1050
+	}
+
+	clergymen = {
+		culture = pashtun
+		religion = orthodox
+		size = 500
+	}
+
+	artisans = {
+		culture = pashtun
+		religion = orthodox
+		size = 2700
+	}
+
+	soldiers = {
+		culture = pashtun
+		religion = orthodox
+		size = 525
+	}
+
+	farmers = {
+		culture = pashtun
+		religion = orthodox
+		size = 47225
+	}
+
+	aristocrats = {
+		culture = turkish
+		religion = orthodox
+		size = 350
+	}
+
+	clergymen = {
+		culture = turkish
+		religion = orthodox
+		size = 188
+	}
+
+	artisans = {
+		culture = turkish
+		religion = orthodox
+		size = 850
+	}
+
+	soldiers = {
+		culture = turkish
+		religion = orthodox
+		size = 1100
+	}
+
+	farmers = {
+		culture = turkish
+		religion = orthodox
+		size = 17612
+	}
+}
+#Farrah (464000/116000 POPS)
+1214 = {
+	aristocrats = {
+		culture = turkish
+		religion = orthodox
+		size = 550
+	}
+
+	clergymen = {
+		culture = turkish
+		religion = orthodox
+		size = 288
+	}
+
+	artisans = {
+		culture = turkish
+		religion = orthodox
+		size = 1400
+	}
+
+	soldiers = {
+		culture = turkish
+		religion = orthodox
+		size = 1100
+	}
+
+	farmers = {
+		culture = turkish
+		religion = orthodox
+		size = 40762
+	}
+
+	aristocrats = {
+		culture = baluchi
+		religion = orthodox
+		size = 1725
+	}
+
+	clergymen = {
+		culture = baluchi
+		religion = orthodox
+		size = 875
+	}
+
+	artisans = {
+		culture = baluchi
+		religion = orthodox
+		size = 4400
+	}
+
+	soldiers = {
+		culture = baluchi
+		religion = orthodox
+		size = 1100
+	}
+
+	farmers = {
+		culture = baluchi
+		religion = orthodox
+		size = 64000
+	}
+}
+#Qandahar (368000/92000 POPS)
+1215 = {
+	aristocrats = {
+		culture = baluchi
+		religion = orthodox
+		size = 1200
+	}
+
+	clergymen = {
+		culture = baluchi
+		religion = orthodox
+		size = 625
+	}
+
+	artisans = {
+		culture = baluchi
+		religion = orthodox
+		size = 3000
+	}
+
+	soldiers = {
+		culture = baluchi
+		religion = orthodox
+		size = 1100
+	}
+
+	farmers = {
+		culture = baluchi
+		religion = orthodox
+		size = 59375
+	}
+
+	aristocrats = {
+		culture = turkish
+		religion = orthodox
+		size = 400
+	}
+
+	clergymen = {
+		culture = turkish
+		religion = orthodox
+		size = 213
+	}
+
+	artisans = {
+		culture = turkish
+		religion = orthodox
+		size = 1050
+	}
+
+	soldiers = {
+		culture = turkish
+		religion = orthodox
+		size = 1100
+	}
+
+	farmers = {
+		culture = turkish
+		religion = orthodox
+		size = 13337
+	}
+
+	aristocrats = {
+		culture = turkish
+		religion = orthodox
+		size = 175
+	}
+
+	clergymen = {
+		culture = turkish
+		religion = orthodox
+		size = 100
+	}
+
+	artisans = {
+		culture = turkish
+		religion = orthodox
+		size = 525
+	}
+
+	soldiers = {
+		culture = turkish
+		religion = orthodox
+		size = 100
+	}
+
+	farmers = {
+		culture = baluchi
+		religion = orthodox
+		size = 10100
+	}
+}
+#Jalalabad (268000/67000 POPS)
+1216 = {
+	aristocrats = {
+		culture = pashtun
+		religion = orthodox
+		size = 1300
+	}
+
+	clergymen = {
+		culture = pashtun
+		religion = orthodox
+		size = 675
+	}
+
+	artisans = {
+		culture = pashtun
+		religion = orthodox
+		size = 3350
+	}
+
+	soldiers = {
+		culture = pashtun
+		religion = orthodox
+		size = 4000
+	}
+
+	farmers = {
+		culture = pashtun
+		religion = orthodox
+		size = 57985
+	}
+}
+#Ghzani (324000/81000 POPS)
+1217 = {
+	aristocrats = {
+		culture = pashtun
+		religion = orthodox
+		size = 1350
+	}
+
+	clergymen = {
+		culture = pashtun
+		religion = orthodox
+		size = 688
+	}
+
+	artisans = {
+		culture = pashtun
+		religion = orthodox
+		size = 3400
+	}
+
+	soldiers = {
+		culture = pashtun
+		religion = orthodox
+		size = 675
+	}
+
+	farmers = {
+		culture = pashtun
+		religion = orthodox
+		size = 61887
+	}
+
+	aristocrats = {
+		culture = pashtun
+		religion = orthodox
+		size = 200
+	}
+
+	clergymen = {
+		culture = pashtun
+		religion = orthodox
+		size = 113
+	}
+
+	artisans = {
+		culture = pashtun
+		religion = orthodox
+		size = 650
+	}
+
+	soldiers = {
+		culture = pashtun
+		religion = orthodox
+		size = 125
+	}
+
+	farmers = {
+		culture = pashtun
+		religion = orthodox
+		size = 11912
+	}
+}
+#Badakhshan Region (340000)
+#under the rule of Afghanistan in 1836
+#Faizabad (340000/85000 POPS)
+1210 = {
+	aristocrats = {
+		culture = pashtun
+		religion = orthodox
+		size = 125
+	}
+
+	clergymen = {
+		culture = pashtun
+		religion = orthodox
+		size = 63
+	}
+
+	artisans = {
+		culture = pashtun
+		religion = orthodox
+		size = 350
+	}
+
+	soldiers = {
+		culture = pashtun
+		religion = orthodox
+		size = 1100
+	}
+
+	farmers = {
+		culture = pashtun
+		religion = orthodox
+		size = 5512
+	}
+
+	aristocrats = {
+		culture = pashtun
+		religion = orthodox
+		size = 1650
+	}
+
+	clergymen = {
+		culture = pashtun
+		religion = orthodox
+		size = 775
+	}
+
+	artisans = {
+		culture = pashtun
+		religion = orthodox
+		size = 3750
+	}
+
+	soldiers = {
+		culture = pashtun
+		religion = orthodox
+		size = 4000
+	}
+
+	farmers = {
+		culture = pashtun
+		religion = orthodox
+		size = 67825
+	}
+
+}

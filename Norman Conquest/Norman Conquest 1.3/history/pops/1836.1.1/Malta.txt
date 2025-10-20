@@ -1,0 +1,58 @@
+#Malta - 120000
+#Ruled by Britain 1836
+#Valetta (120000/30000 POPS)
+854 = {
+    bureaucrats = {
+        culture = sardinian
+        religion = orthodox
+        size = 267
+    }
+
+    soldiers = {
+        culture = sardinian
+        religion = orthodox
+        size = 802
+    }
+
+    artisans = {
+        culture = sardinian
+        religion = orthodox
+        size = 160
+    }
+
+    aristocrats = {
+        culture = sardinian
+        religion = orthodox
+        size = 214
+    }
+
+    bureaucrats = {
+        culture = sardinian
+        religion = orthodox
+        size = 53
+    }
+
+    clergymen = {
+        culture = sardinian
+        religion = orthodox
+        size = 294
+    }
+
+    artisans = {
+        culture = sardinian
+        religion = orthodox
+        size = 8560
+    }
+
+    soldiers = {
+        culture = sardinian
+        religion = orthodox
+        size = 545
+    }
+
+    farmers = {
+        culture = sardinian
+        religion = orthodox
+        size = 21908
+    }
+}

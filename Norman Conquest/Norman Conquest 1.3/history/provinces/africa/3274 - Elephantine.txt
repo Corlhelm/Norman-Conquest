@@ -1,0 +1,8 @@
+owner = MKU
+controller = MKU
+add_core = MKU
+trade_goods = iron
+life_rating = 35
+
+
+

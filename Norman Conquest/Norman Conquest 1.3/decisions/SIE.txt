@@ -1,0 +1,78 @@
+political_decisions = {
+    core_our_brothers = {
+        picture = core_our_brothers
+    
+        potential = { 
+            tag = SIE
+             NOT = { has_country_flag = core_our_brothers }
+        }
+    
+        allow = {
+             state_n_government = 1
+        }
+    
+        effect = {
+            HUN = {all_core = {add_core = THIS}}
+            ROM = {all_core = {add_core = THIS}}
+            set_country_flag = core_our_brothers
+        }
+    
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    formation_of_union = {
+        picture = formation_of_union
+    
+        potential = { 
+            tag = SIE
+            NOT = { has_country_flag = formation_of_union }
+        }
+    allow = {
+        HUN = {all_core = {owned_by = THIS}}
+        ROM = {all_core = {owned_by = THIS}}
+        set_country_flag = formation_of_union
+    }
+
+    effect = {
+        change_tag = CAP
+        prestige = 20
+        }
+    
+        ai_will_do = {
+            factor = 1
+        }
+    }
+    
+    expand_hungarian_holdings = {
+        picture = expand_hungarian_holdings
+    
+        potential = {
+            OR = {
+                tag = SIE
+                tag = CAP
+            }
+
+        }
+    
+        allow = {
+            CAP = {all_core = {owned_by = THIS}}
+            nationalism_n_imperialism = 1
+            NOT = { has_country_flag = expand_hungarian_holdings }
+            NOT = { tag = SIE }
+        }
+    
+        effect = {
+            add_accepted_culture = slovak
+            AUS_633 = {add_core = CAP}
+            prestige = 10
+            set_country_flag = expand_hungarian_holdings
+        }
+    
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+}

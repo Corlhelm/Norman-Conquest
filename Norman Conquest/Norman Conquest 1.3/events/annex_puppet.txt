@@ -1,0 +1,35 @@
+country_event = {
+	id = 110001
+	title = "EVTNAME110001"
+	desc = "EVTDESC110001"
+	picture = "Celebration"
+
+	is_triggered_only = yes
+
+	option = {
+		name = "EVTOPTA110001"
+		FROM = {
+			inherit = THIS
+		}
+		ai_chance = {
+			factor = 1
+		}
+	}
+	option = {
+		name = "EVTOPTB110001"
+		FROM = { release_vassal = THIS }
+		war = {
+			target = FROM
+			attacker_goal = {
+				casus_belli = status_quo
+			}
+			
+			defender_goal = {
+				casus_belli = conquest
+			}
+		}
+		ai_chance = {
+			factor = 1
+		}
+	}
+}

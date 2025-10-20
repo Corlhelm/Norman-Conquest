@@ -1,0 +1,12 @@
+owner = HAL
+controller = HAL
+add_core = HAL
+add_core = NET
+add_core = FRI
+trade_goods = cattle
+life_rating = 37
+#state_building = {
+#	level = 1
+#	building = glass_factory
+#	upgrade = yes
+#}

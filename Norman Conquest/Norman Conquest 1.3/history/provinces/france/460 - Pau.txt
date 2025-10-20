@@ -1,0 +1,6 @@
+owner = APR
+controller = APR
+add_core = NAV
+trade_goods = grain
+life_rating = 37
+

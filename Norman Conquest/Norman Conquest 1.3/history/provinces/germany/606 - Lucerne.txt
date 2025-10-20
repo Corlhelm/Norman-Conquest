@@ -1,0 +1,8 @@
+owner = GNV
+controller = GNV
+add_core = GNV
+add_core = NGF
+trade_goods = timber
+life_rating = 38
+1861.1.1 = { railroad = 1 }
+

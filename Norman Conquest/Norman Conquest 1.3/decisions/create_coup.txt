@@ -1,0 +1,64 @@
+political_decisions = {
+	chnage_gover_com = {
+		potential = {
+			ruling_party_ideology = communist
+			enable_ideology = communist
+			civilized = yes
+			
+		}
+		
+		allow = {
+			NOT = { has_country_modifier = change_gov_fix }
+			war = no
+			NOT = { num_of_revolts = 1 }
+		}
+		
+		effect = {
+			add_country_modifier = {
+				name = change_gov_fix
+				duration = 5475
+			}
+			government = proletarian_dictatorship
+			prestige = -25
+			political_reform = underground_parties
+			political_reform = none_voting
+			political_reform = party_appointed
+			any_pop = {
+				consciousness = 4
+			}
+		}
+	}
+	
+	chnage_gover_fas = {
+		potential = {
+			ruling_party_ideology = fascist
+			enable_ideology = fascist
+			civilized = yes
+		}
+		
+		allow = {
+			NOT = { has_country_modifier = change_gov_fix }
+			war = no
+			NOT = { num_of_revolts = 1 }
+		}
+		
+		effect = {
+			government = fascist_dictatorship
+			add_country_modifier = {
+				name = change_gov_fix
+				duration = 5475
+			}
+			prestige = -25
+			political_reform = underground_parties
+			political_reform = none_voting
+			political_reform = party_appointed
+			any_pop = {
+				consciousness = 4
+			}
+		}
+	}
+	
+	
+	
+	
+}

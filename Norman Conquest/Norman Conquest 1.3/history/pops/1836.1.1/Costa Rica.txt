@@ -1,0 +1,145 @@
+#Costa Rica Region (84000)
+#Ruled by Central America 1836
+#San Jose (52000/13000 POPS)
+2201 = {
+    aristocrats = {
+        culture = caledonian
+        religion = orthodox
+        size = 637
+         
+    }
+
+    bureaucrats = {
+        culture = caledonian
+        religion = orthodox
+        size = 106
+         
+    }
+
+    officers = {
+        culture = caledonian
+        religion = orthodox
+        size = 52
+         
+    }
+
+    clergymen = {
+        culture = caledonian
+        religion = orthodox
+        size = 265
+         
+    }
+
+    artisans = {
+        culture = caledonian
+        religion = orthodox
+        size = 1381
+         
+    }
+
+    soldiers = {
+        culture = caledonian
+        religion = orthodox
+        size = 276
+         
+    }
+
+    farmers = {
+        culture = caledonian
+        religion = orthodox
+        size = 24915
+         
+    }
+
+     farmers = {
+	culture =  afro_celtic
+	religion = orthodox
+	size = 5000
+     }
+}
+#Liberia (20000/5000 POPS)
+2202 = {
+    aristocrats = {
+        culture = caledonian
+        religion = orthodox
+        size = 318
+         
+    }
+
+    clergymen = {
+        culture = caledonian
+        religion = orthodox
+        size = 106
+         
+    }
+
+    artisans = {
+        culture = caledonian
+        religion = orthodox
+        size = 531
+         
+    }
+
+    soldiers = {
+        culture = caledonian
+        religion = orthodox
+        size = 109
+         
+    }
+
+    farmers = {
+        culture = caledonian
+        religion = orthodox
+        size = 9562
+         
+    }
+
+     farmers = {
+	culture =  afro_celtic
+	religion = orthodox
+	size = 5000
+     }
+}
+#Limon (12000/3000 POPS)
+2203 = {
+    aristocrats = {
+        culture = caledonian
+        religion = orthodox
+        size = 158
+         
+    }
+
+    clergymen = {
+        culture = caledonian
+        religion = orthodox
+        size = 106
+         
+    }
+
+    artisans = {
+        culture = caledonian
+        religion = orthodox
+        size = 318
+         
+    }
+
+    soldiers = {
+        culture = caledonian
+        religion = orthodox
+        size = 51
+         
+    }
+
+    farmers = {
+        culture = caledonian
+        religion = orthodox
+        size = 5737
+         
+    }
+
+     farmers = {
+	culture =  afro_celtic
+	religion = orthodox
+	size = 5000
+     }
+}

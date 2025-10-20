@@ -1,0 +1,6 @@
+owner = NZE
+controller = NZE
+add_core = NZE
+trade_goods = sulphur
+life_rating = 35
+

@@ -1,0 +1,184 @@
+#Guyana (99600)
+#Ruled by Britain 1836
+#Georgetown (58600/14650 POPS)
+2239 = {
+    aristocrats = {
+        culture = british
+        religion = orthodox
+        size = 100
+    }
+
+    bureaucrats = {
+        culture = british
+        religion = orthodox
+        size = 50
+    }
+
+    clergymen = {
+        culture = british
+        religion = orthodox
+        size = 25
+    }
+
+    artisans = {
+        culture = british
+        religion = orthodox
+        size = 350
+    }
+
+    soldiers = {
+        culture = granadan
+        religion = orthodox
+        size = 22
+    }
+
+    farmers = {
+        culture = british
+        religion = orthodox
+        size = 100
+    }
+
+    clergymen = {
+        culture = granadan
+        religion = orthodox
+        size = 181
+    }
+
+    artisans = {
+        culture = granadan
+        religion = orthodox
+        size = 1707
+    }
+
+    soldiers = {
+        culture = granadan
+        religion = orthodox
+        size = 327
+    }
+
+    farmers = {
+        culture = granadan
+        religion = orthodox
+        size = 31918
+    }
+}
+#Mahdia (4000/1000 POPS)
+2242 = {
+    aristocrats = {
+        culture = granadan
+        religion = orthodox
+        size = 22
+    }
+
+    clergymen = {
+        culture = granadan
+        religion = orthodox
+        size = 58
+    }
+
+    artisans = {
+        culture = granadan
+        religion = orthodox
+        size = 120
+    }
+
+    soldiers = {
+        culture = granadan
+        religion = orthodox
+        size = 28
+    }
+
+    farmers = {
+        culture = granadan
+        religion = orthodox
+        size = 2196
+    }
+}
+#Essequibo (33000/8250 POPS)
+2243 = {
+    aristocrats = {
+        culture = british
+        religion = orthodox
+        size = 50
+    }
+
+    clergymen = {
+        culture = british
+        religion = orthodox
+        size = 25
+    }
+
+    artisans = {
+        culture = british
+        religion = orthodox
+        size = 100
+    }
+
+    soldiers = {
+        culture = granadan
+        religion = orthodox
+        size = 22
+    }
+
+    farmers = {
+        culture = british
+        religion = orthodox
+        size = 50
+    }
+
+    clergymen = {
+        culture = granadan
+        religion = orthodox
+        size = 181
+    }
+
+    artisans = {
+        culture = granadan
+        religion = orthodox
+        size = 731
+    }
+
+    soldiers = {
+        culture = granadan
+        religion = orthodox
+        size = 163
+    }
+
+    farmers = {
+        culture = granadan
+        religion = orthodox
+        size = 20871
+    }
+}
+#Biloka (4000/1000 POPS)
+1979 = {
+    aristocrats = {
+        culture = granadan
+        religion = orthodox
+        size = 22
+    }
+
+    clergymen = {
+        culture = granadan
+        religion = orthodox
+        size = 58
+    }
+
+    artisans = {
+        culture = granadan
+        religion = orthodox
+        size = 120
+    }
+
+    soldiers = {
+        culture = granadan
+        religion = orthodox
+        size = 28
+    }
+
+    farmers = {
+        culture = granadan
+        religion = orthodox
+        size = 2196
+    }
+}

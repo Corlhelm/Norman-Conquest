@@ -1,0 +1,422 @@
+#Outer Mongolia Region (1292000)
+#under the rule of China in 1836
+#Ugra (376000/94000 POPS)
+1465 = {
+    aristocrats = {
+        culture = turkic
+        religion = orthodox
+        size = 2220
+    }
+
+    bureaucrats = {
+        culture = turkic
+        religion = orthodox
+        size = 90
+    }
+
+    officers = {
+        culture = turkic
+        religion = orthodox
+        size = 390
+    }
+
+    clergymen = {
+        culture = turkic
+        religion = orthodox
+        size = 4800
+    }
+
+    artisans = {
+        culture = turkic
+        religion = orthodox
+        size = 5400
+    }
+
+    soldiers = {
+        culture = turkic
+        religion = orthodox
+        size = 1080
+    }
+
+    farmers = {
+        culture = turkic
+        religion = orthodox
+        size = 101220
+    }
+
+    bureaucrats = {
+        culture = turkic
+        religion = orthodox
+        size = 37
+    }
+
+    clergymen = {
+        culture = turkic
+        religion = orthodox
+        size = 21
+    }
+
+    artisans = {
+        culture = turkic
+        religion = orthodox
+        size = 120
+    }
+
+    soldiers = {
+        culture = turkic
+        religion = orthodox
+        size = 30
+    }
+
+    farmers = {
+        culture = turkic
+        religion = orthodox
+        size = 990
+    }
+
+    bureaucrats = {
+        culture = turkic
+        religion = orthodox
+        size = 37
+    }
+
+    clergymen = {
+        culture = turkic
+        religion = orthodox
+        size = 22
+    }
+
+    artisans = {
+        culture = turkic
+        religion = orthodox
+        size = 120
+    }
+
+    soldiers = {
+        culture = turkic
+        religion = orthodox
+        size = 30
+    }
+
+    farmers = {
+        culture = turkic
+        religion = orthodox
+        size = 990
+    }
+}
+#Dalandzadgad (212000/53000 POPS)
+1466 = {
+    aristocrats = {
+        culture = turkic
+        religion = orthodox
+        size = 1260
+    }
+
+    clergymen = {
+        culture = turkic
+        religion = orthodox
+        size = 660
+    }
+
+    artisans = {
+        culture = turkic
+        religion = orthodox
+        size = 3180
+    }
+
+    soldiers = {
+        culture = turkic
+        religion = orthodox
+        size = 660
+    }
+
+    farmers = {
+        culture = turkic
+        religion = orthodox
+        size = 57840
+    }
+}
+#Bayan Tumen (176000/44000 POPS)
+1467 = {
+    aristocrats = {
+        culture = turkic
+        religion = orthodox
+        size = 990
+    }
+
+    clergymen = {
+        culture = turkic
+        religion = orthodox
+        size = 510
+    }
+
+    artisans = {
+        culture = turkic
+        religion = orthodox
+        size = 2460
+    }
+
+    soldiers = {
+        culture = turkic
+        religion = orthodox
+        size = 510
+    }
+
+    farmers = {
+        culture = turkic
+        religion = orthodox
+        size = 44730
+    }
+
+    aristocrats = {
+        culture = turkic
+        religion = orthodox
+        size = 60
+    }
+
+    clergymen = {
+        culture = turkic
+        religion = orthodox
+        size = 60
+    }
+
+    artisans = {
+        culture = turkic
+        religion = orthodox
+        size = 150
+    }
+
+    soldiers = {
+        culture = turkic
+        religion = orthodox
+        size = 30
+    }
+
+    farmers = {
+        culture = turkic
+        religion = orthodox
+        size = 3300
+    }
+}
+#Uliastay (140000/35000 POPS)
+1468 = {
+    aristocrats = {
+        culture = turkic
+        religion = orthodox
+        size = 1339
+    }
+
+    clergymen = {
+        culture = turkic
+        religion = orthodox
+        size = 721
+    }
+
+    artisans = {
+        culture = turkic
+        religion = orthodox
+        size = 3609
+    }
+
+    soldiers = {
+        culture = turkic
+        religion = orthodox
+        size = 2624
+    }
+
+    farmers = {
+        culture = turkic
+        religion = orthodox
+        size = 65793
+    }
+}
+#Sainshand (71100/17775 POPS)
+2207 = {
+    aristocrats = {
+        culture = turkic
+        religion = orthodox
+        size = 420
+    }
+
+    clergymen = {
+        culture = turkic
+        religion = orthodox
+        size = 210
+    }
+
+    artisans = {
+        culture = turkic
+        religion = orthodox
+        size = 1050
+    }
+
+    soldiers = {
+        culture = turkic
+        religion = orthodox
+        size = 210
+    }
+
+    farmers = {
+        culture = turkic
+        religion = orthodox
+        size = 19440
+    }
+}
+#Khatgal (152000/38000 POPS)
+2608 = {
+    aristocrats = {
+        culture = turkic
+        religion = orthodox
+        size = 1546
+    }
+
+    clergymen = {
+        culture = turkic
+        religion = orthodox
+        size = 772
+    }
+
+    artisans = {
+        culture = turkic
+        religion = orthodox
+        size = 3093
+    }
+
+    soldiers = {
+        culture = turkic
+        religion = orthodox
+        size = 8808
+    }
+
+    farmers = {
+        culture = turkic
+        religion = orthodox
+        size = 272187
+    }
+}
+#Bulgan (84000/21000 POPS)
+2678 = {
+    aristocrats = {
+        culture = turkic
+        religion = orthodox
+        size = 825
+    }
+
+    clergymen = {
+        culture = turkic
+        religion = orthodox
+        size = 412
+    }
+
+    artisans = {
+        culture = turkic
+        religion = orthodox
+        size = 2164
+    }
+
+    soldiers = {
+        culture = turkic
+        religion = orthodox
+        size = 6684
+    }
+
+    farmers = {
+        culture = turkic
+        religion = orthodox
+        size = 65318
+    }
+}
+#Khovd (120000/30000 POPS)
+2679 = {
+    aristocrats = {
+        culture = turkic
+        religion = orthodox
+        size = 721
+    }
+
+    clergymen = {
+        culture = turkic
+        religion = orthodox
+        size = 359
+    }
+
+    artisans = {
+        culture = turkic
+        religion = orthodox
+        size = 1855
+    }
+
+    soldiers = {
+        culture = turkic
+        religion = orthodox
+        size = 1308
+    }
+
+    farmers = {
+        culture = turkic
+        religion = orthodox
+        size = 33825
+    }
+
+    aristocrats = {
+        culture = turkic
+        religion = orthodox
+        size = 412
+    }
+
+    clergymen = {
+        culture = turkic
+        religion = orthodox
+        size = 205
+    }
+
+    artisans = {
+        culture = turkic
+        religion = orthodox
+        size = 1237
+    }
+
+    soldiers = {
+        culture = turkic
+        religion = orthodox
+        size = 932
+    }
+
+    farmers = {
+        culture = turkic
+        religion = orthodox
+        size = 22634
+    }
+}
+#Uliatai (32000/8000 POPS) #now Tuva Republic of Russia  Tatar = Tuvan
+1469 = {
+    aristocrats = {
+        culture = turkic
+        religion = orthodox
+        size = 309
+    }
+
+    clergymen = {
+        culture = turkic
+        religion = orthodox
+        size = 154
+    }
+
+    artisans = {
+        culture = turkic
+        religion = orthodox
+        size = 825
+    }
+
+    soldiers = {
+        culture = turkic
+        religion = orthodox
+        size = 5560
+    }
+
+    farmers = {
+        culture = turkic
+        religion = orthodox
+        size = 65055
+    }
+}

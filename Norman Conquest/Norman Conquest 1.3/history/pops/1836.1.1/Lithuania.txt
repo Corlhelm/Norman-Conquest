@@ -1,0 +1,606 @@
+#Lithuania Region (1272000)
+#under the rule of Russia in 1836
+#Vilnius (168000/42000 POPS)
+360 = {
+    clergymen = {
+        culture = lithuanian
+        religion = orthodox
+        size = 180
+    }
+
+    artisans = {
+        culture = lithuanian
+        religion = orthodox
+        size = 3037
+    }
+
+    soldiers = {
+        culture = lithuanian
+        religion = orthodox
+        size = 2003
+    }
+
+    farmers = {
+        culture = lithuanian
+        religion = orthodox
+        size = 15071
+    }
+
+    aristocrats = {
+        culture = polish
+        religion = orthodox
+        size = 1517
+    }
+
+    bureaucrats = {
+        culture = polish
+        religion = orthodox
+        size = 1367
+    }
+
+    officers = {
+        culture = polish
+        religion = orthodox
+        size = 302
+    }
+
+    clergymen = {
+        culture = polish
+        religion = orthodox
+        size = 120
+    }
+
+    artisans = {
+        culture = polish
+        religion = orthodox
+        size = 4555
+    }
+
+    soldiers = {
+        culture = polish
+        religion = orthodox
+        size = 180
+    }
+
+    farmers = {
+        culture = polish
+        religion = orthodox
+        size = 5256
+    }
+
+    clergymen = {
+        culture = lithuanian
+        religion = orthodox
+        size = 180
+    }
+
+    artisans = {
+        culture = lithuanian
+        religion = orthodox
+        size = 3949
+    }
+
+    soldiers = {
+        culture = lithuanian
+        religion = orthodox
+        size = 271
+    }
+
+    farmers = {
+        culture = lithuanian
+        religion = orthodox
+        size = 15131
+    }
+}
+#Kaunas (204000/51000 POPS)
+361 = {
+    aristocrats = {
+        culture = lithuanian
+        religion = orthodox
+        size = 1152
+    }
+
+    clergymen = {
+        culture = lithuanian
+        religion = orthodox
+        size = 486
+    }
+
+    artisans = {
+        culture = lithuanian
+        religion = orthodox
+        size = 1396
+    }
+
+    soldiers = {
+        culture = lithuanian
+        religion = orthodox
+        size = 2003
+    }
+
+    farmers = {
+        culture = lithuanian
+        religion = orthodox
+        size = 45580
+    }
+
+    aristocrats = {
+        culture = polish
+        religion = orthodox
+        size = 302
+    }
+
+    clergymen = {
+        culture = polish
+        religion = orthodox
+        size = 29
+    }
+
+    artisans = {
+        culture = polish
+        religion = orthodox
+        size = 180
+    }
+
+    soldiers = {
+        culture = polish
+        religion = orthodox
+        size = 42
+    }
+
+    farmers = {
+        culture = polish
+        religion = orthodox
+        size = 666
+    }
+
+    clergymen = {
+        culture = lithuanian
+        religion = orthodox
+        size = 89
+    }
+
+    artisans = {
+        culture = lithuanian
+        religion = orthodox
+        size = 2187
+    }
+
+    soldiers = {
+        culture = lithuanian
+        religion = orthodox
+        size = 134
+    }
+
+    farmers = {
+        culture = lithuanian
+        religion = orthodox
+        size = 8568
+    }
+}
+#Marjampole (240000/60000 POPS)
+362 = {
+    clergymen = {
+        culture = lithuanian
+        religion = orthodox
+        size = 302
+    }
+
+    artisans = {
+        culture = lithuanian
+        religion = orthodox
+        size = 1821
+    }
+
+    soldiers = {
+        culture = lithuanian
+        religion = orthodox
+        size = 453
+    }
+
+    farmers = {
+        culture = lithuanian
+        religion = orthodox
+        size = 30387
+    }
+
+    aristocrats = {
+        culture = polish
+        religion = orthodox
+        size = 2368
+    }
+
+    clergymen = {
+        culture = polish
+        religion = orthodox
+        size = 332
+    }
+
+    artisans = {
+        culture = polish
+        religion = orthodox
+        size = 1458
+    }
+
+    soldiers = {
+        culture = polish
+        religion = orthodox
+        size = 544
+    }
+
+    farmers = {
+        culture = polish
+        religion = orthodox
+        size = 16074
+    }
+
+    clergymen = {
+        culture = lithuanian
+        religion = orthodox
+        size = 89
+    }
+
+    artisans = {
+        culture = lithuanian
+        religion = orthodox
+        size = 1701
+    }
+
+    soldiers = {
+        culture = lithuanian
+        religion = orthodox
+        size = 180
+    }
+
+    farmers = {
+        culture = lithuanian
+        religion = orthodox
+        size = 10239
+    }
+
+    clergymen = {
+        culture = north_german
+        religion = orthodox
+        size = 89
+    }
+
+    artisans = {
+        culture = north_german
+        religion = orthodox
+        size = 242
+    }
+
+    soldiers = {
+        culture = north_german
+        religion = orthodox
+        size = 89
+    }
+
+    farmers = {
+        culture = north_german
+        religion = orthodox
+        size = 4464
+    }
+}
+#Panevezys (204000/51000 POPS)
+363 = {
+    aristocrats = {
+        culture = lithuanian
+        religion = orthodox
+        size = 1244
+    }
+
+    clergymen = {
+        culture = lithuanian
+        religion = orthodox
+        size = 453
+    }
+
+    artisans = {
+        culture = lithuanian
+        religion = orthodox
+        size = 2125
+    }
+
+    soldiers = {
+        culture = lithuanian
+        religion = orthodox
+        size = 681
+    }
+
+    farmers = {
+        culture = lithuanian
+        religion = orthodox
+        size = 41902
+    }
+
+    clergymen = {
+        culture = lithuanian
+        religion = orthodox
+        size = 89
+    }
+
+    artisans = {
+        culture = lithuanian
+        religion = orthodox
+        size = 3645
+    }
+
+    soldiers = {
+        culture = lithuanian
+        religion = orthodox
+        size = 180
+    }
+
+    farmers = {
+        culture = lithuanian
+        religion = orthodox
+        size = 8295
+    }
+
+    clergymen = {
+        culture = north_german
+        religion = orthodox
+        size = 29
+    }
+
+    artisans = {
+        culture = north_german
+        religion = orthodox
+        size = 242
+    }
+
+    soldiers = {
+        culture = north_german
+        religion = orthodox
+        size = 42
+    }
+
+    farmers = {
+        culture = north_german
+        religion = orthodox
+        size = 910
+    }
+
+    clergymen = {
+        culture = russian
+        religion = orthodox
+        size = 58
+    }
+
+    artisans = {
+        culture = russian
+        religion = orthodox
+        size = 120
+    }
+
+    soldiers = {
+        culture = russian
+        religion = orthodox
+        size = 42
+    }
+
+    farmers = {
+        culture = russian
+        religion = orthodox
+        size = 2216
+    }
+}
+#Siauliai (200000/50000 POPS)
+364 = {
+    aristocrats = {
+        culture = lithuanian
+        religion = orthodox
+        size = 1093
+    }
+
+    clergymen = {
+        culture = lithuanian
+        religion = orthodox
+        size = 486
+    }
+
+    artisans = {
+        culture = lithuanian
+        religion = orthodox
+        size = 1517
+    }
+
+    soldiers = {
+        culture = lithuanian
+        religion = orthodox
+        size = 772
+    }
+
+    farmers = {
+        culture = lithuanian
+        religion = orthodox
+        size = 48649
+    }
+
+    clergymen = {
+        culture = lithuanian
+        religion = orthodox
+        size = 150
+    }
+
+    artisans = {
+        culture = lithuanian
+        religion = orthodox
+        size = 1701
+    }
+
+    soldiers = {
+        culture = lithuanian
+        religion = orthodox
+        size = 134
+    }
+
+    farmers = {
+        culture = lithuanian
+        religion = orthodox
+        size = 6562
+    }
+}
+#Palanga (84000/21000 POPS)
+365 = {
+    aristocrats = {
+        culture = lithuanian
+        religion = orthodox
+        size = 424
+    }
+
+    clergymen = {
+        culture = lithuanian
+        religion = orthodox
+        size = 180
+    }
+
+    artisans = {
+        culture = lithuanian
+        religion = orthodox
+        size = 606
+    }
+
+    soldiers = {
+        culture = lithuanian
+        religion = orthodox
+        size = 317
+    }
+
+    farmers = {
+        culture = lithuanian
+        religion = orthodox
+        size = 19233
+    }
+
+    clergymen = {
+        culture = lithuanian
+        religion = orthodox
+        size = 58
+    }
+
+    artisans = {
+        culture = lithuanian
+        religion = orthodox
+        size = 728
+    }
+
+    soldiers = {
+        culture = lithuanian
+        religion = orthodox
+        size = 42
+    }
+
+    farmers = {
+        culture = lithuanian
+        religion = orthodox
+        size = 2825
+    }
+
+    clergymen = {
+        culture = north_german
+        religion = orthodox
+        size = 29
+    }
+
+    artisans = {
+        culture = north_german
+        religion = orthodox
+        size = 120
+    }
+
+    soldiers = {
+        culture = north_german
+        religion = orthodox
+        size = 42
+    }
+
+    farmers = {
+        culture = north_german
+        religion = orthodox
+        size = 1031
+    }
+}
+#East Prussia Region (172000) #see Poland.txt and Lithuania.txt for balance of region
+#under the rule of Prussia in 1836
+#Memel (172000/43000 POPS) #now part of Lithuania
+698 = {
+    aristocrats = {
+        culture = north_german
+        religion = orthodox
+        size = 750
+    }
+
+    clergymen = {
+        culture = north_german
+        religion = orthodox
+        size = 200
+    }
+
+    artisans = {
+        culture = north_german
+        religion = orthodox
+        size = 2400
+    }
+
+    soldiers = {
+        culture = north_german
+        religion = orthodox
+        size = 715
+    }
+
+    farmers = {
+        culture = north_german
+        religion = orthodox
+        size = 19500
+    }
+
+    clergymen = {
+        culture = north_german
+        religion = orthodox
+        size = 5
+    }
+
+    artisans = {
+        culture = north_german
+        religion = orthodox
+        size = 145
+    }
+
+    clergymen = {
+        culture = lithuanian
+        religion = orthodox
+        size = 150
+    }
+
+    artisans = {
+        culture = lithuanian
+        religion = orthodox
+        size = 950
+    }
+
+    soldiers = {
+        culture = lithuanian
+        religion = orthodox
+        size = 715
+    }
+
+    farmers = {
+        culture = lithuanian
+        religion = orthodox
+        size = 17100
+    }
+
+    farmers = {
+        culture = north_german
+        religion = orthodox
+        size = 385
+    }
+
+    farmers = {
+        culture = lithuanian
+        religion = orthodox
+        size = 385
+    }
+}

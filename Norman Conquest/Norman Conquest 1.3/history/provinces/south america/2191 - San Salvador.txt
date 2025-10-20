@@ -1,0 +1,10 @@
+owner = NLI
+controller = NLI 
+add_core = NLI 
+add_core = NBE
+trade_goods = coffee
+life_rating = 35
+1861.1.1 = {
+	owner = ELS
+	controller = ELS
+}

@@ -1,0 +1,8 @@
+owner = SJK
+controller = SJK
+add_core = SJK
+add_core = ARM
+add_core = AZB
+trade_goods = cotton
+life_rating = 35
+

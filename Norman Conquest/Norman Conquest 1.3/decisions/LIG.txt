@@ -1,0 +1,50 @@
+political_decisions = {	
+	expand_cape_colony = {
+		potential = {
+			NOT = {has_country_flag = cape_colony_expanded}
+			OR = {
+				tag = LIG
+			}
+		}
+		allow = {
+			war = no
+			nationalism_n_imperialism = 1
+		}
+		effect = { 
+			GER_2078 = {add_core = LIG}
+			GER_2084 = {add_core = LIG}
+			ENG_2074 = {add_core = LIG}
+			ENG_2068 = {add_core = LIG}
+			POR_2054 = {add_core = LIG}
+			POR_2064 = {add_core = LIG}
+			POR_2059 = {add_core = LIG}
+			set_country_flag = cape_colony_expanded
+		}
+	}
+	retake_the_homeland = {
+		potential = {
+			NOT = {has_country_flag = homeland_retaken}
+			OR = {
+				tag = LIG
+			}
+		}
+		allow = {
+			war = no
+			OR = {
+				state_n_government = 1
+			}
+			owns = 724
+			owns = 738
+			owns = 726
+			owns = 472
+		}
+		effect = { 
+			add_accepted_culture = north_italian
+			SAR_720 = {add_core = LIG}
+			PAP_738 = {add_core = LIG}
+			AUS_726 = {add_core = LIG}
+			SAR_466 = {add_core = LIG}
+			set_country_flag = homeland_retaken
+		}
+	}
+}

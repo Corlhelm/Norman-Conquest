@@ -1,0 +1,13 @@
+owner = LIG
+controller = LIG
+add_core = LIG
+trade_goods = wool
+life_rating = 38
+naval_base = 1
+1861.1.1 = {
+	owner = COM
+	controller = COM
+	colonial = 1
+	naval_base = 1
+}
+

@@ -1,0 +1,143 @@
+# Hanseatic - Sweden
+substate = {
+	first = HAL
+	second = SWE
+	start_date = 1836.1.1
+	end_date = 1936.1.1
+}
+
+# Hanseatic - Norway
+substate = {
+	first = HAL
+	second = NOR
+	start_date = 1836.1.1
+	end_date = 1936.1.1
+}
+
+# Papal - Jerusalem
+substate = {
+	first = PAP
+	second = JER
+	start_date = 1836.1.1
+	end_date = 1936.1.1
+}
+
+# Bohemia - Nitra
+substate = {
+	first = BOH
+	second = SLV
+	start_date = 1836.1.1
+	end_date = 1936.1.1
+}
+
+# Bohemia - Krakow
+substate = {
+	first = BOH
+	second = KRA
+	start_date = 1836.1.1
+	end_date = 1936.1.1
+}
+
+# Bohemia - Lodz
+substate = {
+	first = BOH
+	second = LOD
+	start_date = 1836.1.1
+	end_date = 1936.1.1
+}
+
+# Bohemia - Poznan
+substate = {
+	first = BOH
+	second = POZ
+	start_date = 1836.1.1
+	end_date = 1936.1.1
+}
+
+# Bohemia - Brandenburg
+substate = {
+	first = BOH
+	second = BRN
+	start_date = 1836.1.1
+	end_date = 1936.1.1
+}
+
+# Papal States - Tuscany
+substate = {
+	first = PAP
+	second = TUS
+	start_date = 1836.1.1
+	end_date = 1936.1.1
+}
+
+# Papal States - Ferrara
+substate = {
+	first = PAP
+	second = FRR
+	start_date = 1836.1.1
+	end_date = 1936.1.1
+}
+
+# Papal States - Modena
+substate = {
+	first = PAP
+	second = MOD
+	start_date = 1836.1.1
+	end_date = 1936.1.1
+}
+
+# Albion - New Guinea
+vassal = {
+	first = ALO
+	second = NGU
+	start_date = 1836.1.1
+	end_date = 1936.1.1
+}
+
+# Albion - Brunei
+vassal = {
+	first = ALO
+	second = BRU
+	start_date = 1836.1.1
+	end_date = 1936.1.1
+}
+
+# Albion - Bali
+vassal = {
+	first = ALO
+	second = BAL
+	start_date = 1836.1.1
+	end_date = 1936.1.1
+}
+
+# Albion - Kalimantan
+vassal = {
+	first = ALO
+	second = KLM
+	start_date = 1836.1.1
+	end_date = 1936.1.1
+}
+
+# Albion - Bone
+vassal = {
+	first = ALO
+	second = SLW
+	start_date = 1836.1.1
+	end_date = 1936.1.1
+}
+
+# AragonProvence - Jambi
+vassal = {
+	first = APR
+	second = DJA
+	start_date = 1836.1.1
+	end_date = 1936.1.1
+}
+
+# AragonProvence - Siak
+vassal = {
+	first = APR
+	second = SAK
+	start_date = 1836.1.1
+	end_date = 1936.1.1
+}

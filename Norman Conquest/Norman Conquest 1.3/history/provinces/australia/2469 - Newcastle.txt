@@ -1,0 +1,7 @@
+owner = HIB
+controller = HIB
+add_core = HIB
+trade_goods = coal
+life_rating = 35
+
+

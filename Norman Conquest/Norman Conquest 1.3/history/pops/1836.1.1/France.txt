@@ -1,0 +1,6731 @@
+#Picardy Region (2388000)
+#Lille (620000/155000 POPS)
+399 = {
+    aristocrats = {
+        culture = french
+        religion = orthodox
+        size = 1400
+    }
+
+    officers = {
+        culture = french
+        religion = orthodox
+        size = 750
+    }
+
+    bureaucrats = {
+        culture = french
+        religion = orthodox
+        size = 8750
+    }
+
+    clergymen = {
+        culture = french
+        religion = orthodox
+        size = 2000
+    }
+
+    artisans = {
+        culture = french
+        religion = orthodox
+        size = 10000
+    }
+
+    artisans = {
+        culture = french
+        religion = orthodox
+        size = 6900
+    }
+
+    clerks = {
+        culture = french
+        religion = orthodox
+        size = 100
+    }
+
+    craftsmen = {
+        culture = french
+        religion = orthodox
+        size = 2000
+    }
+
+    soldiers = {
+        culture = french
+        religion = orthodox
+        size = 2100
+    }
+
+    labourers = {
+        culture = french
+        religion = orthodox
+        size = 68000
+    }
+
+    labourers = {
+        culture = flemish
+        religion = orthodox
+        size = 60000
+    }
+}
+#Dunkirk (396000/99000 POPS)
+400 = {
+    aristocrats = {
+        culture = french
+        religion = orthodox
+        size = 800
+    }
+
+    clergymen = {
+        culture = french
+        religion = orthodox
+        size = 1050
+    }
+
+    artisans = {
+        culture = french
+        religion = orthodox
+        size = 5000
+    }
+
+    craftsmen = {
+        culture = french
+        religion = orthodox
+        size = 1700
+    }
+
+    soldiers = {
+        culture = french
+        religion = orthodox
+        size = 1100
+    }
+
+    farmers = {
+        culture = french
+        religion = orthodox
+        size = 50350
+    }
+
+    artisans = {
+        culture = flemish
+        religion = orthodox
+        size = 2520
+    }
+
+    clerks = {
+        culture = flemish
+        religion = orthodox
+        size = 105
+    }
+
+    craftsmen = {
+        culture = flemish
+        religion = orthodox
+        size = 315
+    }
+
+    farmers = {
+        culture = flemish
+        religion = orthodox
+        size = 38763
+    }
+}
+#Arras (428000/107000 POPS)
+401 = {
+    aristocrats = {
+        culture = french
+        religion = orthodox
+        size = 850
+    }
+
+    clergymen = {
+        culture = french
+        religion = orthodox
+        size = 1125
+    }
+
+    artisans = {
+        culture = french
+        religion = orthodox
+        size = 5750
+    }
+
+    soldiers = {
+        culture = french
+        religion = orthodox
+        size = 1150
+    }
+
+    farmers = {
+        culture = french
+        religion = orthodox
+        size = 78125
+    }
+
+    farmers = {
+        culture = flemish
+        religion = orthodox
+        size = 20000
+    }
+}
+#Amiens (552000/138000 POPS)
+402 = {
+    aristocrats = {
+        culture = french
+        religion = orthodox
+        size = 1458
+    }
+
+    clergymen = {
+        culture = french
+        religion = orthodox
+        size = 1604
+    }
+
+    artisans = {
+        culture = french
+        religion = orthodox
+        size = 11667
+    }
+
+    artisans = {
+        culture = french
+        religion = orthodox
+        size = 1283
+    }
+
+    soldiers = {
+        culture = french
+        religion = orthodox
+        size = 1749
+    }
+
+    farmers = {
+        culture = french
+        religion = orthodox
+        size = 143360
+    }
+
+    aristocrats = {
+        culture = french
+        religion = orthodox
+        size = 38
+    }
+
+    clergymen = {
+        culture = french
+        religion = orthodox
+        size = 41
+    }
+
+    artisans = {
+        culture = french
+        religion = orthodox
+        size = 300
+    }
+
+    artisans = {
+        culture = french
+        religion = orthodox
+        size = 33
+    }
+
+    soldiers = {
+        culture = french
+        religion = orthodox
+        size = 45
+    }
+
+    farmers = {
+        culture = french
+        religion = orthodox
+        size = 3686
+    }
+
+    aristocrats = {
+        culture = french
+        religion = orthodox
+        size = 44
+    }
+
+    clergymen = {
+        culture = french
+        religion = orthodox
+        size = 49
+    }
+
+    artisans = {
+        culture = french
+        religion = orthodox
+        size = 360
+    }
+
+    artisans = {
+        culture = french
+        religion = orthodox
+        size = 39
+    }
+
+    soldiers = {
+        culture = french
+        religion = orthodox
+        size = 54
+    }
+
+    farmers = {
+        culture = french
+        religion = orthodox
+        size = 4434
+    }
+}
+#Beauvais (392000/98000 POPS)
+2570 = {
+    aristocrats = {
+        culture = french
+        religion = orthodox
+        size = 874
+    }
+
+    clergymen = {
+        culture = french
+        religion = orthodox
+        size = 1283
+    }
+
+    artisans = {
+        culture = french
+        religion = orthodox
+        size = 5832
+    }
+
+    soldiers = {
+        culture = french
+        religion = orthodox
+        size = 1283
+    }
+
+    farmers = {
+        culture = french
+        religion = orthodox
+        size = 105295
+    }
+
+    aristocrats = {
+        culture = french
+        religion = orthodox
+        size = 23
+    }
+
+    clergymen = {
+        culture = french
+        religion = orthodox
+        size = 33
+    }
+
+    artisans = {
+        culture = french
+        religion = orthodox
+        size = 150
+    }
+
+    soldiers = {
+        culture = french
+        religion = orthodox
+        size = 33
+    }
+
+    farmers = {
+        culture = french
+        religion = orthodox
+        size = 2708
+    }
+
+    aristocrats = {
+        culture = french
+        religion = orthodox
+        size = 27
+    }
+
+    clergymen = {
+        culture = french
+        religion = orthodox
+        size = 39
+    }
+
+    artisans = {
+        culture = french
+        religion = orthodox
+        size = 181
+    }
+
+    soldiers = {
+        culture = french
+        religion = orthodox
+        size = 39
+    }
+
+    farmers = {
+        culture = french
+        religion = orthodox
+        size = 3256
+    }
+}
+#Ardennes Region (1116000)
+#Laon (528000/132000 POPS)
+403 = {
+    aristocrats = {
+        culture = french
+        religion = orthodox
+        size = 1223
+    }
+
+    officers = {
+        culture = french
+        religion = orthodox
+        size = 407
+    }
+
+    bureaucrats = {
+        culture = french
+        religion = orthodox
+        size = 2433
+    }
+
+    clergymen = {
+        culture = french
+        religion = orthodox
+        size = 1545
+    }
+
+    artisans = {
+        culture = french
+        religion = orthodox
+        size = 6300
+    }
+
+    clerks = {
+        culture = french
+        religion = orthodox
+        size = 116
+    }
+
+    craftsmen = {
+        culture = french
+        religion = orthodox
+        size = 5534
+    }
+
+    soldiers = {
+        culture = french
+        religion = orthodox
+        size = 1749
+    }
+
+    farmers = {
+        culture = french
+        religion = orthodox
+        size = 131285
+    }
+
+    aristocrats = {
+        culture = french
+        religion = orthodox
+        size = 32
+    }
+
+    officers = {
+        culture = french
+        religion = orthodox
+        size = 11
+    }
+
+    bureaucrats = {
+        culture = french
+        religion = orthodox
+        size = 60
+    }
+
+    clergymen = {
+        culture = french
+        religion = orthodox
+        size = 40
+    }
+
+    artisans = {
+        culture = french
+        religion = orthodox
+        size = 162
+    }
+
+    clerks = {
+        culture = french
+        religion = orthodox
+        size = 3
+    }
+
+    craftsmen = {
+        culture = french
+        religion = orthodox
+        size = 142
+    }
+
+    soldiers = {
+        culture = french
+        religion = orthodox
+        size = 45
+    }
+
+    farmers = {
+        culture = french
+        religion = orthodox
+        size = 3376
+    }
+
+    aristocrats = {
+        culture = french
+        religion = orthodox
+        size = 38
+    }
+
+    officers = {
+        culture = french
+        religion = orthodox
+        size = 12
+    }
+
+    bureaucrats = {
+        culture = french
+        religion = orthodox
+        size = 72
+    }
+
+    clergymen = {
+        culture = french
+        religion = orthodox
+        size = 48
+    }
+
+    artisans = {
+        culture = french
+        religion = orthodox
+        size = 194
+    }
+
+    clerks = {
+        culture = french
+        religion = orthodox
+        size = 3
+    }
+
+    craftsmen = {
+        culture = french
+        religion = orthodox
+        size = 171
+    }
+
+    soldiers = {
+        culture = french
+        religion = orthodox
+        size = 54
+    }
+
+    farmers = {
+        culture = french
+        religion = orthodox
+        size = 4059
+    }
+}
+#Cambrai (280000/70000 POPS)
+404 = {
+    aristocrats = {
+        culture = french
+        religion = orthodox
+        size = 600
+    }
+
+    clergymen = {
+        culture = french
+        religion = orthodox
+        size = 700
+    }
+
+    artisans = {
+        culture = french
+        religion = orthodox
+        size = 2500
+    }
+
+    clerks = {
+        culture = french
+        religion = orthodox
+        size = 100
+    }
+
+    craftsmen = {
+        culture = french
+        religion = orthodox
+        size = 5000
+    }
+
+    soldiers = {
+        culture = french
+        religion = orthodox
+        size = 1100
+    }
+
+    farmers = {
+        culture = french
+        religion = orthodox
+        size = 30100
+    }
+
+    farmers = {
+        culture = french
+        religion = orthodox
+        size = 30000
+    }
+}
+#Charleville (308000/77000 POPS)
+405 = {
+    aristocrats = {
+        culture = french
+        religion = orthodox
+        size = 700
+    }
+
+    clergymen = {
+        culture = french
+        religion = orthodox
+        size = 750
+    }
+
+    artisans = {
+        culture = french
+        religion = orthodox
+        size = 2650
+    }
+
+    clerks = {
+        culture = french
+        religion = orthodox
+        size = 150
+    }
+
+    craftsmen = {
+        culture = french
+        religion = orthodox
+        size = 5000
+    }
+
+    soldiers = {
+        culture = french
+        religion = orthodox
+        size = 750
+    }
+
+    farmers = {
+        culture = french
+        religion = orthodox
+        size = 69050
+    }
+}
+#Champagne Region (856000)
+#Troyes (252000/63000 POPS)
+406 = {
+    aristocrats = {
+        culture = french
+        religion = orthodox
+        size = 874
+    }
+
+    officers = {
+        culture = french
+        religion = orthodox
+        size = 349
+    }
+
+    bureaucrats = {
+        culture = french
+        religion = orthodox
+        size = 2433
+    }
+
+    clergymen = {
+        culture = french
+        religion = orthodox
+        size = 874
+    }
+
+    artisans = {
+        culture = french
+        religion = orthodox
+        size = 4374
+    }
+
+    soldiers = {
+        culture = french
+        religion = orthodox
+        size = 283
+    }
+
+    farmers = {
+        culture = french
+        religion = orthodox
+        size = 34985
+    }
+
+    aristocrats = {
+        culture = french
+        religion = orthodox
+        size = 23
+    }
+
+    officers = {
+        culture = french
+        religion = orthodox
+        size = 9
+    }
+
+    bureaucrats = {
+        culture = french
+        religion = orthodox
+        size = 60
+    }
+
+    clergymen = {
+        culture = french
+        religion = orthodox
+        size = 23
+    }
+
+    artisans = {
+        culture = french
+        religion = orthodox
+        size = 113
+    }
+
+    soldiers = {
+        culture = french
+        religion = orthodox
+        size = 33
+    }
+
+    farmers = {
+        culture = french
+        religion = orthodox
+        size = 31671
+    }
+
+    aristocrats = {
+        culture = french
+        religion = orthodox
+        size = 27
+    }
+
+    officers = {
+        culture = french
+        religion = orthodox
+        size = 11
+    }
+
+    bureaucrats = {
+        culture = french
+        religion = orthodox
+        size = 72
+    }
+
+    clergymen = {
+        culture = french
+        religion = orthodox
+        size = 27
+    }
+
+    artisans = {
+        culture = french
+        religion = orthodox
+        size = 135
+    }
+
+    soldiers = {
+        culture = french
+        religion = orthodox
+        size = 39
+    }
+
+    farmers = {
+        culture = french
+        religion = orthodox
+        size = 2010
+    }
+}
+#Chaumont (256000/64000 POPS)
+407 = {
+    aristocrats = {
+        culture = burgundian
+        religion = orthodox
+        size = 600
+    }
+
+    clergymen = {
+        culture = burgundian
+        religion = orthodox
+        size = 600
+    }
+
+    artisans = {
+        culture = burgundian
+        religion = orthodox
+        size = 2800
+    }
+
+    craftsmen = {
+        culture = burgundian
+        religion = orthodox
+        size = 1000
+    }
+
+    soldiers = {
+        culture = burgundian
+        religion = orthodox
+        size = 1100
+    }
+
+    farmers = {
+        culture = burgundian
+        religion = orthodox
+        size = 58000
+    }
+}
+#Chalons (348000/87000 POPS)
+408 = {
+    aristocrats = {
+        culture = french
+        religion = orthodox
+        size = 933
+    }
+
+    clergymen = {
+        culture = french
+        religion = orthodox
+        size = 990
+    }
+
+    artisans = {
+        culture = french
+        religion = orthodox
+        size = 3324
+    }
+
+    clerks = {
+        culture = french
+        religion = orthodox
+        size = 174
+    }
+
+    craftsmen = {
+        culture = french
+        religion = orthodox
+        size = 3565
+    }
+
+    soldiers = {
+        culture = french
+        religion = orthodox
+        size = 1283
+    }
+
+    farmers = {
+        culture = french
+        religion = orthodox
+        size = 49586
+    }
+
+    aristocrats = {
+        culture = french
+        religion = orthodox
+        size = 24
+    }
+
+    clergymen = {
+        culture = french
+        religion = orthodox
+        size = 26
+    }
+
+    artisans = {
+        culture = french
+        religion = orthodox
+        size = 86
+    }
+
+    clerks = {
+        culture = french
+        religion = orthodox
+        size = 5
+    }
+
+    craftsmen = {
+        culture = french
+        religion = orthodox
+        size = 92
+    }
+
+    soldiers = {
+        culture = french
+        religion = orthodox
+        size = 33
+    }
+
+    farmers = {
+        culture = french
+        religion = orthodox
+        size = 2175
+    }
+
+    aristocrats = {
+        culture = french
+        religion = orthodox
+        size = 28
+    }
+
+    clergymen = {
+        culture = french
+        religion = orthodox
+        size = 31
+    }
+
+    artisans = {
+        culture = french
+        religion = orthodox
+        size = 102
+    }
+
+    clerks = {
+        culture = french
+        religion = orthodox
+        size = 4
+    }
+
+    craftsmen = {
+        culture = french
+        religion = orthodox
+        size = 110
+    }
+
+    soldiers = {
+        culture = french
+        religion = orthodox
+        size = 39
+    }
+
+    farmers = {
+        culture = french
+        religion = orthodox
+        size = 37616
+    }
+}
+#Alsace Region (976000 POPS)
+#Strasbourg (552000/138000 POPS)
+409 = {
+    aristocrats = {
+        culture = south_german
+        religion = orthodox
+        size = 300
+    }
+
+    officers = {
+        culture = south_german
+        religion = orthodox
+        size = 60
+    }
+
+    bureaucrats = {
+        culture = south_german
+        religion = orthodox
+        size = 1250
+    }
+
+    clergymen = {
+        culture = south_german
+        religion = orthodox
+        size = 375
+    }
+
+    artisans = {
+        culture = south_german
+        religion = orthodox
+        size = 5500
+    }
+
+    soldiers = {
+        culture = south_german
+        religion = orthodox
+        size = 350
+    }
+
+    labourers = {
+        culture = south_german
+        religion = orthodox
+        size = 36165
+    }
+
+    aristocrats = {
+        culture = south_german
+        religion = orthodox
+        size = 400
+    }
+
+    officers = {
+        culture = south_german
+        religion = orthodox
+        size = 60
+    }
+
+    bureaucrats = {
+        culture = south_german
+        religion = orthodox
+        size = 1000
+    }
+
+    clergymen = {
+        culture = south_german
+        religion = orthodox
+        size = 400
+    }
+
+    artisans = {
+        culture = south_german
+        religion = orthodox
+        size = 6000
+    }
+
+    soldiers = {
+        culture = south_german
+        religion = orthodox
+        size = 400
+    }
+
+    labourers = {
+        culture = south_german
+        religion = orthodox
+        size = 42040
+    }
+
+    clergymen = {
+        culture = south_german
+        religion = orthodox
+        size = 25
+    }
+
+    artisans = {
+        culture = south_german
+        religion = orthodox
+        size = 1475
+    }
+
+    aristocrats = {
+        culture = burgundian
+        religion = orthodox
+        size = 250
+    }
+
+    officers = {
+        culture = burgundian
+        religion = orthodox
+        size = 80
+    }
+
+    bureaucrats = {
+        culture = burgundian
+        religion = orthodox
+        size = 750
+    }
+
+    clergymen = {
+        culture = burgundian
+        religion = orthodox
+        size = 250
+    }
+
+    artisans = {
+        culture = burgundian
+        religion = orthodox
+        size = 3500
+    }
+
+    soldiers = {
+        culture = burgundian
+        religion = orthodox
+        size = 275
+    }
+
+    labourers = {
+        culture = burgundian
+        religion = orthodox
+        size = 24495
+    }
+}
+#Mulhausen (424000/106000 POPS)
+410 = {
+    aristocrats = {
+        culture = south_german
+        religion = orthodox
+        size = 300
+    }
+
+    clergymen = {
+        culture = south_german
+        religion = orthodox
+        size = 300
+    }
+
+    artisans = {
+        culture = south_german
+        religion = orthodox
+        size = 1500
+    }
+
+    soldiers = {
+        culture = south_german
+        religion = orthodox
+        size = 300
+    }
+
+    farmers = {
+        culture = south_german
+        religion = orthodox
+        size = 27600
+    }
+
+    aristocrats = {
+        culture = south_german
+        religion = orthodox
+        size = 350
+    }
+
+    clergymen = {
+        culture = south_german
+        religion = orthodox
+        size = 375
+    }
+
+    artisans = {
+        culture = south_german
+        religion = orthodox
+        size = 2500
+    }
+
+    soldiers = {
+        culture = south_german
+        religion = orthodox
+        size = 400
+    }
+
+    farmers = {
+        culture = south_german
+        religion = orthodox
+        size = 41375
+    }
+
+    artisans = {
+        culture = south_german
+        religion = orthodox
+        size = 1100
+    }
+
+    aristocrats = {
+        culture = burgundian
+        religion = orthodox
+        size = 250
+    }
+
+    clergymen = {
+        culture = burgundian
+        religion = orthodox
+        size = 300
+    }
+
+    artisans = {
+        culture = burgundian
+        religion = orthodox
+        size = 1500
+    }
+
+    soldiers = {
+        culture = burgundian
+        religion = orthodox
+        size = 350
+    }
+
+    farmers = {
+        culture = burgundian
+        religion = orthodox
+        size = 27600
+    }
+}
+#Lorraine Region (1584000)
+#Nancy (432000/108000 POPS)
+411 = {
+    aristocrats = {
+        culture = burgundian
+        religion = orthodox
+        size = 1100
+    }
+
+    officers = {
+        culture = burgundian
+        religion = orthodox
+        size = 400
+    }
+
+    bureaucrats = {
+        culture = burgundian
+        religion = orthodox
+        size = 3000
+    }
+
+    clergymen = {
+        culture = burgundian
+        religion = orthodox
+        size = 1050
+    }
+
+    artisans = {
+        culture = burgundian
+        religion = orthodox
+        size = 4250
+    }
+
+    clerks = {
+        culture = burgundian
+        religion = orthodox
+        size = 400
+    }
+
+    craftsmen = {
+        culture = burgundian
+        religion = orthodox
+        size = 5200
+    }
+
+    soldiers = {
+        culture = burgundian
+        religion = orthodox
+        size = 1100
+    }
+
+    farmers = {
+        culture = burgundian
+        religion = orthodox
+        size = 92000
+    }
+
+    craftsmen = {
+        culture = south_german
+        religion = orthodox
+        size = 400
+    }
+
+    clergymen = {
+        culture = south_german
+        religion = orthodox
+        size = 100
+    }
+
+    artisans = {
+        culture = south_german
+        religion = orthodox
+        size = 1000
+    }
+
+    farmers = {
+        culture = south_german
+        religion = orthodox
+        size = 500
+    }
+
+    clergymen = {
+        culture = south_german
+        religion = orthodox
+        size = 100
+    }
+
+    artisans = {
+        culture = south_german
+        religion = orthodox
+        size = 900
+    }
+}
+#Metz (420000/105000 POPS)
+412 = {
+    aristocrats = {
+        culture = burgundian
+        religion = orthodox
+        size = 600
+    }
+
+    clergymen = {
+        culture = burgundian
+        religion = orthodox
+        size = 625
+    }
+
+    artisans = {
+        culture = burgundian
+        religion = orthodox
+        size = 5000
+    }
+
+    soldiers = {
+        culture = burgundian
+        religion = orthodox
+        size = 650
+    }
+
+    clerks = {
+        culture = burgundian
+        religion = orthodox
+        size = 100
+    }
+
+    craftsmen = {
+        culture = burgundian
+        religion = orthodox
+        size = 2000
+    }
+
+    farmers = {
+        culture = burgundian
+        religion = orthodox
+        size = 59525
+    }
+
+    aristocrats = {
+        culture = south_german
+        religion = orthodox
+        size = 50
+    }
+
+    clergymen = {
+        culture = south_german
+        religion = orthodox
+        size = 75
+    }
+
+    artisans = {
+        culture = south_german
+        religion = orthodox
+        size = 3500
+    }
+
+    soldiers = {
+        culture = south_german
+        religion = orthodox
+        size = 100
+    }
+
+    farmers = {
+        culture = south_german
+        religion = orthodox
+        size = 6275
+    }
+
+    artisans = {
+        culture = south_german
+        religion = orthodox
+        size = 1500
+    }
+
+    aristocrats = {
+        culture = south_german
+        religion = orthodox
+        size = 250
+    }
+
+    clergymen = {
+        culture = south_german
+        religion = orthodox
+        size = 275
+    }
+
+    artisans = {
+        culture = south_german
+        religion = orthodox
+        size = 2500
+    }
+
+    clerks = {
+        culture = south_german
+        religion = orthodox
+        size = 50
+    }
+
+    craftsmen = {
+        culture = south_german
+        religion = orthodox
+        size = 500
+    }
+
+    soldiers = {
+        culture = south_german
+        religion = orthodox
+        size = 200
+    }
+
+    farmers = {
+        culture = south_german
+        religion = orthodox
+        size = 27225
+    }
+}
+#Verdun (320000/80000 POPS)
+413 = {
+    aristocrats = {
+        culture = french
+        religion = orthodox
+        size = 600
+    }
+
+    clergymen = {
+        culture = french
+        religion = orthodox
+        size = 625
+    }
+
+    artisans = {
+        culture = french
+        religion = orthodox
+        size = 2000
+    }
+
+    craftsmen = {
+        culture = french
+        religion = orthodox
+        size = 1300
+    }
+
+    soldiers = {
+        culture = french
+        religion = orthodox
+        size = 750
+    }
+
+    farmers = {
+        culture = french
+        religion = orthodox
+        size = 41725
+    }
+
+    farmers = {
+        culture = french
+        religion = orthodox
+        size = 30000
+    }
+
+    clergymen = {
+        culture = south_german
+        religion = orthodox
+        size = 100
+    }
+
+    artisans = {
+        culture = south_german
+        religion = orthodox
+        size = 1400
+    }
+
+    craftsmen = {
+        culture = south_german
+        religion = orthodox
+        size = 100
+    }
+
+    labourers = {
+        culture = south_german
+        religion = orthodox
+        size = 1200
+    }
+}
+#Epinal (412000/103000 POPS)
+414 = {
+    aristocrats = {
+        culture = burgundian
+        religion = orthodox
+        size = 1100
+    }
+
+    clergymen = {
+        culture = burgundian
+        religion = orthodox
+        size = 1100
+    }
+
+    artisans = {
+        culture = burgundian
+        religion = orthodox
+        size = 3250
+    }
+
+    craftsmen = {
+        culture = burgundian
+        religion = orthodox
+        size = 1000
+    }
+
+    soldiers = {
+        culture = burgundian
+        religion = orthodox
+        size = 1300
+    }
+
+    labourers = {
+        culture = burgundian
+        religion = orthodox
+        size = 93550
+    }
+
+    clergymen = {
+        culture = south_german
+        religion = orthodox
+        size = 100
+    }
+
+    artisans = {
+        culture = south_german
+        religion = orthodox
+        size = 1100
+    }
+
+    craftsmen = {
+        culture = south_german
+        religion = orthodox
+        size = 100
+    }
+
+    labourers = {
+        culture = south_german
+        religion = orthodox
+        size = 700
+    }
+}
+#frenchdy Region (2670000)
+#Rouen (716000/179000 POPS)
+415 = {
+    aristocrats = {
+        culture = french
+        religion = orthodox
+        size = 1866
+    }
+
+    officers = {
+        culture = french
+        religion = orthodox
+        size = 874
+    }
+
+    bureaucrats = {
+        culture = french
+        religion = orthodox
+        size = 5356
+    }
+
+    clergymen = {
+        culture = french
+        religion = orthodox
+        size = 2041
+    }
+
+    artisans = {
+        culture = french
+        religion = orthodox
+        size = 11667
+    }
+
+    artisans = {
+        culture = french
+        religion = orthodox
+        size = 11667
+    }
+
+    artisans = {
+        culture = french
+        religion = orthodox
+        size = 5832
+    }
+
+    soldiers = {
+        culture = french
+        religion = orthodox
+        size = 2333
+    }
+
+    farmers = {
+        culture = french
+        religion = orthodox
+        size = 170748
+    }
+
+    aristocrats = {
+        culture = french
+        religion = orthodox
+        size = 48
+    }
+
+    officers = {
+        culture = french
+        religion = orthodox
+        size = 23
+    }
+
+    bureaucrats = {
+        culture = french
+        religion = orthodox
+        size = 137
+    }
+
+    clergymen = {
+        culture = french
+        religion = orthodox
+        size = 53
+    }
+
+    artisans = {
+        culture = french
+        religion = orthodox
+        size = 300
+    }
+
+    artisans = {
+        culture = french
+        religion = orthodox
+        size = 300
+    }
+
+    artisans = {
+        culture = french
+        religion = orthodox
+        size = 150
+    }
+
+    soldiers = {
+        culture = french
+        religion = orthodox
+        size = 60
+    }
+
+    farmers = {
+        culture = french
+        religion = orthodox
+        size = 4391
+    }
+
+    aristocrats = {
+        culture = french
+        religion = orthodox
+        size = 58
+    }
+
+    officers = {
+        culture = french
+        religion = orthodox
+        size = 27
+    }
+
+    bureaucrats = {
+        culture = french
+        religion = orthodox
+        size = 163
+    }
+
+    clergymen = {
+        culture = french
+        religion = orthodox
+        size = 63
+    }
+
+    artisans = {
+        culture = french
+        religion = orthodox
+        size = 360
+    }
+
+    artisans = {
+        culture = french
+        religion = orthodox
+        size = 360
+    }
+
+    artisans = {
+        culture = french
+        religion = orthodox
+        size = 181
+    }
+
+    soldiers = {
+        culture = french
+        religion = orthodox
+        size = 71
+    }
+
+    farmers = {
+        culture = french
+        religion = orthodox
+        size = 5281
+    }
+}
+#Evreux (424000/106000 POPS)
+416 = {
+    aristocrats = {
+        culture = french
+        religion = orthodox
+        size = 1223
+    }
+
+    clergymen = {
+        culture = french
+        religion = orthodox
+        size = 1223
+    }
+
+    artisans = {
+        culture = french
+        religion = orthodox
+        size = 6124
+    }
+
+    soldiers = {
+        culture = french
+        religion = orthodox
+        size = 1283
+    }
+
+    farmers = {
+        culture = french
+        religion = orthodox
+        size = 113812
+    }
+
+    aristocrats = {
+        culture = french
+        religion = orthodox
+        size = 32
+    }
+
+    clergymen = {
+        culture = french
+        religion = orthodox
+        size = 32
+    }
+
+    artisans = {
+        culture = french
+        religion = orthodox
+        size = 158
+    }
+
+    soldiers = {
+        culture = french
+        religion = orthodox
+        size = 33
+    }
+
+    farmers = {
+        culture = french
+        religion = orthodox
+        size = 2927
+    }
+
+    aristocrats = {
+        culture = french
+        religion = orthodox
+        size = 38
+    }
+
+    clergymen = {
+        culture = french
+        religion = orthodox
+        size = 38
+    }
+
+    artisans = {
+        culture = french
+        religion = orthodox
+        size = 189
+    }
+
+    soldiers = {
+        culture = french
+        religion = orthodox
+        size = 39
+    }
+
+    farmers = {
+        culture = french
+        religion = orthodox
+        size = 3520
+    }
+}
+#Alencon (442000/110500 POPS)
+417 = {
+    aristocrats = {
+        culture = french
+        religion = orthodox
+        size = 1283
+    }
+
+    clergymen = {
+        culture = french
+        religion = orthodox
+        size = 1283
+    }
+
+    artisans = {
+        culture = french
+        religion = orthodox
+        size = 6417
+    }
+
+    soldiers = {
+        culture = french
+        religion = orthodox
+        size = 1399
+    }
+
+    farmers = {
+        culture = french
+        religion = orthodox
+        size = 118537
+    }
+
+    aristocrats = {
+        culture = french
+        religion = orthodox
+        size = 33
+    }
+
+    clergymen = {
+        culture = french
+        religion = orthodox
+        size = 33
+    }
+
+    artisans = {
+        culture = french
+        religion = orthodox
+        size = 165
+    }
+
+    soldiers = {
+        culture = french
+        religion = orthodox
+        size = 36
+    }
+
+    farmers = {
+        culture = french
+        religion = orthodox
+        size = 3048
+    }
+
+    aristocrats = {
+        culture = french
+        religion = orthodox
+        size = 39
+    }
+
+    clergymen = {
+        culture = french
+        religion = orthodox
+        size = 39
+    }
+
+    artisans = {
+        culture = french
+        religion = orthodox
+        size = 198
+    }
+
+    soldiers = {
+        culture = french
+        religion = orthodox
+        size = 43
+    }
+
+    farmers = {
+        culture = french
+        religion = orthodox
+        size = 3666
+    }
+}
+#Caen (1088000/272000 POPS)
+418 = {
+    aristocrats = {
+        culture = french
+        religion = orthodox
+        size = 3091
+    }
+
+    clergymen = {
+        culture = french
+        religion = orthodox
+        size = 3207
+    }
+
+    artisans = {
+        culture = french
+        religion = orthodox
+        size = 11667
+    }
+
+    artisans = {
+        culture = french
+        religion = orthodox
+        size = 4083
+    }
+
+    soldiers = {
+        culture = french
+        religion = orthodox
+        size = 14875
+    }
+
+    farmers = {
+        culture = french
+        religion = orthodox
+        size = 187082
+    }
+
+    craftsmen = {
+        culture = french
+        religion = orthodox
+        size = 49228
+    }
+
+    aristocrats = {
+        culture = french
+        religion = orthodox
+        size = 80
+    }
+
+    clergymen = {
+        culture = french
+        religion = orthodox
+        size = 83
+    }
+
+    artisans = {
+        culture = french
+        religion = orthodox
+        size = 300
+    }
+
+    artisans = {
+        culture = french
+        religion = orthodox
+        size = 105
+    }
+
+    soldiers = {
+        culture = french
+        religion = orthodox
+        size = 383
+    }
+
+    farmers = {
+        culture = french
+        religion = orthodox
+        size = 4811
+    }
+
+    craftsmen = {
+        culture = french
+        religion = orthodox
+        size = 1266
+    }
+
+    aristocrats = {
+        culture = french
+        religion = orthodox
+        size = 95
+    }
+
+    clergymen = {
+        culture = french
+        religion = orthodox
+        size = 99
+    }
+
+    artisans = {
+        culture = french
+        religion = orthodox
+        size = 360
+    }
+
+    artisans = {
+        culture = french
+        religion = orthodox
+        size = 126
+    }
+
+    soldiers = {
+        culture = french
+        religion = orthodox
+        size = 460
+    }
+
+    farmers = {
+        culture = french
+        religion = orthodox
+        size = 5785
+    }
+
+    craftsmen = {
+        culture = french
+        religion = orthodox
+        size = 1522
+    }
+}
+#Brittany Region (2616000)
+#Brest (552000/138000 POPS)
+420 = {
+    aristocrats = {
+        culture = breton
+        religion = orthodox
+        size = 1350
+    }
+
+    officers = {
+        culture = breton
+        religion = orthodox
+        size = 750
+    }
+
+    bureaucrats = {
+        culture = breton
+        religion = orthodox
+        size = 4312
+    }
+
+    clergymen = {
+        culture = breton
+        religion = orthodox
+        size = 1350
+    }
+
+    artisans = {
+        culture = breton
+        religion = orthodox
+        size = 10000
+    }
+
+    clerks = {
+        culture = breton
+        religion = orthodox
+        size = 100
+    }
+
+    craftsmen = {
+        culture = breton
+        religion = orthodox
+        size = 6854
+    }
+
+    soldiers = {
+        culture = breton
+        religion = orthodox
+        size = 1400
+    }
+
+    farmers = {
+        culture = breton
+        religion = orthodox
+        size = 91600
+    }
+
+    aristocrats = {
+        culture = french
+        religion = orthodox
+        size = 100
+    }
+
+    bureaucrats = {
+        culture = french
+        religion = orthodox
+        size = 100
+    }
+
+    clergymen = {
+        culture = french
+        religion = orthodox
+        size = 100
+    }
+
+    soldiers = {
+        culture = french
+        religion = orthodox
+        size = 200
+    }
+
+    farmers = {
+        culture = french
+        religion = orthodox
+        size = 19500
+    }
+}
+#St Brieuc (604000/151000 POPS)
+421 = {
+    aristocrats = {
+        culture = breton
+        religion = orthodox
+        size = 1200
+    }
+
+    clergymen = {
+        culture = breton
+        religion = orthodox
+        size = 1500
+    }
+
+    artisans = {
+        culture = breton
+        religion = orthodox
+        size = 7500
+    }
+
+    clerks = {
+        culture = breton
+        religion = orthodox
+        size = 100
+    }
+
+    craftsmen = {
+        culture = breton
+        religion = orthodox
+        size = 3162
+    }
+
+    soldiers = {
+        culture = breton
+        religion = orthodox
+        size = 1500
+    }
+
+    farmers = {
+        culture = breton
+        religion = orthodox
+        size = 113200
+    }
+    aristocrats = {
+        culture = french
+        religion = orthodox
+        size = 100
+    }
+
+    bureaucrats = {
+        culture = french
+        religion = orthodox
+        size = 100
+    }
+
+    clergymen = {
+        culture = french
+        religion = orthodox
+        size = 100
+    }
+
+    soldiers = {
+        culture = french
+        religion = orthodox
+        size = 200
+    }
+
+    farmers = {
+        culture = french
+        religion = orthodox
+        size = 19500
+    }
+
+}
+#Vannes (436000/109000 POPS)
+422 = {
+    aristocrats = {
+        culture = breton
+        religion = orthodox
+        size = 1100
+    }
+
+    clergymen = {
+        culture = breton
+        religion = orthodox
+        size = 1100
+    }
+
+    artisans = {
+        culture = breton
+        religion = orthodox
+        size = 5400
+    }
+
+    clerks = {
+        culture = breton
+        religion = orthodox
+        size = 100
+    }
+
+    craftsmen = {
+        culture = breton
+        religion = orthodox
+        size = 1580
+    }
+
+    soldiers = {
+        culture = breton
+        religion = orthodox
+        size = 1100
+    }
+
+    farmers = {
+        culture = breton
+        religion = orthodox
+        size = 77400
+    }
+
+    aristocrats = {
+        culture = french
+        religion = orthodox
+        size = 100
+    }
+
+    bureaucrats = {
+        culture = french
+        religion = orthodox
+        size = 100
+    }
+
+    clergymen = {
+        culture = french
+        religion = orthodox
+        size = 100
+    }
+
+    soldiers = {
+        culture = french
+        religion = orthodox
+        size = 200
+    }
+
+    farmers = {
+        culture = french
+        religion = orthodox
+        size = 19500
+    }
+}
+#Nantes (476000/119000 POPS)
+423 = {
+    aristocrats = {
+        culture = breton
+        religion = orthodox
+        size = 1100
+    }
+
+    clergymen = {
+        culture = breton
+        religion = orthodox
+        size = 1200
+    }
+
+    artisans = {
+        culture = breton
+        religion = orthodox
+        size = 10000
+    }
+
+    artisans = {
+        culture = breton
+        religion = orthodox
+        size = 3900
+    }
+
+    clerks = {
+        culture = breton
+        religion = orthodox
+        size = 100
+    }
+
+    craftsmen = {
+        culture = breton
+        religion = orthodox
+        size = 4218
+    }
+
+    soldiers = {
+        culture = breton
+        religion = orthodox
+        size = 1250
+    }
+
+    labourers = {
+        culture = breton
+        religion = orthodox
+        size = 73450
+    }
+
+    aristocrats = {
+        culture = french
+        religion = orthodox
+        size = 100
+    }
+
+    bureaucrats = {
+        culture = french
+        religion = orthodox
+        size = 100
+    }
+
+    clergymen = {
+        culture = french
+        religion = orthodox
+        size = 100
+    }
+
+    soldiers = {
+        culture = french
+        religion = orthodox
+        size = 200
+    }
+
+    farmers = {
+        culture = french
+        religion = orthodox
+        size = 19500
+    }
+}
+#Rennes (548000/137000 POPS)
+424 = {
+    aristocrats = {
+        culture = breton
+        religion = orthodox
+        size = 1400
+    }
+
+    clergymen = {
+        culture = breton
+        religion = orthodox
+        size = 1350
+    }
+
+    artisans = {
+        culture = breton
+        religion = orthodox
+        size = 6000
+    }
+
+    clerks = {
+        culture = breton
+        religion = orthodox
+        size = 100
+    }
+
+    craftsmen = {
+        culture = breton
+        religion = orthodox
+        size = 1580
+    }
+
+    soldiers = {
+        culture = breton
+        religion = orthodox
+        size = 1400
+    }
+
+    farmers = {
+        culture = breton
+        religion = orthodox
+        size = 101750
+    }
+
+    aristocrats = {
+        culture = french
+        religion = orthodox
+        size = 100
+    }
+
+    bureaucrats = {
+        culture = french
+        religion = orthodox
+        size = 100
+    }
+
+    clergymen = {
+        culture = french
+        religion = orthodox
+        size = 100
+    }
+
+    soldiers = {
+        culture = french
+        religion = orthodox
+        size = 200
+    }
+
+    farmers = {
+        culture = french
+        religion = orthodox
+        size = 19500
+    }
+}
+#Ile De France Region (2132000)
+#Paris (1520000/380000 POPS)
+425 = {
+    aristocrats = {
+        culture = french
+        religion = orthodox
+        size = 3000
+    }
+
+    officers = {
+        culture = french
+        religion = orthodox
+        size = 800
+    }
+
+    bureaucrats = {
+        culture = french
+        religion = orthodox
+        size = 4172
+    }
+
+    clergymen = {
+        culture = french
+        religion = orthodox
+        size = 4000
+    }
+
+    capitalists = {
+        culture = french
+        religion = orthodox
+        size = 600
+    }
+
+    clerks = {
+        culture = french
+        religion = orthodox
+        size = 1500
+    }
+
+    craftsmen = {
+        culture = french
+        religion = orthodox
+        size = 13657
+    }
+
+    artisans = {
+        culture = french
+        religion = orthodox
+        size = 10000
+    }
+
+    artisans = {
+        culture = french
+        religion = orthodox
+        size = 10000
+    }
+
+    artisans = {
+        culture = french
+        religion = orthodox
+        size = 10000
+    }
+
+    artisans = {
+        culture = french
+        religion = orthodox
+        size = 10000
+    }
+
+    artisans = {
+        culture = french
+        religion = orthodox
+        size = 10000
+    }
+
+    artisans = {
+        culture = french
+        religion = orthodox
+        size = 10000
+    }
+
+    artisans = {
+        culture = french
+        religion = orthodox
+        size = 10000
+    }
+
+    artisans = {
+        culture = french
+        religion = orthodox
+        size = 10000
+    }
+
+    artisans = {
+        culture = french
+        religion = orthodox
+        size = 10000
+    }
+
+    artisans = {
+        culture = french
+        religion = orthodox
+        size = 10000
+    }
+
+    artisans = {
+        culture = french
+        religion = orthodox
+        size = 10000
+    }
+
+    artisans = {
+        culture = french
+        religion = orthodox
+        size = 10000
+    }
+
+    artisans = {
+        culture = french
+        religion = orthodox
+        size = 10000
+    }
+
+    artisans = {
+        culture = french
+        religion = orthodox
+        size = 10000
+    }
+
+    artisans = {
+        culture = french
+        religion = orthodox
+        size = 10000
+    }
+
+    artisans = {
+        culture = french
+        religion = orthodox
+        size = 10000
+    }
+
+    artisans = {
+        culture = french
+        religion = orthodox
+        size = 10000
+    }
+
+    artisans = {
+        culture = french
+        religion = orthodox
+        size = 10000
+    }
+
+    artisans = {
+        culture = french
+        religion = orthodox
+        size = 10000
+    }
+
+    artisans = {
+        culture = french
+        religion = orthodox
+        size = 10000
+    }
+
+    artisans = {
+        culture = french
+        religion = orthodox
+        size = 10000
+    }
+
+    soldiers = {
+        culture = french
+        religion = orthodox
+        size = 24000
+    }
+
+    farmers = {
+        culture = french
+        religion = orthodox
+        size = 102200
+    }
+
+    clergymen = {
+        culture = french
+        religion = orthodox
+        size = 50
+    }
+
+    capitalists = {
+        culture = french
+        religion = orthodox
+        size = 250
+    }
+
+    clerks = {
+        culture = french
+        religion = orthodox
+        size = 1400
+    }
+
+    craftsmen = {
+        culture = french
+        religion = orthodox
+        size = 1314
+    }
+
+    artisans = {
+        culture = french
+        religion = orthodox
+        size = 2250
+    }
+
+    soldiers = {
+        culture = french
+        religion = orthodox
+        size = 50
+    }
+}
+#Chartres (284000/71000 POPS)
+426 = {
+    aristocrats = {
+        culture = french
+        religion = orthodox
+        size = 817
+    }
+
+    clergymen = {
+        culture = french
+        religion = orthodox
+        size = 845
+    }
+
+    artisans = {
+        culture = french
+        religion = orthodox
+        size = 4783
+    }
+
+    soldiers = {
+        culture = french
+        religion = orthodox
+        size = 1283
+    }
+
+    farmers = {
+        culture = french
+        religion = orthodox
+        size = 75224
+    }
+
+    aristocrats = {
+        culture = french
+        religion = orthodox
+        size = 21
+    }
+
+    clergymen = {
+        culture = french
+        religion = orthodox
+        size = 22
+    }
+
+    artisans = {
+        culture = french
+        religion = orthodox
+        size = 123
+    }
+
+    soldiers = {
+        culture = french
+        religion = orthodox
+        size = 33
+    }
+
+    farmers = {
+        culture = french
+        religion = orthodox
+        size = 1934
+    }
+
+    aristocrats = {
+        culture = french
+        religion = orthodox
+        size = 24
+    }
+
+    clergymen = {
+        culture = french
+        religion = orthodox
+        size = 26
+    }
+
+    artisans = {
+        culture = french
+        religion = orthodox
+        size = 147
+    }
+
+    soldiers = {
+        culture = french
+        religion = orthodox
+        size = 39
+    }
+
+    farmers = {
+        culture = french
+        religion = orthodox
+        size = 2326
+    }
+}
+#Melun (328000/82000 POPS)
+427 = {
+    aristocrats = {
+        culture = french
+        religion = orthodox
+        size = 933
+    }
+
+    clergymen = {
+        culture = french
+        religion = orthodox
+        size = 933
+    }
+
+    artisans = {
+        culture = french
+        religion = orthodox
+        size = 4783
+    }
+
+    soldiers = {
+        culture = french
+        religion = orthodox
+        size = 1283
+    }
+
+    farmers = {
+        culture = french
+        religion = orthodox
+        size = 87854
+    }
+
+    aristocrats = {
+        culture = french
+        religion = orthodox
+        size = 24
+    }
+
+    clergymen = {
+        culture = french
+        religion = orthodox
+        size = 24
+    }
+
+    artisans = {
+        culture = french
+        religion = orthodox
+        size = 123
+    }
+
+    soldiers = {
+        culture = french
+        religion = orthodox
+        size = 33
+    }
+
+    farmers = {
+        culture = french
+        religion = orthodox
+        size = 2259
+    }
+
+    aristocrats = {
+        culture = french
+        religion = orthodox
+        size = 28
+    }
+
+    clergymen = {
+        culture = french
+        religion = orthodox
+        size = 28
+    }
+
+    artisans = {
+        culture = french
+        religion = orthodox
+        size = 147
+    }
+
+    soldiers = {
+        culture = french
+        religion = orthodox
+        size = 39
+    }
+
+    farmers = {
+        culture = french
+        religion = orthodox
+        size = 2716
+    }
+}
+#Burgundy Region (1872000)
+#Dijon (384000/96000 POPS)
+428 = {
+    aristocrats = {
+        culture = burgundian
+        religion = orthodox
+        size = 900
+    }
+
+    officers = {
+        culture = burgundian
+        religion = orthodox
+        size = 500
+    }
+
+    bureaucrats = {
+        culture = burgundian
+        religion = orthodox
+        size = 5500
+    }
+
+    clergymen = {
+        culture = burgundian
+        religion = orthodox
+        size = 950
+    }
+
+    artisans = {
+        culture = burgundian
+        religion = orthodox
+        size = 8000
+    }
+
+    soldiers = {
+        culture = burgundian
+        religion = orthodox
+        size = 1100
+    }
+
+    farmers = {
+        culture = burgundian
+        religion = orthodox
+        size = 83650
+    }
+}
+#Auxerre (356000/89000 POPS)
+429 = {
+    aristocrats = {
+        culture = burgundian
+        religion = orthodox
+        size = 900
+    }
+
+    clergymen = {
+        culture = burgundian
+        religion = orthodox
+        size = 900
+    }
+
+    artisans = {
+        culture = burgundian
+        religion = orthodox
+        size = 4500
+    }
+
+    soldiers = {
+        culture = burgundian
+        religion = orthodox
+        size = 1100
+    }
+
+    farmers = {
+        culture = burgundian
+        religion = orthodox
+        size = 82700
+    }
+}
+#Moulins (596000/149000 POPS)
+430 = {
+    aristocrats = {
+        culture = provencal
+        religion = orthodox
+        size = 1400
+    }
+
+    clergymen = {
+        culture = provencal
+        religion = orthodox
+        size = 1475
+    }
+
+    artisans = {
+        culture = provencal
+        religion = orthodox
+        size = 7450
+    }
+
+    soldiers = {
+        culture = provencal
+        religion = orthodox
+        size = 1500
+    }
+
+    farmers = {
+        culture = provencal
+        religion = orthodox
+        size = 80375
+    }
+
+    farmers = {
+        culture = french
+        religion = orthodox
+        size = 57000
+    }
+}
+#Macon (536000/134000 POPS)
+431 = {
+    aristocrats = {
+        culture = burgundian
+        religion = orthodox
+        size = 1100
+    }
+
+    clergymen = {
+        culture = burgundian
+        religion = orthodox
+        size = 1100
+    }
+
+    artisans = {
+        culture = burgundian
+        religion = orthodox
+        size = 5000
+    }
+
+    soldiers = {
+        culture = burgundian
+        religion = orthodox
+        size = 1100
+    }
+
+    farmers = {
+        culture = burgundian
+        religion = orthodox
+        size = 125800
+    }
+}
+#Franche Comte Region (914000)
+#Besancon (600000/150000 POPS)
+432 = {
+    aristocrats = {
+        culture = burgundian
+        religion = orthodox
+        size = 1400
+    }
+
+    officers = {
+        culture = burgundian
+        religion = orthodox
+        size = 250
+    }
+
+    bureaucrats = {
+        culture = burgundian
+        religion = orthodox
+        size = 2750
+    }
+
+    clergymen = {
+        culture = burgundian
+        religion = orthodox
+        size = 1450
+    }
+
+    artisans = {
+        culture = burgundian
+        religion = orthodox
+        size = 7000
+    }
+
+    craftsmen = {
+        culture = burgundian
+        religion = orthodox
+        size = 1000
+    }
+
+    soldiers = {
+        culture = burgundian
+        religion = orthodox
+        size = 11500
+    }
+
+    farmers = {
+        culture = burgundian
+        religion = orthodox
+        size = 126850
+    }
+}
+#Lons (314000/78500 POPS)
+433 = {
+    aristocrats = {
+        culture = burgundian
+        religion = orthodox
+        size = 700
+    }
+
+    clergymen = {
+        culture = burgundian
+        religion = orthodox
+        size = 800
+    }
+
+    artisans = {
+        culture = burgundian
+        religion = orthodox
+        size = 4000
+    }
+
+    soldiers = {
+        culture = burgundian
+        religion = orthodox
+        size = 1100
+    }
+
+    farmers = {
+        culture = burgundian
+        religion = orthodox
+        size = 72000
+    }
+}
+#Pays de la Loire Region (1948800)
+#Angers (782000/195500 POPS)
+434 = {
+    aristocrats = {
+        culture = provencal
+        religion = orthodox
+        size = 2217
+    }
+
+    officers = {
+        culture = provencal
+        religion = orthodox
+        size = 582
+    }
+
+    bureaucrats = {
+        culture = provencal
+        religion = orthodox
+        size = 3893
+    }
+
+    clergymen = {
+        culture = provencal
+        religion = orthodox
+        size = 2217
+    }
+
+    artisans = {
+        culture = provencal
+        religion = orthodox
+        size = 11667
+    }
+
+    artisans = {
+        culture = provencal
+        religion = orthodox
+        size = 1283
+    }
+
+    soldiers = {
+        culture = provencal
+        religion = orthodox
+        size = 2333
+    }
+
+    labourers = {
+        culture = provencal
+        religion = orthodox
+        size = 106508
+    }
+
+    aristocrats = {
+        culture = french
+        religion = orthodox
+        size = 57
+    }
+
+    officers = {
+        culture = french
+        religion = orthodox
+        size = 15
+    }
+
+    bureaucrats = {
+        culture = french
+        religion = orthodox
+        size = 97
+    }
+
+    clergymen = {
+        culture = french
+        religion = orthodox
+        size = 57
+    }
+
+    artisans = {
+        culture = french
+        religion = orthodox
+        size = 300
+    }
+
+    artisans = {
+        culture = french
+        religion = orthodox
+        size = 33
+    }
+
+    soldiers = {
+        culture = french
+        religion = orthodox
+        size = 60
+    }
+
+    labourers = {
+        culture = french
+        religion = orthodox
+        size = 105310
+    }
+
+    aristocrats = {
+        culture = french
+        religion = orthodox
+        size = 68
+    }
+
+    officers = {
+        culture = french
+        religion = orthodox
+        size = 18
+    }
+
+    bureaucrats = {
+        culture = french
+        religion = orthodox
+        size = 118
+    }
+
+    clergymen = {
+        culture = french
+        religion = orthodox
+        size = 68
+    }
+
+    artisans = {
+        culture = french
+        religion = orthodox
+        size = 360
+    }
+
+    artisans = {
+        culture = french
+        religion = orthodox
+        size = 39
+    }
+
+    soldiers = {
+        culture = french
+        religion = orthodox
+        size = 71
+    }
+
+    labourers = {
+        culture = french
+        religion = orthodox
+        size = 6387
+    }
+}
+#Laval (358000/89500 POPS)
+435 = {
+    aristocrats = {
+        culture = french
+        religion = orthodox
+        size = 933
+    }
+
+    clergymen = {
+        culture = french
+        religion = orthodox
+        size = 990
+    }
+
+    artisans = {
+        culture = french
+        religion = orthodox
+        size = 5250
+    }
+
+    soldiers = {
+        culture = french
+        religion = orthodox
+        size = 1050
+    }
+
+    farmers = {
+        culture = french
+        religion = orthodox
+        size = 96195
+    }
+
+    aristocrats = {
+        culture = french
+        religion = orthodox
+        size = 24
+    }
+
+    clergymen = {
+        culture = french
+        religion = orthodox
+        size = 26
+    }
+
+    artisans = {
+        culture = french
+        religion = orthodox
+        size = 135
+    }
+
+    soldiers = {
+        culture = french
+        religion = orthodox
+        size = 27
+    }
+
+    farmers = {
+        culture = french
+        religion = orthodox
+        size = 2474
+    }
+
+    aristocrats = {
+        culture = french
+        religion = orthodox
+        size = 28
+    }
+
+    clergymen = {
+        culture = french
+        religion = orthodox
+        size = 31
+    }
+
+    artisans = {
+        culture = french
+        religion = orthodox
+        size = 162
+    }
+
+    soldiers = {
+        culture = french
+        religion = orthodox
+        size = 32
+    }
+
+    farmers = {
+        culture = french
+        religion = orthodox
+        size = 2974
+    }
+}
+#Le Mans (464000/116000 POPS)
+436 = {
+    aristocrats = {
+        culture = french
+        religion = orthodox
+        size = 1283
+    }
+
+    clergymen = {
+        culture = french
+        religion = orthodox
+        size = 1283
+    }
+
+    artisans = {
+        culture = french
+        religion = orthodox
+        size = 6999
+    }
+
+    soldiers = {
+        culture = french
+        religion = orthodox
+        size = 1399
+    }
+
+    farmers = {
+        culture = french
+        religion = orthodox
+        size = 124372
+    }
+
+    aristocrats = {
+        culture = french
+        religion = orthodox
+        size = 33
+    }
+
+    clergymen = {
+        culture = french
+        religion = orthodox
+        size = 33
+    }
+
+    artisans = {
+        culture = french
+        religion = orthodox
+        size = 180
+    }
+
+    soldiers = {
+        culture = french
+        religion = orthodox
+        size = 36
+    }
+
+    farmers = {
+        culture = french
+        religion = orthodox
+        size = 3198
+    }
+
+    aristocrats = {
+        culture = french
+        religion = orthodox
+        size = 39
+    }
+
+    clergymen = {
+        culture = french
+        religion = orthodox
+        size = 39
+    }
+
+    artisans = {
+        culture = french
+        religion = orthodox
+        size = 217
+    }
+
+    soldiers = {
+        culture = french
+        religion = orthodox
+        size = 43
+    }
+
+    farmers = {
+        culture = french
+        religion = orthodox
+        size = 3846
+    }
+}
+#La Roche (344000/86000 POPS)
+437 = {
+    aristocrats = {
+        culture = provencal
+        religion = orthodox
+        size = 933
+    }
+
+    clergymen = {
+        culture = provencal
+        religion = orthodox
+        size = 990
+    }
+
+    artisans = {
+        culture = provencal
+        religion = orthodox
+        size = 4667
+    }
+
+    soldiers = {
+        culture = provencal
+        religion = orthodox
+        size = 1050
+    }
+
+    labourers = {
+        culture = provencal
+        religion = orthodox
+        size = 56694
+    }
+
+    aristocrats = {
+        culture = french
+        religion = orthodox
+        size = 24
+    }
+
+    clergymen = {
+        culture = french
+        religion = orthodox
+        size = 26
+    }
+
+    artisans = {
+        culture = french
+        religion = orthodox
+        size = 120
+    }
+
+    soldiers = {
+        culture = french
+        religion = orthodox
+        size = 27
+    }
+
+    labourers = {
+        culture = french
+        religion = orthodox
+        size = 2384
+    }
+
+    aristocrats = {
+        culture = french
+        religion = orthodox
+        size = 28
+    }
+
+    clergymen = {
+        culture = french
+        religion = orthodox
+        size = 31
+    }
+
+    artisans = {
+        culture = french
+        religion = orthodox
+        size = 143
+    }
+
+    soldiers = {
+        culture = french
+        religion = orthodox
+        size = 32
+    }
+
+    labourers = {
+        culture = french
+        religion = orthodox
+        size = 38866
+    }
+}
+#Val de Loire Region (1120000)
+#Orleans (312000/78000 POPS)
+438 = {
+    aristocrats = {
+        culture = french
+        religion = orthodox
+        size = 817
+    }
+
+    officers = {
+        culture = french
+        religion = orthodox
+        size = 349
+    }
+
+    bureaucrats = {
+        culture = french
+        religion = orthodox
+        size = 2270
+    }
+
+    clergymen = {
+        culture = french
+        religion = orthodox
+        size = 874
+    }
+
+    artisans = {
+        culture = french
+        religion = orthodox
+        size = 9800
+    }
+
+    clerks = {
+        culture = french
+        religion = orthodox
+        size = 116
+    }
+
+    craftsmen = {
+        culture = french
+        religion = orthodox
+        size = 3689
+    }
+
+    soldiers = {
+        culture = french
+        religion = orthodox
+        size = 1283
+    }
+
+    farmers = {
+        culture = french
+        religion = orthodox
+        size = 39061
+    }
+
+    aristocrats = {
+        culture = french
+        religion = orthodox
+        size = 21
+    }
+
+    officers = {
+        culture = french
+        religion = orthodox
+        size = 9
+    }
+
+    bureaucrats = {
+        culture = french
+        religion = orthodox
+        size = 57
+    }
+
+    clergymen = {
+        culture = french
+        religion = orthodox
+        size = 23
+    }
+
+    artisans = {
+        culture = french
+        religion = orthodox
+        size = 252
+    }
+
+    clerks = {
+        culture = french
+        religion = orthodox
+        size = 3
+    }
+
+    craftsmen = {
+        culture = french
+        religion = orthodox
+        size = 95
+    }
+
+    soldiers = {
+        culture = french
+        religion = orthodox
+        size = 33
+    }
+
+    farmers = {
+        culture = french
+        religion = orthodox
+        size = 1802
+    }
+
+    aristocrats = {
+        culture = french
+        religion = orthodox
+        size = 24
+    }
+
+    officers = {
+        culture = french
+        religion = orthodox
+        size = 11
+    }
+
+    bureaucrats = {
+        culture = french
+        religion = orthodox
+        size = 68
+    }
+
+    clergymen = {
+        culture = french
+        religion = orthodox
+        size = 27
+    }
+
+    artisans = {
+        culture = french
+        religion = orthodox
+        size = 302
+    }
+
+    clerks = {
+        culture = french
+        religion = orthodox
+        size = 3
+    }
+
+    craftsmen = {
+        culture = french
+        religion = orthodox
+        size = 114
+    }
+
+    soldiers = {
+        culture = french
+        religion = orthodox
+        size = 39
+    }
+
+    farmers = {
+        culture = french
+        religion = orthodox
+        size = 33166
+    }
+}
+#Bourges (264400/66100 POPS)
+439 = {
+    aristocrats = {
+        culture = provencal
+        religion = orthodox
+        size = 700
+    }
+
+    clergymen = {
+        culture = provencal
+        religion = orthodox
+        size = 874
+    }
+
+    artisans = {
+        culture = provencal
+        religion = orthodox
+        size = 4667
+    }
+
+    clerks = {
+        culture = provencal
+        religion = orthodox
+        size = 28
+    }
+
+    craftsmen = {
+        culture = provencal
+        religion = orthodox
+        size = 1824
+    }
+
+    soldiers = {
+        culture = provencal
+        religion = orthodox
+        size = 1283
+    }
+
+    farmers = {
+        culture = provencal
+        religion = orthodox
+        size = 34444
+    }
+
+    aristocrats = {
+        culture = french
+        religion = orthodox
+        size = 18
+    }
+
+    clergymen = {
+        culture = french
+        religion = orthodox
+        size = 23
+    }
+
+    artisans = {
+        culture = french
+        religion = orthodox
+        size = 120
+    }
+
+    clerks = {
+        culture = french
+        religion = orthodox
+        size = 1
+    }
+
+    craftsmen = {
+        culture = french
+        religion = orthodox
+        size = 47
+    }
+
+    soldiers = {
+        culture = french
+        religion = orthodox
+        size = 33
+    }
+
+    farmers = {
+        culture = french
+        religion = orthodox
+        size = 1709
+    }
+
+    aristocrats = {
+        culture = french
+        religion = orthodox
+        size = 21
+    }
+
+    clergymen = {
+        culture = french
+        religion = orthodox
+        size = 27
+    }
+
+    artisans = {
+        culture = french
+        religion = orthodox
+        size = 143
+    }
+
+    clerks = {
+        culture = french
+        religion = orthodox
+        size = 1
+    }
+
+    craftsmen = {
+        culture = french
+        religion = orthodox
+        size = 55
+    }
+
+    soldiers = {
+        culture = french
+        religion = orthodox
+        size = 39
+    }
+
+    farmers = {
+        culture = french
+        religion = orthodox
+        size = 34054
+    }
+}
+#Blois (243600/60900 POPS)
+440 = {
+    aristocrats = {
+        culture = provencal
+        religion = orthodox
+        size = 700
+    }
+
+    clergymen = {
+        culture = provencal
+        religion = orthodox
+        size = 700
+    }
+
+    artisans = {
+        culture = provencal
+        religion = orthodox
+        size = 5250
+    }
+
+    clerks = {
+        culture = provencal
+        religion = orthodox
+        size = 28
+    }
+
+    craftsmen = {
+        culture = provencal
+        religion = orthodox
+        size = 1824
+    }
+
+    soldiers = {
+        culture = provencal
+        religion = orthodox
+        size = 1283
+    }
+
+    farmers = {
+        culture = provencal
+        religion = orthodox
+        size = 37069
+    }
+
+    aristocrats = {
+        culture = french
+        religion = orthodox
+        size = 18
+    }
+
+    clergymen = {
+        culture = french
+        religion = orthodox
+        size = 18
+    }
+
+    artisans = {
+        culture = french
+        religion = orthodox
+        size = 135
+    }
+
+    clerks = {
+        culture = french
+        religion = orthodox
+        size = 1
+    }
+
+    craftsmen = {
+        culture = french
+        religion = orthodox
+        size = 47
+    }
+
+    soldiers = {
+        culture = french
+        religion = orthodox
+        size = 33
+    }
+
+    farmers = {
+        culture = french
+        religion = orthodox
+        size = 1596
+    }
+
+    aristocrats = {
+        culture = french
+        religion = orthodox
+        size = 21
+    }
+
+    clergymen = {
+        culture = french
+        religion = orthodox
+        size = 21
+    }
+
+    artisans = {
+        culture = french
+        religion = orthodox
+        size = 162
+    }
+
+    clerks = {
+        culture = french
+        religion = orthodox
+        size = 1
+    }
+
+    craftsmen = {
+        culture = french
+        religion = orthodox
+        size = 55
+    }
+
+    soldiers = {
+        culture = french
+        religion = orthodox
+        size = 39
+    }
+
+    farmers = {
+        culture = french
+        religion = orthodox
+        size = 26919
+    }
+}
+#Tours (300000/75000 POPS)
+441 = {
+    aristocrats = {
+        culture = provencal
+        religion = orthodox
+        size = 817
+    }
+
+    clergymen = {
+        culture = provencal
+        religion = orthodox
+        size = 874
+    }
+
+    artisans = {
+        culture = provencal
+        religion = orthodox
+        size = 6999
+    }
+
+    clerks = {
+        culture = provencal
+        religion = orthodox
+        size = 58
+    }
+
+    craftsmen = {
+        culture = provencal
+        religion = orthodox
+        size = 3072
+    }
+
+    soldiers = {
+        culture = provencal
+        religion = orthodox
+        size = 283
+    }
+
+    farmers = {
+        culture = provencal
+        religion = orthodox
+        size = 38752
+    }
+
+    aristocrats = {
+        culture = french
+        religion = orthodox
+        size = 21
+    }
+
+    clergymen = {
+        culture = french
+        religion = orthodox
+        size = 23
+    }
+
+    artisans = {
+        culture = french
+        religion = orthodox
+        size = 180
+    }
+
+    clerks = {
+        culture = french
+        religion = orthodox
+        size = 2
+    }
+
+    craftsmen = {
+        culture = french
+        religion = orthodox
+        size = 79
+    }
+
+    soldiers = {
+        culture = french
+        religion = orthodox
+        size = 33
+    }
+
+    farmers = {
+        culture = french
+        religion = orthodox
+        size = 1845
+    }
+
+    aristocrats = {
+        culture = french
+        religion = orthodox
+        size = 24
+    }
+
+    clergymen = {
+        culture = french
+        religion = orthodox
+        size = 27
+    }
+
+    artisans = {
+        culture = french
+        religion = orthodox
+        size = 217
+    }
+
+    clerks = {
+        culture = french
+        religion = orthodox
+        size = 1
+    }
+
+    craftsmen = {
+        culture = french
+        religion = orthodox
+        size = 95
+    }
+
+    soldiers = {
+        culture = french
+        religion = orthodox
+        size = 39
+    }
+
+    farmers = {
+        culture = french
+        religion = orthodox
+        size = 36219
+    }
+}
+#Poitou Region (1106000)
+#La Rochelle (454000/113500 POPS)
+442 = {
+    aristocrats = {
+        culture = provencal
+        religion = orthodox
+        size = 1283
+    }
+
+    officers = {
+        culture = provencal
+        religion = orthodox
+        size = 349
+    }
+
+    bureaucrats = {
+        culture = provencal
+        religion = orthodox
+        size = 2270
+    }
+
+    clergymen = {
+        culture = provencal
+        religion = orthodox
+        size = 1311
+    }
+
+    artisans = {
+        culture = provencal
+        religion = orthodox
+        size = 6417
+    }
+
+    soldiers = {
+        culture = provencal
+        religion = orthodox
+        size = 1341
+    }
+
+    farmers = {
+        culture = provencal
+        religion = orthodox
+        size = 70901
+    }
+
+    aristocrats = {
+        culture = provencal
+        religion = orthodox
+        size = 33
+    }
+
+    officers = {
+        culture = provencal
+        religion = orthodox
+        size = 9
+    }
+
+    bureaucrats = {
+        culture = provencal
+        religion = orthodox
+        size = 57
+    }
+
+    clergymen = {
+        culture = provencal
+        religion = orthodox
+        size = 34
+    }
+
+    artisans = {
+        culture = provencal
+        religion = orthodox
+        size = 165
+    }
+
+    soldiers = {
+        culture = provencal
+        religion = orthodox
+        size = 35
+    }
+
+    farmers = {
+        culture = provencal
+        religion = orthodox
+        size = 3109
+    }
+
+    aristocrats = {
+        culture = french
+        religion = orthodox
+        size = 39
+    }
+
+    officers = {
+        culture = french
+        religion = orthodox
+        size = 11
+    }
+
+    bureaucrats = {
+        culture = french
+        religion = orthodox
+        size = 68
+    }
+
+    clergymen = {
+        culture = french
+        religion = orthodox
+        size = 40
+    }
+
+    artisans = {
+        culture = french
+        religion = orthodox
+        size = 198
+    }
+
+    soldiers = {
+        culture = french
+        religion = orthodox
+        size = 40
+    }
+
+    farmers = {
+        culture = french
+        religion = orthodox
+        size = 53738
+    }
+}
+#Poitiers (288000/72000 POPS)
+443 = {
+    aristocrats = {
+        culture = provencal
+        religion = orthodox
+        size = 817
+    }
+
+    clergymen = {
+        culture = provencal
+        religion = orthodox
+        size = 845
+    }
+
+    artisans = {
+        culture = provencal
+        religion = orthodox
+        size = 7583
+    }
+
+    soldiers = {
+        culture = provencal
+        religion = orthodox
+        size = 874
+    }
+
+    farmers = {
+        culture = provencal
+        religion = orthodox
+        size = 38881
+    }
+
+    farmers = {
+        culture = french
+        religion = orthodox
+        size = 35000
+    }
+
+    aristocrats = {
+        culture = provencal
+        religion = orthodox
+        size = 21
+    }
+
+    clergymen = {
+        culture = provencal
+        religion = orthodox
+        size = 22
+    }
+
+    artisans = {
+        culture = provencal
+        religion = orthodox
+        size = 195
+    }
+
+    soldiers = {
+        culture = provencal
+        religion = orthodox
+        size = 23
+    }
+
+    farmers = {
+        culture = provencal
+        religion = orthodox
+        size = 1900
+    }
+
+    aristocrats = {
+        culture = provencal
+        religion = orthodox
+        size = 24
+    }
+
+    clergymen = {
+        culture = provencal
+        religion = orthodox
+        size = 26
+    }
+
+    artisans = {
+        culture = provencal
+        religion = orthodox
+        size = 234
+    }
+
+    soldiers = {
+        culture = provencal
+        religion = orthodox
+        size = 27
+    }
+
+    farmers = {
+        culture = provencal
+        religion = orthodox
+        size = 2285
+    }
+}
+#Angouleme (364000/91000 POPS)
+444 = {
+    aristocrats = {
+        culture = provencal
+        religion = orthodox
+        size = 1050
+    }
+
+    clergymen = {
+        culture = provencal
+        religion = orthodox
+        size = 1050
+    }
+
+    artisans = {
+        culture = provencal
+        religion = orthodox
+        size = 5832
+    }
+
+    soldiers = {
+        culture = provencal
+        religion = orthodox
+        size = 1283
+    }
+
+    farmers = {
+        culture = provencal
+        religion = orthodox
+        size = 57070
+    }
+
+    aristocrats = {
+        culture = provencal
+        religion = orthodox
+        size = 27
+    }
+
+    clergymen = {
+        culture = provencal
+        religion = orthodox
+        size = 27
+    }
+
+    artisans = {
+        culture = provencal
+        religion = orthodox
+        size = 150
+    }
+
+    soldiers = {
+        culture = provencal
+        religion = orthodox
+        size = 33
+    }
+
+    farmers = {
+        culture = provencal
+        religion = orthodox
+        size = 2496
+    }
+
+    aristocrats = {
+        culture = french
+        religion = orthodox
+        size = 32
+    }
+
+    clergymen = {
+        culture = french
+        religion = orthodox
+        size = 32
+    }
+
+    artisans = {
+        culture = french
+        religion = orthodox
+        size = 181
+    }
+
+    soldiers = {
+        culture = french
+        religion = orthodox
+        size = 39
+    }
+
+    farmers = {
+        culture = french
+        religion = orthodox
+        size = 43002
+    }
+}
+#Limousin Region (1596000)
+#Limoges (288000/72000 POPS)
+445 = {
+    aristocrats = {
+        culture = provencal
+        religion = orthodox
+        size = 817
+    }
+
+    officers = {
+        culture = provencal
+        religion = orthodox
+        size = 524
+    }
+
+    bureaucrats = {
+        culture = provencal
+        religion = orthodox
+        size = 3082
+    }
+
+    clergymen = {
+        culture = provencal
+        religion = orthodox
+        size = 817
+    }
+
+    artisans = {
+        culture = provencal
+        religion = orthodox
+        size = 11667
+    }
+
+    soldiers = {
+        culture = provencal
+        religion = orthodox
+        size = 874
+    }
+
+    farmers = {
+        culture = provencal
+        religion = orthodox
+        size = 33193
+    }
+
+    farmers = {
+        culture = french
+        religion = orthodox
+        size = 35000
+    }
+
+    aristocrats = {
+        culture = provencal
+        religion = orthodox
+        size = 21
+    }
+
+    officers = {
+        culture = provencal
+        religion = orthodox
+        size = 14
+    }
+
+    bureaucrats = {
+        culture = provencal
+        religion = orthodox
+        size = 77
+    }
+
+    clergymen = {
+        culture = provencal
+        religion = orthodox
+        size = 21
+    }
+
+    artisans = {
+        culture = provencal
+        religion = orthodox
+        size = 300
+    }
+
+    soldiers = {
+        culture = provencal
+        religion = orthodox
+        size = 23
+    }
+
+    farmers = {
+        culture = provencal
+        religion = orthodox
+        size = 1754
+    }
+
+    aristocrats = {
+        culture = provencal
+        religion = orthodox
+        size = 24
+    }
+
+    officers = {
+        culture = provencal
+        religion = orthodox
+        size = 16
+    }
+
+    bureaucrats = {
+        culture = provencal
+        religion = orthodox
+        size = 91
+    }
+
+    clergymen = {
+        culture = provencal
+        religion = orthodox
+        size = 24
+    }
+
+    artisans = {
+        culture = provencal
+        religion = orthodox
+        size = 360
+    }
+
+    soldiers = {
+        culture = provencal
+        religion = orthodox
+        size = 27
+    }
+
+    farmers = {
+        culture = provencal
+        religion = orthodox
+        size = 2109
+    }
+}
+#Chateauroux (520000/130000 POPS)
+446 = {
+    aristocrats = {
+        culture = provencal
+        religion = orthodox
+        size = 1516
+    }
+
+    clergymen = {
+        culture = provencal
+        religion = orthodox
+        size = 1458
+    }
+
+    artisans = {
+        culture = provencal
+        religion = orthodox
+        size = 7583
+    }
+
+    soldiers = {
+        culture = provencal
+        religion = orthodox
+        size = 1574
+    }
+
+    farmers = {
+        culture = provencal
+        religion = orthodox
+        size = 70706
+    }
+
+    farmers = {
+        culture = french
+        religion = orthodox
+        size = 70000
+    }
+
+    aristocrats = {
+        culture = provencal
+        religion = orthodox
+        size = 39
+    }
+
+    clergymen = {
+        culture = provencal
+        religion = orthodox
+        size = 38
+    }
+
+    artisans = {
+        culture = provencal
+        religion = orthodox
+        size = 195
+    }
+
+    soldiers = {
+        culture = provencal
+        religion = orthodox
+        size = 41
+    }
+
+    farmers = {
+        culture = provencal
+        religion = orthodox
+        size = 3618
+    }
+
+    aristocrats = {
+        culture = provencal
+        religion = orthodox
+        size = 47
+    }
+
+    clergymen = {
+        culture = provencal
+        religion = orthodox
+        size = 44
+    }
+
+    artisans = {
+        culture = provencal
+        religion = orthodox
+        size = 234
+    }
+
+    soldiers = {
+        culture = provencal
+        religion = orthodox
+        size = 48
+    }
+
+    farmers = {
+        culture = provencal
+        religion = orthodox
+        size = 4351
+    }
+}
+#Tulle (788000/197000 POPS)
+447 = {
+    aristocrats = {
+        culture = provencal
+        religion = orthodox
+        size = 1843
+    }
+
+    clergymen = {
+        culture = provencal
+        religion = orthodox
+        size = 1940
+    }
+
+    artisans = {
+        culture = provencal
+        religion = orthodox
+        size = 7275
+    }
+
+    soldiers = {
+        culture = provencal
+        religion = orthodox
+        size = 11640
+    }
+
+    farmers = {
+        culture = provencal
+        religion = orthodox
+        size = 168392
+    }
+
+    aristocrats = {
+        culture = provencal
+        religion = orthodox
+        size = 57
+    }
+
+    clergymen = {
+        culture = provencal
+        religion = orthodox
+        size = 60
+    }
+
+    artisans = {
+        culture = provencal
+        religion = orthodox
+        size = 225
+    }
+
+    soldiers = {
+        culture = provencal
+        religion = orthodox
+        size = 360
+    }
+
+    farmers = {
+        culture = provencal
+        religion = orthodox
+        size = 5208
+    }
+}
+#Auvergne Region (1418000)
+#Clermont-Ferrand (728000/182000 POPS)
+448 = {
+    aristocrats = {
+        culture = provencal
+        religion = orthodox
+        size = 1697
+    }
+
+    officers = {
+        culture = provencal
+        religion = orthodox
+        size = 388
+    }
+
+    bureaucrats = {
+        culture = provencal
+        religion = orthodox
+        size = 2291
+    }
+
+    clergymen = {
+        culture = provencal
+        religion = orthodox
+        size = 1697
+    }
+
+    artisans = {
+        culture = provencal
+        religion = orthodox
+        size = 8730
+    }
+
+    soldiers = {
+        culture = provencal
+        religion = orthodox
+        size = 1794
+    }
+
+    farmers = {
+        culture = provencal
+        religion = orthodox
+        size = 161214
+    }
+
+    aristocrats = {
+        culture = provencal
+        religion = orthodox
+        size = 53
+    }
+
+    officers = {
+        culture = provencal
+        religion = orthodox
+        size = 12
+    }
+
+    bureaucrats = {
+        culture = provencal
+        religion = orthodox
+        size = 70
+    }
+
+    clergymen = {
+        culture = provencal
+        religion = orthodox
+        size = 53
+    }
+
+    artisans = {
+        culture = provencal
+        religion = orthodox
+        size = 270
+    }
+
+    soldiers = {
+        culture = provencal
+        religion = orthodox
+        size = 56
+    }
+
+    farmers = {
+        culture = provencal
+        religion = orthodox
+        size = 4986
+    }
+}
+#Aurillac (404000/101000 POPS)
+449 = {
+    aristocrats = {
+        culture = provencal
+        religion = orthodox
+        size = 1067
+    }
+
+    clergymen = {
+        culture = provencal
+        religion = orthodox
+        size = 1018
+    }
+
+    artisans = {
+        culture = provencal
+        religion = orthodox
+        size = 4850
+    }
+
+    soldiers = {
+        culture = provencal
+        religion = orthodox
+        size = 67
+    }
+
+    farmers = {
+        culture = provencal
+        religion = orthodox
+        size = 89288
+    }
+
+    aristocrats = {
+        culture = provencal
+        religion = orthodox
+        size = 33
+    }
+
+    clergymen = {
+        culture = provencal
+        religion = orthodox
+        size = 32
+    }
+
+    artisans = {
+        culture = provencal
+        religion = orthodox
+        size = 150
+    }
+
+    soldiers = {
+        culture = provencal
+        religion = orthodox
+        size = 33
+    }
+
+    farmers = {
+        culture = provencal
+        religion = orthodox
+        size = 2762
+    }
+}
+#Cahors (286000/71500 POPS)
+450 = {
+    aristocrats = {
+        culture = provencal
+        religion = orthodox
+        size = 679
+    }
+
+    clergymen = {
+        culture = provencal
+        religion = orthodox
+        size = 703
+    }
+
+    artisans = {
+        culture = provencal
+        religion = orthodox
+        size = 3395
+    }
+
+    soldiers = {
+        culture = provencal
+        religion = orthodox
+        size = 727
+    }
+
+    farmers = {
+        culture = provencal
+        religion = orthodox
+        size = 70640
+    }
+
+    aristocrats = {
+        culture = provencal
+        religion = orthodox
+        size = 21
+    }
+
+    clergymen = {
+        culture = provencal
+        religion = orthodox
+        size = 22
+    }
+
+    artisans = {
+        culture = provencal
+        religion = orthodox
+        size = 105
+    }
+
+    soldiers = {
+        culture = provencal
+        religion = orthodox
+        size = 23
+    }
+
+    farmers = {
+        culture = provencal
+        religion = orthodox
+        size = 2185
+    }
+}
+#Lyonnais-Dauphine Region (2588000)
+#Lyon (824000/206000 POPS)
+451 = {
+    aristocrats = {
+        culture = provencal
+        religion = orthodox
+        size = 1940
+    }
+
+    officers = {
+        culture = provencal
+        religion = orthodox
+        size = 679
+    }
+
+    bureaucrats = {
+        culture = provencal
+        religion = orthodox
+        size = 4452
+    }
+
+    capitalists = {
+        culture = provencal
+        religion = orthodox
+        size = 145
+    }
+
+    clerks = {
+        culture = provencal
+        religion = orthodox
+        size = 339
+    }
+
+    craftsmen = {
+        culture = provencal
+        religion = orthodox
+        size = 5879
+    }
+
+    clergymen = {
+        culture = provencal
+        religion = orthodox
+        size = 1940
+    }
+
+    artisans = {
+        culture = provencal
+        religion = orthodox
+        size = 9700
+    }
+
+    artisans = {
+        culture = provencal
+        religion = orthodox
+        size = 9700
+    }
+
+    artisans = {
+        culture = provencal
+        religion = orthodox
+        size = 9700
+    }
+
+    artisans = {
+        culture = provencal
+        religion = orthodox
+        size = 9700
+    }
+
+    artisans = {
+        culture = provencal
+        religion = orthodox
+        size = 9700
+    }
+
+    artisans = {
+        culture = provencal
+        religion = orthodox
+        size = 2910
+    }
+
+    soldiers = {
+        culture = provencal
+        religion = orthodox
+        size = 2037
+    }
+
+    farmers = {
+        culture = provencal
+        religion = orthodox
+        size = 126148
+    }
+
+    clergymen = {
+        culture = provencal
+        religion = orthodox
+        size = 24
+    }
+
+    clerks = {
+        culture = provencal
+        religion = orthodox
+        size = 24
+    }
+
+    craftsmen = {
+        culture = provencal
+        religion = orthodox
+        size = 124
+    }
+
+    artisans = {
+        culture = provencal
+        religion = orthodox
+        size = 2134
+    }
+
+    aristocrats = {
+        culture = provencal
+        religion = orthodox
+        size = 60
+    }
+
+    officers = {
+        culture = provencal
+        religion = orthodox
+        size = 21
+    }
+
+    bureaucrats = {
+        culture = provencal
+        religion = orthodox
+        size = 137
+    }
+
+    capitalists = {
+        culture = provencal
+        religion = orthodox
+        size = 5
+    }
+
+    clerks = {
+        culture = provencal
+        religion = orthodox
+        size = 11
+    }
+
+    craftsmen = {
+        culture = provencal
+        religion = orthodox
+        size = 182
+    }
+
+    clergymen = {
+        culture = provencal
+        religion = orthodox
+        size = 60
+    }
+
+    artisans = {
+        culture = provencal
+        religion = orthodox
+        size = 300
+    }
+
+    artisans = {
+        culture = provencal
+        religion = orthodox
+        size = 300
+    }
+
+    artisans = {
+        culture = provencal
+        religion = orthodox
+        size = 300
+    }
+
+    artisans = {
+        culture = provencal
+        religion = orthodox
+        size = 300
+    }
+
+    artisans = {
+        culture = provencal
+        religion = orthodox
+        size = 300
+    }
+
+    artisans = {
+        culture = provencal
+        religion = orthodox
+        size = 90
+    }
+
+    soldiers = {
+        culture = provencal
+        religion = orthodox
+        size = 63
+    }
+
+    farmers = {
+        culture = provencal
+        religion = orthodox
+        size = 3902
+    }
+
+    clergymen = {
+        culture = provencal
+        religion = orthodox
+        size = 1
+    }
+
+    clerks = {
+        culture = provencal
+        religion = orthodox
+        size = 1
+    }
+
+    craftsmen = {
+        culture = provencal
+        religion = orthodox
+        size = 4
+    }
+
+    artisans = {
+        culture = provencal
+        religion = orthodox
+        size = 66
+    }
+}
+#St Etienne (412000/103000 POPS)
+452 = {
+    aristocrats = {
+        culture = provencal
+        religion = orthodox
+        size = 970
+    }
+
+    clergymen = {
+        culture = provencal
+        religion = orthodox
+        size = 1091
+    }
+
+    artisans = {
+        culture = provencal
+        religion = orthodox
+        size = 4850
+    }
+
+    clerks = {
+        culture = provencal
+        religion = orthodox
+        size = 388
+    }
+
+    craftsmen = {
+        culture = provencal
+        religion = orthodox
+        size = 7160
+    }
+
+    soldiers = {
+        culture = provencal
+        religion = orthodox
+        size = 1115
+    }
+
+    farmers = {
+        culture = provencal
+        religion = orthodox
+        size = 78012
+    }
+
+    aristocrats = {
+        culture = provencal
+        religion = orthodox
+        size = 30
+    }
+
+    clergymen = {
+        culture = provencal
+        religion = orthodox
+        size = 34
+    }
+
+    artisans = {
+        culture = provencal
+        religion = orthodox
+        size = 150
+    }
+
+    clerks = {
+        culture = provencal
+        religion = orthodox
+        size = 12
+    }
+
+    craftsmen = {
+        culture = provencal
+        religion = orthodox
+        size = 221
+    }
+
+    soldiers = {
+        culture = provencal
+        religion = orthodox
+        size = 35
+    }
+
+    farmers = {
+        culture = provencal
+        religion = orthodox
+        size = 2413
+    }
+}
+#Valence (656000/164000 POPS)
+453 = {
+    aristocrats = {
+        culture = provencal
+        religion = orthodox
+        size = 1552
+    }
+
+    clergymen = {
+        culture = provencal
+        religion = orthodox
+        size = 1600
+    }
+
+    artisans = {
+        culture = provencal
+        religion = orthodox
+        size = 6790
+    }
+
+    clerks = {
+        culture = provencal
+        religion = orthodox
+        size = 97
+    }
+
+    craftsmen = {
+        culture = provencal
+        religion = orthodox
+        size = 1020
+    }
+
+    soldiers = {
+        culture = provencal
+        religion = orthodox
+        size = 1600
+    }
+
+    farmers = {
+        culture = provencal
+        religion = orthodox
+        size = 145500
+    }
+
+    aristocrats = {
+        culture = provencal
+        religion = orthodox
+        size = 48
+    }
+
+    clergymen = {
+        culture = provencal
+        religion = orthodox
+        size = 50
+    }
+
+    artisans = {
+        culture = provencal
+        religion = orthodox
+        size = 210
+    }
+
+    clerks = {
+        culture = provencal
+        religion = orthodox
+        size = 3
+    }
+
+    craftsmen = {
+        culture = provencal
+        religion = orthodox
+        size = 32
+    }
+
+    soldiers = {
+        culture = provencal
+        religion = orthodox
+        size = 50
+    }
+
+    farmers = {
+        culture = provencal
+        religion = orthodox
+        size = 4500
+    }
+}
+#Grenoble (696000/174000 POPS)
+454 = {
+    aristocrats = {
+        culture = provencal
+        religion = orthodox
+        size = 1649
+    }
+
+    clergymen = {
+        culture = provencal
+        religion = orthodox
+        size = 1697
+    }
+
+    artisans = {
+        culture = provencal
+        religion = orthodox
+        size = 8245
+    }
+
+    soldiers = {
+        culture = provencal
+        religion = orthodox
+        size = 1097
+    }
+
+    farmers = {
+        culture = provencal
+        religion = orthodox
+        size = 136091
+    }
+
+    aristocrats = {
+        culture = provencal
+        religion = orthodox
+        size = 51
+    }
+
+    clergymen = {
+        culture = provencal
+        religion = orthodox
+        size = 53
+    }
+
+    artisans = {
+        culture = provencal
+        religion = orthodox
+        size = 255
+    }
+
+    soldiers = {
+        culture = provencal
+        religion = orthodox
+        size = 653
+    }
+
+    farmers = {
+        culture = provencal
+        religion = orthodox
+        size = 4209
+    }
+}
+#Midi Region (1604000)
+#Toulouse (672000/168000 POPS)
+455 = {
+	officers = {
+		culture = catalan
+		religion = orthodox
+		size = 50
+	}
+
+	bureaucrats = {
+		culture = catalan
+		religion = orthodox
+		size = 100
+	}
+
+	clergymen = {
+		culture = catalan
+		religion = orthodox
+		size = 150
+	}
+
+	soldiers = {
+		culture = catalan
+		religion = orthodox
+		size = 700
+	}
+
+	artisans = {
+		culture = catalan
+		religion = orthodox
+   		size = 1000
+	}
+
+	farmers = {
+		culture = catalan
+		religion = orthodox
+		size = 18000
+	}
+
+    aristocrats = {
+        culture = provencal
+        religion = orthodox
+        size = 1552
+    }
+
+    officers = {
+        culture = provencal
+        religion = orthodox
+        size = 339
+    }
+
+    bureaucrats = {
+        culture = provencal
+        religion = orthodox
+        size = 2158
+    }
+
+    clergymen = {
+        culture = provencal
+        religion = orthodox
+        size = 1649
+    }
+
+    artisans = {
+        culture = provencal
+        religion = orthodox
+        size = 9700
+    }
+
+    artisans = {
+        culture = provencal
+        religion = orthodox
+        size = 9700
+    }
+
+    soldiers = {
+        culture = provencal
+        religion = orthodox
+        size = 1697
+    }
+
+    farmers = {
+        culture = provencal
+        religion = orthodox
+        size = 117546
+    }
+
+    aristocrats = {
+        culture = provencal
+        religion = orthodox
+        size = 48
+    }
+
+    officers = {
+        culture = provencal
+        religion = orthodox
+        size = 11
+    }
+
+    bureaucrats = {
+        culture = provencal
+        religion = orthodox
+        size = 65
+    }
+
+    clergymen = {
+        culture = provencal
+        religion = orthodox
+        size = 51
+    }
+
+    artisans = {
+        culture = provencal
+        religion = orthodox
+        size = 300
+    }
+
+    artisans = {
+        culture = provencal
+        religion = orthodox
+        size = 300
+    }
+
+    soldiers = {
+        culture = provencal
+        religion = orthodox
+        size = 53
+    }
+
+    farmers = {
+        culture = provencal
+        religion = orthodox
+        size = 4254
+    }
+}
+#Montauban (584000/146000 POPS)
+456 = {
+    aristocrats = {
+        culture = provencal
+        religion = orthodox
+        size = 1358
+    }
+
+    clergymen = {
+        culture = provencal
+        religion = orthodox
+        size = 1406
+    }
+
+    artisans = {
+        culture = provencal
+        religion = orthodox
+        size = 7275
+    }
+
+    soldiers = {
+        culture = provencal
+        religion = orthodox
+        size = 1455
+    }
+
+    farmers = {
+        culture = provencal
+        religion = orthodox
+        size = 130125
+    }
+
+    aristocrats = {
+        culture = provencal
+        religion = orthodox
+        size = 42
+    }
+
+    clergymen = {
+        culture = provencal
+        religion = orthodox
+        size = 44
+    }
+
+    artisans = {
+        culture = provencal
+        religion = orthodox
+        size = 225
+    }
+
+    soldiers = {
+        culture = provencal
+        religion = orthodox
+        size = 45
+    }
+
+    farmers = {
+        culture = provencal
+        religion = orthodox
+        size = 4025
+    }
+}
+#Foix (348000/87000 POPS)
+457 = {
+	officers = {
+		culture = catalan
+		religion = orthodox
+		size = 50
+	}
+
+	bureaucrats = {
+		culture = catalan
+		religion = orthodox
+		size = 100
+	}
+
+	clergymen = {
+		culture = catalan
+		religion = orthodox
+		size = 150
+	}
+
+	soldiers = {
+		culture = catalan
+		religion = orthodox
+		size = 700
+	}
+
+	artisans = {
+		culture = catalan
+		religion = orthodox
+   		size = 1000
+	}
+
+	farmers = {
+		culture = catalan
+		religion = orthodox
+		size = 48000
+	}
+
+    aristocrats = {
+        culture = provencal
+        religion = orthodox
+        size = 776
+    }
+
+    clergymen = {
+        culture = provencal
+        religion = orthodox
+        size = 824
+    }
+
+    artisans = {
+        culture = provencal
+        religion = orthodox
+        size = 3880
+    }
+
+    soldiers = {
+        culture = provencal
+        religion = orthodox
+        size = 1067
+    }
+
+    farmers = {
+        culture = provencal
+        religion = orthodox
+        size = 27939
+    }
+
+    aristocrats = {
+        culture = provencal
+        religion = orthodox
+        size = 24
+    }
+
+    clergymen = {
+        culture = provencal
+        religion = orthodox
+        size = 26
+    }
+
+    artisans = {
+        culture = provencal
+        religion = orthodox
+        size = 120
+    }
+
+    soldiers = {
+        culture = provencal
+        religion = orthodox
+        size = 33
+    }
+
+    farmers = {
+        culture = provencal
+        religion = orthodox
+        size = 2411
+    }
+}
+#Aquitaine Region (1864000)
+#Bordeaux (632000/158000 POPS)
+458 = {
+	officers = {
+		culture = basque
+		religion = orthodox
+		size = 50
+	}
+
+	bureaucrats = {
+		culture = basque
+		religion = orthodox
+		size = 100
+	}
+
+	clergymen = {
+		culture = basque
+		religion = orthodox
+		size = 150
+	}
+
+	soldiers = {
+		culture = basque
+		religion = orthodox
+		size = 700
+	}
+
+	artisans = {
+		culture = basque
+		religion = orthodox
+   		size = 1000
+	}
+
+	farmers = {
+		culture = basque
+		religion = orthodox
+		size = 28000
+	}
+
+    aristocrats = {
+        culture = provencal
+        religion = orthodox
+        size = 1455
+    }
+
+    officers = {
+        culture = provencal
+        religion = orthodox
+        size = 485
+    }
+
+    bureaucrats = {
+        culture = provencal
+        religion = orthodox
+        size = 2968
+    }
+
+    clergymen = {
+        culture = provencal
+        religion = orthodox
+        size = 1552
+    }
+
+    artisans = {
+        culture = provencal
+        religion = orthodox
+        size = 9700
+    }
+
+    artisans = {
+        culture = provencal
+        religion = orthodox
+        size = 9700
+    }
+
+    artisans = {
+        culture = provencal
+        religion = orthodox
+        size = 9700
+    }
+
+    artisans = {
+        culture = provencal
+        religion = orthodox
+        size = 1067
+    }
+
+    soldiers = {
+        culture = provencal
+        religion = orthodox
+        size = 11252
+    }
+
+    farmers = {
+        culture = provencal
+        religion = orthodox
+        size = 70405
+    }
+
+    aristocrats = {
+        culture = provencal
+        religion = orthodox
+        size = 45
+    }
+
+    officers = {
+        culture = provencal
+        religion = orthodox
+        size = 15
+    }
+
+    bureaucrats = {
+        culture = provencal
+        religion = orthodox
+        size = 88
+    }
+
+    clergymen = {
+        culture = provencal
+        religion = orthodox
+        size = 48
+    }
+
+    artisans = {
+        culture = provencal
+        religion = orthodox
+        size = 300
+    }
+
+    artisans = {
+        culture = provencal
+        religion = orthodox
+        size = 300
+    }
+
+    artisans = {
+        culture = provencal
+        religion = orthodox
+        size = 300
+    }
+
+    artisans = {
+        culture = provencal
+        religion = orthodox
+        size = 33
+    }
+
+    soldiers = {
+        culture = provencal
+        religion = orthodox
+        size = 348
+    }
+
+    farmers = {
+        culture = provencal
+        religion = orthodox
+        size = 3105
+    }
+}
+#Mont de Marsan (556000/139000 POPS)
+459 = {
+	officers = {
+		culture = basque
+		religion = orthodox
+		size = 50
+	}
+
+	bureaucrats = {
+		culture = basque
+		religion = orthodox
+		size = 100
+	}
+
+	clergymen = {
+		culture = basque
+		religion = orthodox
+		size = 150
+	}
+
+	soldiers = {
+		culture = basque
+		religion = orthodox
+		size = 700
+	}
+
+	artisans = {
+		culture = basque
+		religion = orthodox
+   		size = 1000
+	}
+
+	farmers = {
+		culture = basque
+		religion = orthodox
+		size = 18000
+	}
+
+    aristocrats = {
+        culture = provencal
+        religion = orthodox
+        size = 1309
+    }
+
+    clergymen = {
+        culture = provencal
+        religion = orthodox
+        size = 1334
+    }
+
+    artisans = {
+        culture = provencal
+        religion = orthodox
+        size = 6790
+    }
+
+    soldiers = {
+        culture = provencal
+        religion = orthodox
+        size = 1358
+    }
+
+    farmers = {
+        culture = provencal
+        religion = orthodox
+        size = 96755
+    }
+
+    aristocrats = {
+        culture = provencal
+        religion = orthodox
+        size = 41
+    }
+
+    clergymen = {
+        culture = provencal
+        religion = orthodox
+        size = 41
+    }
+
+    artisans = {
+        culture = provencal
+        religion = orthodox
+        size = 210
+    }
+
+    soldiers = {
+        culture = provencal
+        religion = orthodox
+        size = 42
+    }
+
+    farmers = {
+        culture = provencal
+        religion = orthodox
+        size = 3920
+    }
+}
+#Pau (676000/169000 POPS)
+460 = {
+    aristocrats = {
+        culture = basque
+        religion = orthodox
+        size = 388
+    }
+
+    clergymen = {
+        culture = basque
+        religion = orthodox
+        size = 436
+    }
+
+    artisans = {
+        culture = basque
+        religion = orthodox
+        size = 2425
+    }
+
+    soldiers = {
+        culture = basque
+        religion = orthodox
+        size = 436
+    }
+
+    farmers = {
+        culture = basque
+        religion = orthodox
+        size = 74964
+    }
+
+    aristocrats = {
+        culture = basque
+        religion = orthodox
+        size = 36
+    }
+
+    clergymen = {
+        culture = basque
+        religion = orthodox
+        size = 38
+    }
+
+    artisans = {
+        culture = basque
+        religion = orthodox
+        size = 180
+    }
+
+    soldiers = {
+        culture = basque
+        religion = orthodox
+        size = 38
+    }
+
+    farmers = {
+        culture = basque
+        religion = orthodox
+        size = 3429
+    }
+
+    aristocrats = {
+        culture = basque
+        religion = orthodox
+        size = 12
+    }
+
+    clergymen = {
+        culture = basque
+        religion = orthodox
+        size = 14
+    }
+
+    artisans = {
+        culture = basque
+        religion = orthodox
+        size = 75
+    }
+
+    soldiers = {
+        culture = basque
+        religion = orthodox
+        size = 14
+    }
+
+    farmers = {
+        culture = basque
+        religion = orthodox
+        size = 1236
+    }
+}
+#Languedoc Region (1668000)
+#Montpellier (724000/181000)
+461 = {
+    aristocrats = {
+        culture = provencal
+        religion = orthodox
+        size = 1746
+    }
+
+    officers = {
+        culture = provencal
+        religion = orthodox
+        size = 436
+    }
+
+    bureaucrats = {
+        culture = provencal
+        religion = orthodox
+        size = 2968
+    }
+
+    clergymen = {
+        culture = provencal
+        religion = orthodox
+        size = 1746
+    }
+
+    artisans = {
+        culture = provencal
+        religion = orthodox
+        size = 9700
+    }
+
+    artisans = {
+        culture = provencal
+        religion = orthodox
+        size = 1067
+    }
+
+    soldiers = {
+        culture = provencal
+        religion = orthodox
+        size = 1746
+    }
+
+    farmers = {
+        culture = provencal
+        religion = orthodox
+        size = 158255
+    }
+
+    aristocrats = {
+        culture = provencal
+        religion = orthodox
+        size = 54
+    }
+
+    officers = {
+        culture = provencal
+        religion = orthodox
+        size = 14
+    }
+
+    bureaucrats = {
+        culture = provencal
+        religion = orthodox
+        size = 88
+    }
+
+    clergymen = {
+        culture = provencal
+        religion = orthodox
+        size = 54
+    }
+
+    artisans = {
+        culture = provencal
+        religion = orthodox
+        size = 300
+    }
+
+    artisans = {
+        culture = provencal
+        religion = orthodox
+        size = 33
+    }
+
+    soldiers = {
+        culture = provencal
+        religion = orthodox
+        size = 54
+    }
+
+    farmers = {
+        culture = provencal
+        religion = orthodox
+        size = 4895
+    }
+}
+#Rodez (504000/126000 POPS)
+462 = {
+    aristocrats = {
+        culture = provencal
+        religion = orthodox
+        size = 1164
+    }
+
+    clergymen = {
+        culture = provencal
+        religion = orthodox
+        size = 1212
+    }
+
+    artisans = {
+        culture = provencal
+        religion = orthodox
+        size = 6305
+    }
+
+    soldiers = {
+        culture = provencal
+        religion = orthodox
+        size = 1261
+    }
+
+    farmers = {
+        culture = provencal
+        religion = orthodox
+        size = 112277
+    }
+
+    aristocrats = {
+        culture = provencal
+        religion = orthodox
+        size = 36
+    }
+
+    clergymen = {
+        culture = provencal
+        religion = orthodox
+        size = 38
+    }
+
+    artisans = {
+        culture = provencal
+        religion = orthodox
+        size = 195
+    }
+
+    soldiers = {
+        culture = provencal
+        religion = orthodox
+        size = 39
+    }
+
+    farmers = {
+        culture = provencal
+        religion = orthodox
+        size = 3473
+    }
+}
+#Carcassone (276000/69000 POPS)
+463 = {
+	officers = {
+		culture = catalan
+		religion = orthodox
+		size = 50
+	}
+
+	bureaucrats = {
+		culture = catalan
+		religion = orthodox
+		size = 100
+	}
+
+	clergymen = {
+		culture = catalan
+		religion = orthodox
+		size = 150
+	}
+
+	soldiers = {
+		culture = catalan
+		religion = orthodox
+		size = 700
+	}
+
+	artisans = {
+		culture = catalan
+		religion = orthodox
+   		size = 1000
+	}
+
+	farmers = {
+		culture = catalan
+		religion = orthodox
+		size = 18000
+	}
+
+    aristocrats = {
+        culture = provencal
+        religion = orthodox
+        size = 679
+    }
+
+    clergymen = {
+        culture = provencal
+        religion = orthodox
+        size = 727
+    }
+
+    artisans = {
+        culture = provencal
+        religion = orthodox
+        size = 4365
+    }
+
+    soldiers = {
+        culture = provencal
+        religion = orthodox
+        size = 67
+    }
+
+    farmers = {
+        culture = provencal
+        religion = orthodox
+        size = 40188
+    }
+
+    aristocrats = {
+        culture = provencal
+        religion = orthodox
+        size = 21
+    }
+
+    clergymen = {
+        culture = provencal
+        religion = orthodox
+        size = 23
+    }
+
+    artisans = {
+        culture = provencal
+        religion = orthodox
+        size = 135
+    }
+
+    soldiers = {
+        culture = provencal
+        religion = orthodox
+        size = 33
+    }
+
+    farmers = {
+        culture = provencal
+        religion = orthodox
+        size = 1862
+    }
+}
+#Perpignan (164000/41000 POPS)
+464 = {
+    aristocrats = {
+        culture = provencal
+        religion = orthodox
+        size = 97
+    }
+
+    clergymen = {
+        culture = provencal
+        religion = orthodox
+        size = 121
+    }
+
+    artisans = {
+        culture = provencal
+        religion = orthodox
+        size = 1212
+    }
+
+    soldiers = {
+        culture = provencal
+        religion = orthodox
+        size = 145
+    }
+
+    farmers = {
+        culture = provencal
+        religion = orthodox
+        size = 11034
+    }
+
+    aristocrats = {
+        culture = catalan
+        religion = orthodox
+        size = 200
+    }
+
+    clergymen = {
+        culture = catalan
+        religion = orthodox
+        size = 275
+    }
+
+    artisans = {
+        culture = catalan
+        religion = orthodox
+        size = 2250
+    }
+
+    soldiers = {
+        culture = catalan
+        religion = orthodox
+        size = 250
+    }
+
+    farmers = {
+        culture = catalan
+        religion = orthodox
+        size = 24975
+    }
+
+    aristocrats = {
+        culture = provencal
+        religion = orthodox
+        size = 3
+    }
+
+    clergymen = {
+        culture = provencal
+        religion = orthodox
+        size = 4
+    }
+
+    artisans = {
+        culture = provencal
+        religion = orthodox
+        size = 38
+    }
+
+    soldiers = {
+        culture = provencal
+        religion = orthodox
+        size = 5
+    }
+
+    farmers = {
+        culture = provencal
+        religion = orthodox
+        size = 341
+    }
+}
+#Savoy Region (486800)
+##Sardinian until 1860
+#Annecy (258400/64600 POPS)
+465 = {
+    aristocrats = {
+        culture = provencal
+        religion = orthodox
+        size = 600
+    }
+
+    officers = {
+        culture = provencal
+        religion = orthodox
+        size = 100
+    }
+
+    bureaucrats = {
+        culture = provencal
+        religion = orthodox
+        size = 1000
+    }
+
+    clergymen = {
+        culture = provencal
+        religion = orthodox
+        size = 650
+    }
+
+    artisans = {
+        culture = provencal
+        religion = orthodox
+        size = 3250
+    }
+
+    clerks = {
+        culture = provencal
+        religion = orthodox
+        size = 50
+    }
+
+    craftsmen = {
+        culture = provencal
+        religion = orthodox
+        size = 2000
+    }
+
+    soldiers = {
+        culture = provencal
+        religion = orthodox
+        size = 1100
+    }
+
+    farmers = {
+        culture = provencal
+        religion = orthodox
+        size = 56800
+    }
+}
+#Chambery (228400/57100 POPS)
+466 = {
+    aristocrats = {
+        culture = provencal
+        religion = orthodox
+        size = 550
+    }
+
+    clergymen = {
+        culture = provencal
+        religion = orthodox
+        size = 575
+    }
+
+    artisans = {
+        culture = provencal
+        religion = orthodox
+        size = 2800
+    }
+
+    soldiers = {
+        culture = provencal
+        religion = orthodox
+        size = 1100
+    }
+
+    farmers = {
+        culture = provencal
+        religion = orthodox
+        size = 52175
+    }
+}
+#Provence Region (1268400)
+#Marseilles (384800/96200 POPS)
+467 = {
+    aristocrats = {
+        culture = provencal
+        religion = orthodox
+        size = 900
+    }
+
+	bureaucrats = {
+        culture = provencal
+        religion = orthodox
+        size = 30000
+    }
+	
+    officers = {
+        culture = provencal
+        religion = orthodox
+        size = 300
+    }
+
+    bureaucrats = {
+        culture = provencal
+        religion = orthodox
+        size = 3500
+    }
+
+    clergymen = {
+        culture = provencal
+        religion = orthodox
+        size = 900
+    }
+
+    artisans = {
+        culture = provencal
+        religion = orthodox
+        size = 10000
+    }
+
+    artisans = {
+        culture = provencal
+        religion = orthodox
+        size = 10000
+    }
+
+    artisans = {
+        culture = provencal
+        religion = orthodox
+        size = 8000
+    }
+
+    clerks = {
+        culture = provencal
+        religion = orthodox
+        size = 500
+    }
+
+    craftsmen = {
+        culture = provencal
+        religion = orthodox
+        size = 13500
+    }
+
+    soldiers = {
+        culture = provencal
+        religion = orthodox
+        size = 1100
+    }
+
+    farmers = {
+        culture = provencal
+        religion = orthodox
+        size = 50400
+    }
+}
+#Avignon (243600/60900 POPS)
+468 = {
+    aristocrats = {
+        culture = provencal
+        religion = orthodox
+        size = 650
+    }
+
+    clergymen = {
+        culture = provencal
+        religion = orthodox
+        size = 625
+    }
+
+    artisans = {
+        culture = provencal
+        religion = orthodox
+        size = 8000
+    }
+
+    soldiers = {
+        culture = provencal
+        religion = orthodox
+        size = 600
+    }
+
+    farmers = {
+        culture = provencal
+        religion = orthodox
+        size = 45625
+    }
+}
+#Digne (113200/31000 POPS)
+469 = {
+    aristocrats = {
+        culture = provencal
+        religion = orthodox
+        size = 250
+    }
+
+    clergymen = {
+        culture = provencal
+        religion = orthodox
+        size = 300
+    }
+
+    artisans = {
+        culture = provencal
+        religion = orthodox
+        size = 1500
+    }
+
+    soldiers = {
+        culture = provencal
+        religion = orthodox
+        size = 350
+    }
+
+    farmers = {
+        culture = provencal
+        religion = orthodox
+        size = 28600
+    }
+}
+#Toulon (224000/56000 POPS)
+470 = {
+	officers = {
+		culture = north_italian
+		religion = orthodox
+		size = 50
+	}
+
+	bureaucrats = {
+		culture = north_italian
+		religion = orthodox
+		size = 100
+	}
+
+	clergymen = {
+		culture = north_italian
+		religion = orthodox
+		size = 150
+	}
+
+	soldiers = {
+		culture = north_italian
+		religion = orthodox
+		size = 700
+	}
+
+	artisans = {
+		culture = north_italian
+		religion = orthodox
+   		size = 1000
+	}
+
+	farmers = {
+		culture = north_italian
+		religion = orthodox
+		size = 18000
+	}
+
+    aristocrats = {
+        culture = provencal
+        religion = orthodox
+        size = 500
+    }
+
+    clergymen = {
+        culture = provencal
+        religion = orthodox
+        size = 550
+    }
+
+    artisans = {
+        culture = provencal
+        religion = orthodox
+        size = 9000
+    }
+
+    clerks = {
+        culture = provencal
+        religion = orthodox
+        size = 50
+    }
+
+    craftsmen = {
+        culture = provencal
+        religion = orthodox
+        size = 3950
+    }
+
+    soldiers = {
+        culture = provencal
+        religion = orthodox
+        size = 1100
+    }
+
+    farmers = {
+        culture = provencal
+        religion = orthodox
+        size = 20950
+    }
+}
+#Frejus (132000/33000 POPS)
+471 = {
+	officers = {
+		culture = north_italian
+		religion = orthodox
+		size = 50
+	}
+
+	bureaucrats = {
+		culture = north_italian
+		religion = orthodox
+		size = 100
+	}
+
+	clergymen = {
+		culture = north_italian
+		religion = orthodox
+		size = 150
+	}
+
+	soldiers = {
+		culture = north_italian
+		religion = orthodox
+		size = 700
+	}
+
+	artisans = {
+		culture = north_italian
+		religion = orthodox
+   		size = 1000
+	}
+
+	farmers = {
+		culture = north_italian
+		religion = orthodox
+		size = 18000
+	}
+
+    aristocrats = {
+        culture = provencal
+        religion = orthodox
+        size = 300
+    }
+
+    clergymen = {
+        culture = provencal
+        religion = orthodox
+        size = 350
+    }
+
+    artisans = {
+        culture = provencal
+        religion = orthodox
+        size = 1600
+    }
+
+    soldiers = {
+        culture = provencal
+        religion = orthodox
+        size = 350
+    }
+
+    farmers = {
+        culture = provencal
+        religion = orthodox
+        size = 10400
+    }
+}
+#Nice (Sardinian until 1860) (170800/42700 POPS)
+472 = {
+    aristocrats = {
+        culture = north_italian
+        religion = orthodox
+        size = 450
+    }
+
+    clergymen = {
+        culture = north_italian
+        religion = orthodox
+        size = 425
+    }
+
+    artisans = {
+        culture = north_italian
+        religion = orthodox
+        size = 6000
+    }
+
+    soldiers = {
+        culture = north_italian
+        religion = orthodox
+        size = 1100
+    }
+
+    farmers = {
+        culture = north_italian
+        religion = orthodox
+        size = 34825
+    }
+}
+#Corsica Region (210000)
+#Corsica (210000/52500 POPS)
+473 = {
+    aristocrats = {
+        culture = sardinian
+        religion = orthodox
+        size = 647
+    }
+
+    officers = {
+        culture = sardinian
+        religion = orthodox
+        size = 117
+    }
+
+    bureaucrats = {
+        culture = sardinian
+        religion = orthodox
+        size = 588
+    }
+
+    clergymen = {
+        culture = sardinian
+        religion = orthodox
+        size = 588
+    }
+
+    artisans = {
+        culture = sardinian
+        religion = orthodox
+        size = 1765
+    }
+
+    artisans = {
+        culture = sardinian
+        religion = orthodox
+        size = 1177
+    }
+
+    soldiers = {
+        culture = sardinian
+        religion = orthodox
+        size = 1942
+    }
+
+    farmers = {
+        culture = sardinian
+        religion = orthodox
+        size = 49198
+    }
+
+    farmers = {
+        culture = sardinian
+        religion = orthodox
+        size = 1177
+    }
+}

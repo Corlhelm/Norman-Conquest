@@ -1,0 +1,7 @@
+owner = ALO
+controller = ALO
+add_core = SEN
+colonial = 2
+trade_goods = tobacco
+life_rating = 32
+

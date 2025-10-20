@@ -1,0 +1,6 @@
+owner = LIG
+controller = LIG
+add_core = LIG
+naval_base = 1
+trade_goods = grain
+life_rating = 35

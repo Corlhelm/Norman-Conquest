@@ -1,0 +1,21 @@
+political_decisions = {	
+	retake_judea = {
+		potential = {
+			NOT = {has_country_flag = judea_reclaimed}
+			OR = {
+				tag = ISR
+			}
+		}
+		allow = {
+			war = no
+			OR = {
+				owns = 917
+			}
+		}
+		effect = { 
+			capital = 917
+			EGY_921 = {add_core = ISR}
+			set_country_flag = judea_reclaimed
+		}
+	}
+}

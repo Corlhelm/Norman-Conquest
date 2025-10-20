@@ -1,0 +1,7 @@
+owner = AZI
+controller = AZI
+add_core = AZI
+add_core = INC
+trade_goods = timber
+life_rating = 35
+

@@ -1,0 +1,13 @@
+owner = NLI
+controller = NLI 
+add_core = NLI 
+add_core = NBE
+trade_goods = cotton
+life_rating = 35
+1861.1.1 = {
+	controller = CSA
+	owner = CSA
+	add_core = CSA
+}
+1861.1.1 = { railroad = 3 }
+

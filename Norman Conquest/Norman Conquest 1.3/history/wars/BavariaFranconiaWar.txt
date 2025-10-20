@@ -1,0 +1,17 @@
+name = "War of Maselway Betrayal"
+
+1835.5.23 = {
+    add_attacker = BAV
+    add_defender = FRC
+
+    war_goal = {
+        casus_belli = humiliate
+        actor = BAV
+        receiver = FRC
+    }
+    war_goal = {
+        casus_belli = humiliate
+        actor = FRC
+        receiver = BAV
+    }
+}

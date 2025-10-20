@@ -1,0 +1,96 @@
+#Mauritius - 98700
+#ruled by Britain 1836
+#Mauritius (98000/24500 POPS)
+2125 = {
+    bureaucrats = {
+        culture = english
+        religion = orthodox
+        size = 20
+    }
+
+    clergymen = {
+        culture = english
+        religion = orthodox
+        size = 25
+    }
+
+    artisans = {
+        culture = english
+        religion = orthodox
+        size = 130
+    }
+
+    soldiers = {
+        culture = english
+        religion = orthodox
+        size = 25
+    }
+
+    aristocrats = {
+        culture = french
+        religion = orthodox
+        size = 50
+    }
+
+    bureaucrats = {
+        culture = french
+        religion = orthodox
+        size = 30
+    }
+
+    artisans = {
+        culture = french
+        religion = orthodox
+        size = 180
+    }
+
+    clergymen = {
+        culture = french
+        religion = orthodox
+        size = 20
+    }
+
+    soldiers = {
+        culture = french
+        religion = orthodox
+        size = 20
+    }
+
+    farmers = {
+        culture = french
+        religion = orthodox
+        size = 200
+    }
+
+    clergymen = {
+        culture = malagasy
+        religion = orthodox
+        size = 125
+    }
+
+    artisans = {
+        culture = malagasy
+        religion = orthodox
+        size = 1100
+    }
+
+    soldiers = {
+        culture = malagasy
+        religion = orthodox
+        size = 250
+    }
+
+    farmers = {
+        culture = malagasy
+        religion = orthodox
+        size = 22375
+    }
+}
+#Diego Garcia (700/175 POPS) #remains under British Rule
+2128 = {
+    farmers = {
+        culture = malagasy
+        religion = orthodox
+        size = 175
+    }
+}

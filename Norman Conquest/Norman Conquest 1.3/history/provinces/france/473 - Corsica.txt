@@ -1,0 +1,6 @@
+owner = APR
+controller = APR
+add_core = SAD
+trade_goods = fish
+life_rating = 37
+

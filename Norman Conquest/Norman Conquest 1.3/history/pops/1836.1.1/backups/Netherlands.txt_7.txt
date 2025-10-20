@@ -1,0 +1,761 @@
+#Holland & Zeeland Region - 1353000
+#Amsterdam (464000/116000 POPS)
+375 = {
+    clergymen = {
+        culture = ashkenazi
+        religion = orthodox
+        size = 165
+    }
+
+    clerks = {
+        culture = ashkenazi
+        religion = orthodox
+        size = 165
+    }
+
+    craftsmen = {
+        culture = ashkenazi
+        religion = orthodox
+        size = 1485
+    }
+
+    artisans = {
+        culture = ashkenazi
+        religion = orthodox
+        size = 9735
+    }
+
+    aristocrats = {
+        culture = dutch
+        religion = orthodox
+        size = 857
+    }
+
+    officers = {
+        culture = dutch
+        religion = orthodox
+        size = 83
+    }
+
+    bureaucrats = {
+        culture = dutch
+        religion = orthodox
+        size = 13734
+    }
+
+    clergymen = {
+        culture = dutch
+        religion = orthodox
+        size = 943
+    }
+
+    artisans = {
+        culture = dutch
+        religion = orthodox
+        size = 17167
+    }
+
+    artisans = {
+        culture = dutch
+        religion = orthodox
+        size = 17167
+    }
+
+    artisans = {
+        culture = dutch
+        religion = orthodox
+        size = 17167
+    }
+
+    artisans = {
+        culture = dutch
+        religion = orthodox
+        size = 15622
+    }
+
+    clerks = {
+        culture = dutch
+        religion = orthodox
+        size = 170
+    }
+
+    craftsmen = {
+        culture = dutch
+        religion = orthodox
+        size = 6694
+    }
+
+    soldiers = {
+        culture = dutch
+        religion = orthodox
+        size = 1815
+    }
+
+    farmers = {
+        culture = dutch
+        religion = orthodox
+        size = 101634
+    }
+
+    craftsmen = {
+        culture = dutch
+        religion = orthodox
+        size = 170
+    }
+
+    artisans = {
+        culture = dutch
+        religion = orthodox
+        size = 4977
+    }
+}
+#Rotterdam (567000/141750 POPS)
+376 = {
+    aristocrats = {
+        culture = dutch
+        religion = orthodox
+        size = 1286
+    }
+
+    clergymen = {
+        culture = dutch
+        religion = orthodox
+        size = 1071
+    }
+
+    artisans = {
+        culture = dutch
+        religion = orthodox
+        size = 17167
+    }
+
+    artisans = {
+        culture = dutch
+        religion = orthodox
+        size = 11501
+    }
+
+    craftsmen = {
+        culture = dutch
+        religion = orthodox
+        size = 80117
+    }
+
+    soldiers = {
+        culture = dutch
+        religion = orthodox
+        size = 2062
+    }
+
+    farmers = {
+        culture = dutch
+        religion = orthodox
+        size = 134124
+    }
+
+    craftsmen = {
+        culture = ashkenazi
+        religion = orthodox
+        size = 330
+    }
+
+    artisans = {
+        culture = ashkenazi
+        religion = orthodox
+        size = 2145
+    }
+
+    artisans = {
+        culture = dutch
+        religion = orthodox
+        size = 1888
+    }
+}
+#Utrecht (152000/38000 POPS)
+377 = {
+    aristocrats = {
+        culture = dutch
+        religion = orthodox
+        size = 513
+    }
+
+    clergymen = {
+        culture = dutch
+        religion = orthodox
+        size = 378
+    }
+
+    artisans = {
+        culture = dutch
+        religion = orthodox
+        size = 17167
+    }
+
+    artisans = {
+        culture = dutch
+        religion = orthodox
+        size = 1715
+    }
+
+    craftsmen = {
+        culture = dutch
+        religion = orthodox
+        size = 1715
+    }
+
+    soldiers = {
+        culture = dutch
+        religion = orthodox
+        size = 1815
+    }
+
+    farmers = {
+        culture = dutch
+        religion = orthodox
+        size = 42102
+    }
+}
+#Middelburg (170000/42500 POPS)
+378 = {
+    aristocrats = {
+        culture = dutch
+        religion = orthodox
+        size = 513
+    }
+
+    clergymen = {
+        culture = dutch
+        religion = orthodox
+        size = 342
+    }
+
+    artisans = {
+        culture = dutch
+        religion = orthodox
+        size = 2918
+    }
+
+    soldiers = {
+        culture = dutch
+        religion = orthodox
+        size = 1815
+    }
+
+    farmers = {
+        culture = dutch
+        religion = orthodox
+        size = 64036
+    }
+
+    artisans = {
+        culture = dutch
+        religion = orthodox
+        size = 256
+    }
+
+    farmers = {
+        culture = dutch
+        religion = orthodox
+        size = 1888
+    }
+}
+#Limburg-Gelderland Region - 979400
+#Eindhoven (230000/57500 POPS)
+379 = {
+    artisans = {
+        culture = ashkenazi
+        religion = orthodox
+        size = 412
+    }
+
+    aristocrats = {
+        culture = dutch
+        religion = orthodox
+        size = 685
+    }
+
+    officers = {
+        culture = dutch
+        religion = orthodox
+        size = 83
+    }
+
+    bureaucrats = {
+        culture = dutch
+        religion = orthodox
+        size = 857
+    }
+
+    clergymen = {
+        culture = dutch
+        religion = orthodox
+        size = 513
+    }
+
+    artisans = {
+        culture = dutch
+        religion = orthodox
+        size = 3689
+    }
+
+    soldiers = {
+        culture = dutch
+        religion = orthodox
+        size = 1815
+    }
+
+    farmers = {
+        culture = dutch
+        religion = orthodox
+        size = 186846
+    }
+
+    clergymen = {
+        culture = dutch
+        religion = orthodox
+        size = 83
+    }
+
+    artisans = {
+        culture = dutch
+        religion = orthodox
+        size = 256
+    }
+
+    farmers = {
+        culture = dutch
+        religion = orthodox
+        size = 5148
+    }
+}
+#Breda (173200/43300 POPS)
+380 = {
+    aristocrats = {
+        culture = dutch
+        religion = orthodox
+        size = 513
+    }
+
+    clergymen = {
+        culture = dutch
+        religion = orthodox
+        size = 342
+    }
+
+    artisans = {
+        culture = dutch
+        religion = orthodox
+        size = 6436
+    }
+
+    soldiers = {
+        culture = dutch
+        religion = orthodox
+        size = 1815
+    }
+
+    labourers = {
+        culture = dutch
+        religion = orthodox
+        size = 59600
+    }
+}
+#Maastricht (164200/41050 POPS)
+381 = {
+    aristocrats = {
+        culture = dutch
+        religion = orthodox
+        size = 513
+    }
+
+    clergymen = {
+        culture = dutch
+        religion = orthodox
+        size = 342
+    }
+
+    artisans = {
+        culture = dutch
+        religion = orthodox
+        size = 6866
+    }
+
+    clerks = {
+        culture = dutch
+        religion = orthodox
+        size = 342
+    }
+
+    craftsmen = {
+        culture = dutch
+        religion = orthodox
+        size = 6866
+    }
+
+    soldiers = {
+        culture = dutch
+        religion = orthodox
+        size = 1815
+    }
+
+    farmers = {
+        culture = dutch
+        religion = orthodox
+        size = 52103
+    }
+
+    farmers = {
+        culture = dutch
+        religion = orthodox
+        size = 1888
+    }
+}
+#Arnhem (412000/103000 POPS)
+382 = {
+    artisans = {
+        culture = ashkenazi
+        religion = orthodox
+        size = 412
+    }
+
+    aristocrats = {
+        culture = dutch
+        religion = orthodox
+        size = 656
+    }
+
+    bureaucrats = {
+        culture = dutch
+        religion = orthodox
+        size = 629
+    }
+
+    clergymen = {
+        culture = dutch
+        religion = orthodox
+        size = 428
+    }
+
+    artisans = {
+        culture = dutch
+        religion = orthodox
+        size = 2573
+    }
+
+    craftsmen = {
+        culture = dutch
+        religion = orthodox
+        size = 2573
+    }
+
+    soldiers = {
+        culture = dutch
+        religion = orthodox
+        size = 907
+    }
+
+    farmers = {
+        culture = dutch
+        religion = orthodox
+        size = 34936
+    }
+
+    clergymen = {
+        culture = rheinish
+        religion = orthodox
+        size = 44
+    }
+
+    craftsmen = {
+        culture = rheinish
+        religion = orthodox
+        size = 209
+    }
+
+    farmers = {
+        culture = rheinish
+        religion = orthodox
+        size = 2640
+    }
+}
+3257 = {
+    artisans = {
+        culture = ashkenazi
+        religion = orthodox
+        size = 412
+    }
+
+    aristocrats = {
+        culture = dutch
+        religion = orthodox
+        size = 656
+    }
+
+    bureaucrats = {
+        culture = dutch
+        religion = orthodox
+        size = 629
+    }
+
+    clergymen = {
+        culture = dutch
+        religion = orthodox
+        size = 428
+    }
+
+    artisans = {
+        culture = dutch
+        religion = orthodox
+        size = 2573
+    }
+
+    craftsmen = {
+        culture = dutch
+        religion = orthodox
+        size = 2573
+    }
+
+    soldiers = {
+        culture = dutch
+        religion = orthodox
+        size = 907
+    }
+
+    farmers = {
+        culture = dutch
+        religion = orthodox
+        size = 34936
+    }
+
+    clergymen = {
+        culture = rheinish
+        religion = orthodox
+        size = 44
+    }
+
+    craftsmen = {
+        culture = rheinish
+        religion = orthodox
+        size = 209
+    }
+
+    farmers = {
+        culture = rheinish
+        religion = orthodox
+        size = 2640
+    }
+}
+#Friesland-Groningen Region : 713800
+#Groningen (186600/46650 POPS)
+383 = {
+    artisans = {
+        culture = ashkenazi
+        religion = orthodox
+        size = 412
+    }
+
+    aristocrats = {
+        culture = dutch
+        religion = orthodox
+        size = 513
+    }
+
+    officers = {
+        culture = dutch
+        religion = orthodox
+        size = 256
+    }
+
+    bureaucrats = {
+        culture = dutch
+        religion = orthodox
+        size = 6866
+    }
+
+    clergymen = {
+        culture = dutch
+        religion = orthodox
+        size = 342
+    }
+
+    artisans = {
+        culture = dutch
+        religion = orthodox
+        size = 12016
+    }
+
+    soldiers = {
+        culture = dutch
+        religion = orthodox
+        size = 6600
+    }
+
+    farmers = {
+        culture = dutch
+        religion = orthodox
+        size = 60859
+    }
+
+    labourers = {
+        culture = rheinish
+        religion = orthodox
+        size = 1815
+    }
+}
+#Zwolle (238000/59500 POPS)
+384 = {
+    aristocrats = {
+        culture = dutch
+        religion = orthodox
+        size = 428
+    }
+
+    clergymen = {
+        culture = dutch
+        religion = orthodox
+        size = 256
+    }
+
+    artisans = {
+        culture = dutch
+        religion = orthodox
+        size = 3346
+    }
+
+    soldiers = {
+        culture = dutch
+        religion = orthodox
+        size = 907
+    }
+
+    farmers = {
+        culture = dutch
+        religion = orthodox
+        size = 36739
+    }
+
+    artisans = {
+        culture = rheinish
+        religion = orthodox
+        size = 82
+    }
+
+    farmers = {
+        culture = rheinish
+        religion = orthodox
+        size = 742
+    }
+}
+3256 = {
+    aristocrats = {
+        culture = dutch
+        religion = orthodox
+        size = 428
+    }
+
+    clergymen = {
+        culture = dutch
+        religion = orthodox
+        size = 256
+    }
+
+    artisans = {
+        culture = dutch
+        religion = orthodox
+        size = 3346
+    }
+
+    soldiers = {
+        culture = dutch
+        religion = orthodox
+        size = 907
+    }
+
+    farmers = {
+        culture = dutch
+        religion = orthodox
+        size = 36739
+    }
+
+    artisans = {
+        culture = rheinish
+        religion = orthodox
+        size = 82
+    }
+
+    farmers = {
+        culture = rheinish
+        religion = orthodox
+        size = 742
+    }
+}
+#Leeuwarden (209200/52300 POPS)
+385 = {
+    aristocrats = {
+        culture = dutch
+        religion = orthodox
+        size = 513
+    }
+
+    clergymen = {
+        culture = dutch
+        religion = orthodox
+        size = 470
+    }
+
+    artisans = {
+        culture = dutch
+        religion = orthodox
+        size = 10299
+    }
+
+    soldiers = {
+        culture = dutch
+        religion = orthodox
+        size = 1815
+    }
+
+    farmers = {
+        culture = dutch
+        religion = orthodox
+        size = 76782
+    }
+}
+#Assen (80000/20000 POPS)
+386 = {
+    aristocrats = {
+        culture = dutch
+        religion = orthodox
+        size = 256
+    }
+
+    clergymen = {
+        culture = dutch
+        religion = orthodox
+        size = 170
+    }
+
+    artisans = {
+        culture = dutch
+        religion = orthodox
+        size = 1888
+    }
+
+    soldiers = {
+        culture = dutch
+        religion = orthodox
+        size = 1815
+    }
+
+    farmers = {
+        culture = dutch
+        religion = orthodox
+        size = 28755
+    }
+
+    farmers = {
+        culture = rheinish
+        religion = orthodox
+        size = 1815
+    }
+}

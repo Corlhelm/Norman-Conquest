@@ -1,0 +1,5 @@
+owner = OBM
+controller = OBM
+add_core = OBM
+trade_goods = fish
+life_rating = 32

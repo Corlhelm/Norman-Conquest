@@ -1,0 +1,440 @@
+#Quito Region (512000)
+#Ruled by Ecuador 1836
+#Quito (304000/76000 POPS)
+2279 = {
+    aristocrats = {
+        culture = quechua
+        religion = orthodox
+        size = 3667
+    }
+
+    bureaucrats = {
+        culture = quechua
+        religion = orthodox
+        size = 472
+    }
+
+    officers = {
+        culture = quechua
+        religion = orthodox
+        size = 352
+    }
+
+    clergymen = {
+        culture = quechua
+        religion = orthodox
+        size = 1418
+    }
+
+    artisans = {
+        culture = quechua
+        religion = orthodox
+        size = 13960
+    }
+
+    soldiers = {
+        culture = quechua
+        religion = orthodox
+        size = 2763
+    }
+
+    farmers = {
+        culture = quechua
+        religion = orthodox
+        size = 51112
+    }
+
+    clergymen = {
+        culture = quechua
+        religion = orthodox
+        size = 412
+    }
+
+    artisans = {
+        culture = quechua
+        religion = orthodox
+        size = 9700
+    }
+
+    soldiers = {
+        culture = quechua
+        religion = orthodox
+        size = 2763
+    }
+
+    farmers = {
+        culture = quechua
+        religion = orthodox
+        size = 94003
+    }
+}
+#Zamora (176000/44000 POPS)
+2283 = {
+    aristocrats = {
+        culture = quechua
+        religion = orthodox
+        size = 2128
+    }
+
+    clergymen = {
+        culture = quechua
+        religion = orthodox
+        size = 648
+    }
+
+    artisans = {
+        culture = quechua
+        religion = orthodox
+        size = 1063
+    }
+
+    soldiers = {
+        culture = quechua
+        religion = orthodox
+        size = 249
+    }
+
+    farmers = {
+        culture = quechua
+        religion = orthodox
+        size = 17212
+    }
+
+    clergymen = {
+        culture = quechua
+        religion = orthodox
+        size = 412
+    }
+
+    artisans = {
+        culture = quechua
+        religion = orthodox
+        size = 4140
+    }
+
+    soldiers = {
+        culture = quechua
+        religion = orthodox
+        size = 2763
+    }
+
+    farmers = {
+        culture = quechua
+        religion = orthodox
+        size = 75189
+    }
+}
+#Tena (32000/8000 POPS)
+2284 = {
+    aristocrats = {
+        culture = quechua
+        religion = orthodox
+        size = 235
+    }
+
+    clergymen = {
+        culture = quechua
+        religion = orthodox
+        size = 175
+    }
+
+    artisans = {
+        culture = quechua
+        religion = orthodox
+        size = 352
+    }
+
+    soldiers = {
+        culture = quechua
+        religion = orthodox
+        size = 124
+    }
+
+    farmers = {
+        culture = quechua
+        religion = orthodox
+        size = 6208
+    }
+
+    clergymen = {
+        culture = quechua
+        religion = orthodox
+        size = 57
+    }
+
+    artisans = {
+        culture = quechua
+        religion = orthodox
+        size = 235
+    }
+
+    soldiers = {
+        culture = quechua
+        religion = orthodox
+        size = 60
+    }
+
+    farmers = {
+        culture = quechua
+        religion = orthodox
+        size = 4377
+    }
+
+    aristocrats = {
+        culture = quechua
+        religion = orthodox
+        size = 117
+    }
+
+    clergymen = {
+        culture = quechua
+        religion = orthodox
+        size = 175
+    }
+
+    artisans = {
+        culture = quechua
+        religion = orthodox
+        size = 352
+    }
+
+    soldiers = {
+        culture = quechua
+        religion = orthodox
+        size = 60
+    }
+
+    farmers = {
+        culture = quechua
+        religion = orthodox
+        size = 6388
+    }
+}
+#Guayaquil Region (328000)
+#Ruled by Ecuador 1836
+#Guayaquil (80000/20000 POPS)
+2280 = {
+    aristocrats = {
+        culture = quechua
+        religion = orthodox
+        size = 1063
+    }
+
+    bureaucrats = {
+        culture = quechua
+        religion = orthodox
+        size = 235
+    }
+
+    officers = {
+        culture = quechua
+        religion = orthodox
+        size = 235
+    }
+
+    clergymen = {
+        culture = quechua
+        religion = orthodox
+        size = 412
+    }
+
+    artisans = {
+        culture = quechua
+        religion = orthodox
+        size = 2011
+    }
+
+    soldiers = {
+        culture = quechua
+        religion = orthodox
+        size = 437
+    }
+
+    farmers = {
+        culture = quechua
+        religion = orthodox
+        size = 35848
+    }
+
+    clergymen = {
+        culture = quechua
+        religion = orthodox
+        size = 117
+    }
+
+    artisans = {
+        culture = quechua
+        religion = orthodox
+        size = 352
+    }
+
+    soldiers = {
+        culture = quechua
+        religion = orthodox
+        size = 124
+    }
+
+    farmers = {
+        culture = quechua
+        religion = orthodox
+        size = 4257
+    }
+
+    slaves = {
+        culture = quechua
+        religion = orthodox
+        size = 2601
+    }
+}
+#Esmereldas (88000/22000 POPS)
+2281 = {
+    aristocrats = {
+        culture = quechua
+        religion = orthodox
+        size = 1063
+    }
+
+    clergymen = {
+        culture = quechua
+        religion = orthodox
+        size = 412
+    }
+
+    artisans = {
+        culture = quechua
+        religion = orthodox
+        size = 828
+    }
+
+    soldiers = {
+        culture = quechua
+        religion = orthodox
+        size = 185
+    }
+
+    farmers = {
+        culture = quechua
+        religion = orthodox
+        size = 16089
+    }
+
+    clergymen = {
+        culture = quechua
+        religion = orthodox
+        size = 175
+    }
+
+    artisans = {
+        culture = quechua
+        religion = orthodox
+        size = 1773
+    }
+
+    soldiers = {
+        culture = quechua
+        religion = orthodox
+        size = 374
+    }
+
+    farmers = {
+        culture = quechua
+        religion = orthodox
+        size = 14256
+    }
+
+    slaves = {
+        culture = quechua
+        religion = orthodox
+        size = 18931
+    }
+}
+#Loja (160000/40000 POPS)
+2282 = {
+    aristocrats = {
+        culture = quechua
+        religion = orthodox
+        size = 1951
+    }
+
+    clergymen = {
+        culture = quechua
+        religion = orthodox
+        size = 648
+    }
+
+    artisans = {
+        culture = quechua
+        religion = orthodox
+        size = 1773
+    }
+
+    soldiers = {
+        culture = quechua
+        religion = orthodox
+        size = 374
+    }
+
+    farmers = {
+        culture = quechua
+        religion = orthodox
+        size = 30763
+    }
+
+    clergymen = {
+        culture = quechua
+        religion = orthodox
+        size = 235
+    }
+
+    artisans = {
+        culture = quechua
+        religion = orthodox
+        size = 2956
+    }
+
+    soldiers = {
+        culture = quechua
+        religion = orthodox
+        size = 626
+    }
+
+    farmers = {
+        culture = quechua
+        religion = orthodox
+        size = 55372
+    }
+}
+#Galapagos Region (300)
+#Ruled by Ecuador 1836
+#Galapagos (300/75 POPS)
+2285 = {
+    bureaucrats = {
+        culture = quechua
+        religion = orthodox
+        size = 0
+    }
+
+    clergymen = {
+        culture = quechua
+        religion = orthodox
+        size = 0
+    }
+
+    artisans = {
+        culture = quechua
+        religion = orthodox
+        size = 2
+    }
+
+    soldiers = {
+        culture = quechua
+        religion = orthodox
+        size = 25
+    }
+
+    farmers = {
+        culture = quechua
+        religion = orthodox
+        size = 44
+    }
+}

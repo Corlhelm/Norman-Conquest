@@ -1,0 +1,1778 @@
+#Gezira Region (1152000)
+#under the rule of Egypt in 1836
+#Khartoum (344000/86000 POPS)
+1827 = {
+    aristocrats = {
+        culture = afro_asiatic
+        religion = orthodox
+        size = 747
+    }
+
+    bureaucrats = {
+        culture = afro_asiatic
+        religion = orthodox
+        size = 46
+    }
+
+    officers = {
+        culture = afro_asiatic
+        religion = orthodox
+        size = 126
+    }
+
+    clergymen = {
+        culture = afro_asiatic
+        religion = orthodox
+        size = 488
+    }
+
+    artisans = {
+        culture = afro_asiatic
+        religion = orthodox
+        size = 2443
+    }
+
+    soldiers = {
+        culture = afro_asiatic
+        religion = orthodox
+        size = 4600
+    }
+
+    farmers = {
+        culture = afro_asiatic
+        religion = orthodox
+        size = 40422
+    }
+
+    bureaucrats = {
+        culture = afro_asiatic
+        religion = orthodox
+        size = 57
+    }
+
+    officers = {
+        culture = afro_asiatic
+        religion = orthodox
+        size = 172
+    }
+
+    soldiers = {
+        culture = afro_asiatic
+        religion = orthodox
+        size = 345
+    }
+
+    aristocrats = {
+        culture = afro_asiatic
+        religion = orthodox
+        size = 316
+    }
+
+    clergymen = {
+        culture = afro_asiatic
+        religion = orthodox
+        size = 172
+    }
+
+    artisans = {
+        culture = afro_asiatic
+        religion = orthodox
+        size = 920
+    }
+
+    soldiers = {
+        culture = afro_asiatic
+        religion = orthodox
+        size = 143
+    }
+
+    farmers = {
+        culture = afro_asiatic
+        religion = orthodox
+        size = 16847
+    }
+
+    slaves = {
+        culture = afro_asiatic
+        religion = orthodox
+        size = 25300
+    }
+
+    slaves = {
+        culture = afro_asiatic
+        religion = orthodox
+        size = 5750
+    }
+}
+#Wadi Madani (136000/34000 POPS)
+1828 = {
+    aristocrats = {
+        culture = afro_asiatic
+        religion = orthodox
+        size = 431
+    }
+
+    clergymen = {
+        culture = afro_asiatic
+        religion = orthodox
+        size = 258
+    }
+
+    artisans = {
+        culture = afro_asiatic
+        religion = orthodox
+        size = 1322
+    }
+
+    soldiers = {
+        culture = afro_asiatic
+        religion = orthodox
+        size = 1265
+    }
+
+    farmers = {
+        culture = afro_asiatic
+        religion = orthodox
+        size = 23287
+    }
+
+    slaves = {
+        culture = afro_asiatic
+        religion = orthodox
+        size = 8050
+    }
+
+    slaves = {
+        culture = afro_asiatic
+        religion = orthodox
+        size = 4600
+    }
+}
+#Kassala (252000/63000 POPS)
+1829 = {
+    aristocrats = {
+        culture = afro_asiatic
+        religion = orthodox
+        size = 460
+    }
+
+    clergymen = {
+        culture = afro_asiatic
+        religion = orthodox
+        size = 258
+    }
+
+    artisans = {
+        culture = afro_asiatic
+        religion = orthodox
+        size = 1322
+    }
+
+    soldiers = {
+        culture = afro_asiatic
+        religion = orthodox
+        size = 2415
+    }
+
+    farmers = {
+        culture = afro_asiatic
+        religion = orthodox
+        size = 22108
+    }
+
+    aristocrats = {
+        culture = afro_asiatic
+        religion = orthodox
+        size = 776
+    }
+
+    clergymen = {
+        culture = afro_asiatic
+        religion = orthodox
+        size = 402
+    }
+
+    artisans = {
+        culture = afro_asiatic
+        religion = orthodox
+        size = 1667
+    }
+
+    soldiers = {
+        culture = afro_asiatic
+        religion = orthodox
+        size = 316
+    }
+
+    farmers = {
+        culture = afro_asiatic
+        religion = orthodox
+        size = 27858
+    }
+
+    slaves = {
+        culture = afro_asiatic
+        religion = orthodox
+        size = 10350
+    }
+
+    aristocrats = {
+        culture = afro_asiatic
+        religion = orthodox
+        size = 86
+    }
+
+    clergymen = {
+        culture = afro_asiatic
+        religion = orthodox
+        size = 57
+    }
+
+    artisans = {
+        culture = afro_asiatic
+        religion = orthodox
+        size = 230
+    }
+
+    soldiers = {
+        culture = afro_asiatic
+        religion = orthodox
+        size = 57
+    }
+
+    farmers = {
+        culture = afro_asiatic
+        religion = orthodox
+        size = 4168
+    }
+}
+#Sennar (160000/40000 POPS)
+1830 = {
+    aristocrats = {
+        culture = afro_asiatic
+        religion = orthodox
+        size = 546
+    }
+
+    clergymen = {
+        culture = afro_asiatic
+        religion = orthodox
+        size = 287
+    }
+
+    artisans = {
+        culture = afro_asiatic
+        religion = orthodox
+        size = 1552
+    }
+
+    soldiers = {
+        culture = afro_asiatic
+        religion = orthodox
+        size = 1265
+    }
+
+    farmers = {
+        culture = afro_asiatic
+        religion = orthodox
+        size = 25213
+    }
+
+    aristocrats = {
+        culture = afro_asiatic
+        religion = orthodox
+        size = 86
+    }
+
+    clergymen = {
+        culture = afro_asiatic
+        religion = orthodox
+        size = 57
+    }
+
+    artisans = {
+        culture = afro_asiatic
+        religion = orthodox
+        size = 287
+    }
+
+    soldiers = {
+        culture = afro_asiatic
+        religion = orthodox
+        size = 57
+    }
+
+    farmers = {
+        culture = afro_asiatic
+        religion = orthodox
+        size = 5318
+    }
+
+    slaves = {
+        culture = afro_asiatic
+        religion = orthodox
+        size = 2300
+    }
+
+    aristocrats = {
+        culture = afro_asiatic
+        religion = orthodox
+        size = 172
+    }
+
+    clergymen = {
+        culture = afro_asiatic
+        religion = orthodox
+        size = 86
+    }
+
+    artisans = {
+        culture = afro_asiatic
+        religion = orthodox
+        size = 460
+    }
+
+    soldiers = {
+        culture = afro_asiatic
+        religion = orthodox
+        size = 86
+    }
+
+    farmers = {
+        culture = afro_asiatic
+        religion = orthodox
+        size = 8395
+    }
+}
+#Rabak (128000/32000 POPS)
+1831 = {
+    aristocrats = {
+        culture = afro_asiatic
+        religion = orthodox
+        size = 402
+    }
+
+    clergymen = {
+        culture = afro_asiatic
+        religion = orthodox
+        size = 230
+    }
+
+    artisans = {
+        culture = afro_asiatic
+        religion = orthodox
+        size = 1121
+    }
+
+    soldiers = {
+        culture = afro_asiatic
+        religion = orthodox
+        size = 1265
+    }
+
+    farmers = {
+        culture = afro_asiatic
+        religion = orthodox
+        size = 20096
+    }
+
+    aristocrats = {
+        culture = afro_asiatic
+        religion = orthodox
+        size = 172
+    }
+
+    clergymen = {
+        culture = afro_asiatic
+        religion = orthodox
+        size = 86
+    }
+
+    artisans = {
+        culture = afro_asiatic
+        religion = orthodox
+        size = 460
+    }
+
+    soldiers = {
+        culture = afro_asiatic
+        religion = orthodox
+        size = 86
+    }
+
+    farmers = {
+        culture = afro_asiatic
+        religion = orthodox
+        size = 8366
+    }
+
+    slaves = {
+        culture = afro_asiatic
+        religion = orthodox
+        size = 4600
+    }
+}
+#Fashoda (132000/33000 POPS)
+1832 = {
+    aristocrats = {
+        culture = afro_asiatic
+        religion = orthodox
+        size = 316
+    }
+
+    clergymen = {
+        culture = afro_asiatic
+        religion = orthodox
+        size = 172
+    }
+
+    artisans = {
+        culture = afro_asiatic
+        religion = orthodox
+        size = 862
+    }
+
+    soldiers = {
+        culture = afro_asiatic
+        religion = orthodox
+        size = 172
+    }
+
+    farmers = {
+        culture = afro_asiatic
+        religion = orthodox
+        size = 15726
+    }
+
+    aristocrats = {
+        culture = afro_asiatic
+        religion = orthodox
+        size = 143
+    }
+
+    clergymen = {
+        culture = afro_asiatic
+        religion = orthodox
+        size = 86
+    }
+
+    artisans = {
+        culture = afro_asiatic
+        religion = orthodox
+        size = 402
+    }
+
+    soldiers = {
+        culture = afro_asiatic
+        religion = orthodox
+        size = 86
+    }
+
+    farmers = {
+        culture = afro_asiatic
+        religion = orthodox
+        size = 7331
+    }
+
+    aristocrats = {
+        culture = afro_asiatic
+        religion = orthodox
+        size = 230
+    }
+
+    clergymen = {
+        culture = afro_asiatic
+        religion = orthodox
+        size = 115
+    }
+
+    artisans = {
+        culture = afro_asiatic
+        religion = orthodox
+        size = 632
+    }
+
+    soldiers = {
+        culture = afro_asiatic
+        religion = orthodox
+        size = 143
+    }
+
+    farmers = {
+        culture = afro_asiatic
+        religion = orthodox
+        size = 10378
+    }
+}
+#Red Sea Region (108000) #see Egypt.txt for balance of the region
+#under the rule of Egypt in 1836
+#Suakin (60000/15000 POPS) #now part of Sudan
+1833 = {
+    aristocrats = {
+        culture = afro_asiatic
+        religion = orthodox
+        size = 86
+    }
+
+    bureaucrats = {
+        culture = afro_asiatic
+        religion = orthodox
+        size = 28
+    }
+
+    officers = {
+        culture = afro_asiatic
+        religion = orthodox
+        size = 28
+    }
+
+    clergymen = {
+        culture = afro_asiatic
+        religion = orthodox
+        size = 57
+    }
+
+    artisans = {
+        culture = afro_asiatic
+        religion = orthodox
+        size = 230
+    }
+
+    soldiers = {
+        culture = afro_asiatic
+        religion = orthodox
+        size = 57
+    }
+
+    farmers = {
+        culture = afro_asiatic
+        religion = orthodox
+        size = 4111
+    }
+
+    aristocrats = {
+        culture = afro_asiatic
+        religion = orthodox
+        size = 143
+    }
+
+    clergymen = {
+        culture = afro_asiatic
+        religion = orthodox
+        size = 86
+    }
+
+    artisans = {
+        culture = afro_asiatic
+        religion = orthodox
+        size = 402
+    }
+
+    soldiers = {
+        culture = afro_asiatic
+        religion = orthodox
+        size = 86
+    }
+
+    farmers = {
+        culture = afro_asiatic
+        religion = orthodox
+        size = 7331
+    }
+
+    aristocrats = {
+        culture = afro_asiatic
+        religion = orthodox
+        size = 28
+    }
+
+    clergymen = {
+        culture = afro_asiatic
+        religion = orthodox
+        size = 57
+    }
+
+    artisans = {
+        culture = afro_asiatic
+        religion = orthodox
+        size = 115
+    }
+
+    soldiers = {
+        culture = afro_asiatic
+        religion = orthodox
+        size = 28
+    }
+
+    farmers = {
+        culture = afro_asiatic
+        religion = orthodox
+        size = 2070
+    }
+
+    slaves = {
+        culture = afro_asiatic
+        religion = orthodox
+        size = 2300
+    }
+}
+#Halaib (48000/12000 POPS) #now part of Sudan
+1834 = {
+    aristocrats = {
+        culture = afro_asiatic
+        religion = orthodox
+        size = 115
+    }
+
+    clergymen = {
+        culture = afro_asiatic
+        religion = orthodox
+        size = 57
+    }
+
+    artisans = {
+        culture = afro_asiatic
+        religion = orthodox
+        size = 345
+    }
+
+    soldiers = {
+        culture = afro_asiatic
+        religion = orthodox
+        size = 86
+    }
+
+    farmers = {
+        culture = afro_asiatic
+        religion = orthodox
+        size = 6296
+    }
+
+    aristocrats = {
+        culture = afro_asiatic
+        religion = orthodox
+        size = 57
+    }
+
+    clergymen = {
+        culture = afro_asiatic
+        religion = orthodox
+        size = 86
+    }
+
+    artisans = {
+        culture = afro_asiatic
+        religion = orthodox
+        size = 172
+    }
+
+    soldiers = {
+        culture = afro_asiatic
+        religion = orthodox
+        size = 28
+    }
+
+    farmers = {
+        culture = afro_asiatic
+        religion = orthodox
+        size = 3105
+    }
+
+    aristocrats = {
+        culture = afro_asiatic
+        religion = orthodox
+        size = 57
+    }
+
+    clergymen = {
+        culture = afro_asiatic
+        religion = orthodox
+        size = 86
+    }
+
+    artisans = {
+        culture = afro_asiatic
+        religion = orthodox
+        size = 172
+    }
+
+    soldiers = {
+        culture = afro_asiatic
+        religion = orthodox
+        size = 28
+    }
+
+    farmers = {
+        culture = afro_asiatic
+        religion = orthodox
+        size = 3105
+    }
+}
+#Nubia Region (236000)
+#under the rule of Egypt in 1836
+#Dunqulah (84000/21000 POPS)
+1835 = {
+    aristocrats = {
+        culture = afro_asiatic
+        religion = orthodox
+        size = 57
+    }
+
+    bureaucrats = {
+        culture = afro_asiatic
+        religion = orthodox
+        size = 11
+    }
+
+    officers = {
+        culture = afro_asiatic
+        religion = orthodox
+        size = 46
+    }
+
+    clergymen = {
+        culture = afro_asiatic
+        religion = orthodox
+        size = 86
+    }
+
+    artisans = {
+        culture = afro_asiatic
+        religion = orthodox
+        size = 172
+    }
+
+    soldiers = {
+        culture = afro_asiatic
+        religion = orthodox
+        size = 86
+    }
+
+    farmers = {
+        culture = afro_asiatic
+        religion = orthodox
+        size = 2990
+    }
+
+    aristocrats = {
+        culture = afro_asiatic
+        religion = orthodox
+        size = 287
+    }
+
+    clergymen = {
+        culture = afro_asiatic
+        religion = orthodox
+        size = 143
+    }
+
+    artisans = {
+        culture = afro_asiatic
+        religion = orthodox
+        size = 805
+    }
+
+    soldiers = {
+        culture = afro_asiatic
+        religion = orthodox
+        size = 172
+    }
+
+    farmers = {
+        culture = afro_asiatic
+        religion = orthodox
+        size = 14691
+    }
+
+    slaves = {
+        culture = afro_asiatic
+        religion = orthodox
+        size = 3450
+    }
+
+    aristocrats = {
+        culture = afro_asiatic
+        religion = orthodox
+        size = 17
+    }
+
+    clergymen = {
+        culture = afro_asiatic
+        religion = orthodox
+        size = 28
+    }
+
+    artisans = {
+        culture = afro_asiatic
+        religion = orthodox
+        size = 57
+    }
+
+    soldiers = {
+        culture = afro_asiatic
+        religion = orthodox
+        size = 11
+    }
+
+    farmers = {
+        culture = afro_asiatic
+        religion = orthodox
+        size = 1035
+    }
+}
+#Hayya (104000/26000 POPS)
+1836 = {
+    aristocrats = {
+        culture = afro_asiatic
+        religion = orthodox
+        size = 86
+    }
+
+    clergymen = {
+        culture = afro_asiatic
+        religion = orthodox
+        size = 57
+    }
+
+    artisans = {
+        culture = afro_asiatic
+        religion = orthodox
+        size = 230
+    }
+
+    soldiers = {
+        culture = afro_asiatic
+        religion = orthodox
+        size = 57
+    }
+
+    farmers = {
+        culture = afro_asiatic
+        religion = orthodox
+        size = 4168
+    }
+
+    aristocrats = {
+        culture = afro_asiatic
+        religion = orthodox
+        size = 86
+    }
+
+    clergymen = {
+        culture = afro_asiatic
+        religion = orthodox
+        size = 86
+    }
+
+    artisans = {
+        culture = afro_asiatic
+        religion = orthodox
+        size = 230
+    }
+
+    soldiers = {
+        culture = afro_asiatic
+        religion = orthodox
+        size = 57
+    }
+
+    farmers = {
+        culture = afro_asiatic
+        religion = orthodox
+        size = 4140
+    }
+
+    aristocrats = {
+        culture = afro_asiatic
+        religion = orthodox
+        size = 373
+    }
+
+    clergymen = {
+        culture = afro_asiatic
+        religion = orthodox
+        size = 201
+    }
+
+    artisans = {
+        culture = afro_asiatic
+        religion = orthodox
+        size = 1035
+    }
+
+    soldiers = {
+        culture = afro_asiatic
+        religion = orthodox
+        size = 230
+    }
+
+    farmers = {
+        culture = afro_asiatic
+        religion = orthodox
+        size = 18860
+    }
+}
+#Atbarah (40000/1000 POPS)
+1837 = {
+    aristocrats = {
+        culture = afro_asiatic
+        religion = orthodox
+        size = 17
+    }
+
+    clergymen = {
+        culture = afro_asiatic
+        religion = orthodox
+        size = 28
+    }
+
+    artisans = {
+        culture = afro_asiatic
+        religion = orthodox
+        size = 57
+    }
+
+    soldiers = {
+        culture = afro_asiatic
+        religion = orthodox
+        size = 11
+    }
+
+    farmers = {
+        culture = afro_asiatic
+        religion = orthodox
+        size = 1035
+    }
+
+    aristocrats = {
+        culture = afro_asiatic
+        religion = orthodox
+        size = 115
+    }
+
+    clergymen = {
+        culture = afro_asiatic
+        religion = orthodox
+        size = 57
+    }
+
+    artisans = {
+        culture = afro_asiatic
+        religion = orthodox
+        size = 345
+    }
+
+    soldiers = {
+        culture = afro_asiatic
+        religion = orthodox
+        size = 86
+    }
+
+    farmers = {
+        culture = afro_asiatic
+        religion = orthodox
+        size = 6296
+    }
+
+    aristocrats = {
+        culture = afro_asiatic
+        religion = orthodox
+        size = 57
+    }
+
+    clergymen = {
+        culture = afro_asiatic
+        religion = orthodox
+        size = 86
+    }
+
+    artisans = {
+        culture = afro_asiatic
+        religion = orthodox
+        size = 172
+    }
+
+    soldiers = {
+        culture = afro_asiatic
+        religion = orthodox
+        size = 28
+    }
+
+    farmers = {
+        culture = afro_asiatic
+        religion = orthodox
+        size = 3105
+    }
+}
+#Salima (8000/2000 POPS)
+2564 = {
+    aristocrats = {
+        culture = afro_asiatic
+        religion = orthodox
+        size = 28
+    }
+
+    clergymen = {
+        culture = afro_asiatic
+        religion = orthodox
+        size = 57
+    }
+
+    artisans = {
+        culture = afro_asiatic
+        religion = orthodox
+        size = 115
+    }
+
+    soldiers = {
+        culture = afro_asiatic
+        religion = orthodox
+        size = 28
+    }
+
+    farmers = {
+        culture = afro_asiatic
+        religion = orthodox
+        size = 2070
+    }
+}
+#Kordofan Region (524000)
+#under the rule of Egypt in 1836
+#Obeid (180000/45000 POPS)
+1838 = {
+    aristocrats = {
+        culture = afro_asiatic
+        religion = orthodox
+        size = 575
+    }
+
+    bureaucrats = {
+        culture = afro_asiatic
+        religion = orthodox
+        size = 28
+    }
+
+    officers = {
+        culture = afro_asiatic
+        religion = orthodox
+        size = 115
+    }
+
+    clergymen = {
+        culture = afro_asiatic
+        religion = orthodox
+        size = 287
+    }
+
+    artisans = {
+        culture = afro_asiatic
+        religion = orthodox
+        size = 1265
+    }
+
+    soldiers = {
+        culture = afro_asiatic
+        religion = orthodox
+        size = 517
+    }
+
+    farmers = {
+        culture = afro_asiatic
+        religion = orthodox
+        size = 27226
+    }
+
+    slaves = {
+        culture = afro_asiatic
+        religion = orthodox
+        size = 21850
+    }
+}
+#Nuhud (164000/41000 POPS)
+1839 = {
+    aristocrats = {
+        culture = afro_asiatic
+        religion = orthodox
+        size = 546
+    }
+
+    clergymen = {
+        culture = afro_asiatic
+        religion = orthodox
+        size = 287
+    }
+
+    artisans = {
+        culture = afro_asiatic
+        religion = orthodox
+        size = 1265
+    }
+
+    soldiers = {
+        culture = afro_asiatic
+        religion = orthodox
+        size = 488
+    }
+
+    farmers = {
+        culture = afro_asiatic
+        religion = orthodox
+        size = 27427
+    }
+
+    slaves = {
+        culture = afro_asiatic
+        religion = orthodox
+        size = 17250
+    }
+}
+#Kaduqli (180000/45000 POPS)
+1840 = {
+    aristocrats = {
+        culture = afro_asiatic
+        religion = orthodox
+        size = 402
+    }
+
+    clergymen = {
+        culture = afro_asiatic
+        religion = orthodox
+        size = 201
+    }
+
+    artisans = {
+        culture = afro_asiatic
+        religion = orthodox
+        size = 833
+    }
+
+    soldiers = {
+        culture = afro_asiatic
+        religion = orthodox
+        size = 345
+    }
+
+    farmers = {
+        culture = afro_asiatic
+        religion = orthodox
+        size = 18917
+    }
+
+    slaves = {
+        culture = afro_asiatic
+        religion = orthodox
+        size = 12650
+    }
+
+    aristocrats = {
+        culture = afro_asiatic
+        religion = orthodox
+        size = 316
+    }
+
+    clergymen = {
+        culture = afro_asiatic
+        religion = orthodox
+        size = 172
+    }
+
+    artisans = {
+        culture = afro_asiatic
+        religion = orthodox
+        size = 920
+    }
+
+    soldiers = {
+        culture = afro_asiatic
+        religion = orthodox
+        size = 172
+    }
+
+    farmers = {
+        culture = afro_asiatic
+        religion = orthodox
+        size = 16818
+    }
+}
+#Darfur Region (376000)
+#uncolonized/Ruled by Sultans of Darfur in 1836
+#Fasher (136000/34000 POPS)
+1841 = {
+    aristocrats = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 600
+    }
+
+    bureaucrats = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 50
+    }
+
+    officers = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 100
+    }
+
+    clergymen = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 325
+    }
+
+    artisans = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 1300
+    }
+
+    soldiers = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 350
+    }
+
+    farmers = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 29275
+    }
+
+    slaves = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 2000
+    }
+}
+#Junayah (100000/25000 POPS)
+1842 = {
+    aristocrats = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 325
+    }
+
+    clergymen = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 175
+    }
+
+    artisans = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 750
+    }
+
+    soldiers = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 250
+    }
+
+    farmers = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 16300
+    }
+
+    slaves = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 5200
+    }
+
+    aristocrats = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 25
+    }
+
+    clergymen = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 50
+    }
+
+    artisans = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 100
+    }
+
+    soldiers = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 25
+    }
+
+    farmers = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 1800
+    }
+}
+#Waw (140000/35000 POPS)
+1843 = {
+    aristocrats = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 125
+    }
+
+    clergymen = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 75
+    }
+
+    artisans = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 350
+    }
+
+    soldiers = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 100
+    }
+
+    farmers = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 6350
+    }
+
+    aristocrats = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 100
+    }
+
+    clergymen = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 50
+    }
+
+    artisans = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 300
+    }
+
+    soldiers = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 75
+    }
+
+    farmers = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 5475
+    }
+
+    slaves = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 4000
+    }
+
+    aristocrats = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 200
+    }
+
+    clergymen = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 100
+    }
+
+    artisans = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 450
+    }
+
+    soldiers = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 200
+    }
+
+    farmers = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 10050
+    }
+
+    slaves = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 7000
+    }
+}
+#Upper Nile Region (868000)
+#uncolonized in 1836
+#Bor (344000/86000 POPS)
+1844 = {
+    aristocrats = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 50
+    }
+
+    clergymen = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 75
+    }
+
+    artisans = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 150
+    }
+
+    soldiers = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 25
+    }
+
+    farmers = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 2700
+    }
+
+    aristocrats = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 325
+    }
+
+    clergymen = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 175
+    }
+
+    artisans = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 850
+    }
+
+    soldiers = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 175
+    }
+
+    farmers = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 15475
+    }
+
+    aristocrats = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 750
+    }
+
+    clergymen = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 400
+    }
+
+    artisans = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 1950
+    }
+
+    soldiers = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 400
+    }
+
+    farmers = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 35500
+    }
+
+    aristocrats = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 300
+    }
+
+    clergymen = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 175
+    }
+
+    artisans = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 675
+    }
+
+    soldiers = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 275
+    }
+
+    farmers = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 15575
+    }
+
+    slaves = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 10000
+    }
+}
+#Yambio (140000/35000 POPS)
+1845 = {
+    aristocrats = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 75
+    }
+
+    clergymen = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 50
+    }
+
+    artisans = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 200
+    }
+
+    soldiers = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 25
+    }
+
+    farmers = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 3650
+    }
+
+    aristocrats = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 450
+    }
+
+    clergymen = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 225
+    }
+
+    artisans = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 900
+    }
+
+    soldiers = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 325
+    }
+
+    farmers = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 20800
+    }
+
+    slaves = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 8000
+    }
+}
+#Lado (244000/61000 POPS)
+1846 = {
+    aristocrats = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 450
+    }
+
+    clergymen = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 250
+    }
+
+    artisans = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 1200
+    }
+
+    soldiers = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 250
+    }
+
+    farmers = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 21850
+    }
+
+    aristocrats = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 325
+    }
+
+    clergymen = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 175
+    }
+
+    artisans = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 900
+    }
+
+    soldiers = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 200
+    }
+
+    farmers = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 16400
+    }
+
+    aristocrats = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 325
+    }
+
+    clergymen = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 175
+    }
+
+    artisans = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 750
+    }
+
+    soldiers = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 200
+    }
+
+    farmers = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 16550
+    }
+
+    slaves = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 1100
+    }
+}
+#Kapoeta (140000/35000 POPS)
+1847 = {
+    aristocrats = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 525
+    }
+
+    clergymen = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 275
+    }
+
+    artisans = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 1400
+    }
+
+    soldiers = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 300
+    }
+
+    farmers = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 25500
+    }
+
+    aristocrats = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 125
+    }
+
+    clergymen = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 75
+    }
+
+    artisans = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 350
+    }
+
+    soldiers = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 75
+    }
+
+    farmers = {
+        culture = niger_congo_a
+        religion = orthodox
+        size = 6375
+    }
+}

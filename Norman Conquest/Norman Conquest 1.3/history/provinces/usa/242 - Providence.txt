@@ -1,0 +1,10 @@
+owner = JUT
+controller = JUT
+add_core = JUT
+add_core = NSW
+add_core = VIN
+trade_goods = grain
+
+life_rating = 35
+1861.1.1 = { railroad = 3 }
+

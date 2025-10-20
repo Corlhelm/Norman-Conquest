@@ -1,0 +1,70 @@
+political_decisions = {
+	
+	form_test = {
+		potential = {
+			or = {
+				tag = TST
+			}
+		}
+		
+		allow = {
+
+		}
+		
+		effect = {
+			any_country = {
+				limit = {
+					OR = {
+						tag = FIN
+						tag = AZI
+						tag = INC
+						tag = SPA
+						tag = APR
+#						tag = PAP
+						tag = VEN
+						tag = BYZ
+						tag = SJK
+						tag = JER
+						tag = BOH
+						tag = BRN
+						tag = ALO
+						tag = NRM
+						tag = HAL
+						tag = SWE
+						tag = NOR
+						tag = ICL
+						tag = DEN
+						tag = NLI
+						tag = NZE
+						tag = NBE
+						tag = RUT
+						tag = BAV
+						tag = FRC
+						tag = THU
+						tag = BRA
+						tag = MNR
+						tag = LIP
+						tag = HUN
+						tag = SIE
+						tag = UKR
+						tag = BYE
+						tag = MOL
+						tag = SLV
+						tag = POL
+						tag = KRA
+						tag = POZ
+						tag = LOD
+						tag = LOM
+						tag = CRO
+						tag = GNV
+						tag = BRG
+						tag = FRR
+						tag = MOD
+						tag = TUS
+					}
+				}
+				annex_to = THIS
+			}
+		}
+	}
+}

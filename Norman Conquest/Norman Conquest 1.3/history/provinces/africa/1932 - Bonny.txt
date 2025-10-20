@@ -1,0 +1,6 @@
+owner = WAR
+controller = WAR
+add_core = WAR
+trade_goods = timber
+life_rating = 32
+

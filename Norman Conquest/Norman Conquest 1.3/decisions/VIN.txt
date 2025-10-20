@@ -1,0 +1,274 @@
+political_decisions = {	
+	form_vinland_agd = {
+		potential = {
+			tag = AGD
+			NOT = {has_country_flag = formed_vinland}
+			NOT = {
+				exists = VIN
+			}
+		}
+		allow = {
+			war = no
+			OR = {
+				VIN = {
+					all_core = {
+						owned_by = THIS
+					}
+				}
+				NOT = {
+					exists = JUT
+					exists = NSW
+					exists = NPO
+				}
+			}
+		}
+		effect = {
+			change_tag = VIN
+			set_country_flag = formed_vinland
+			primary_culture = vinlander
+			add_accepted_culture = norwegian
+			add_accepted_culture = icelandic
+			JUT = {all_core = {remove_core = JUT}}
+			NSW = {all_core = {remove_core = NSW}}
+			AGD = {all_core = {remove_core = AGD}}
+		}
+	}
+
+	form_vinland_jut = {
+		potential = {
+			tag = JUT
+			NOT = {has_country_flag = formed_vinland}
+			NOT = {
+				exists = VIN
+			}
+		}
+		allow = {
+			war = no
+			OR = {
+				VIN = {
+					all_core = {
+						owned_by = THIS
+					}
+				}
+				NOT = {
+					exists = AGD
+					exists = NSW
+					exists = NPO
+				}
+			}
+		}
+		effect = {
+			change_tag = VIN
+			set_country_flag = formed_vinland
+			primary_culture = vinlander
+			add_accepted_culture = danish
+			JUT = {all_core = {remove_core = JUT}}
+			NSW = {all_core = {remove_core = NSW}}
+			AGD = {all_core = {remove_core = AGD}}
+		}
+	}
+
+	form_vinland_nsw = {
+		potential = {
+			tag = NSW
+			NOT = {has_country_flag = formed_vinland}
+			NOT = {
+				exists = VIN
+			}
+		}
+		allow = {
+			war = no
+			OR = {
+				VIN = {
+					all_core = {
+						owned_by = THIS
+					}
+				}
+				NOT = {
+					exists = JUT
+					exists = AGD
+					exists = NPO
+				}
+			}
+		}
+		effect = {
+			change_tag = VIN
+			set_country_flag = formed_vinland
+			primary_culture = vinlander
+			add_accepted_culture = swedish
+			JUT = {all_core = {remove_core = JUT}}
+			NSW = {all_core = {remove_core = NSW}}
+			AGD = {all_core = {remove_core = AGD}}
+		}
+	}
+
+	form_vinland_npo = {
+		potential = {
+			tag = NPO
+			NOT = {has_country_flag = formed_vinland}
+			NOT = {
+				exists = VIN
+			}
+		}
+		allow = {
+			war = no
+			OR = {
+				VIN = {
+					all_core = {
+						owned_by = THIS
+					}
+				}
+				NOT = {
+					exists = JUT
+					exists = AGD
+					exists = NSW
+				}
+			}
+		}
+		effect = {
+			change_tag = VIN
+			set_country_flag = formed_vinland
+			primary_culture = vinlander
+			add_accepted_culture = pomeranian
+			JUT = {all_core = {remove_core = JUT}}
+			NSW = {all_core = {remove_core = NSW}}
+			AGD = {all_core = {remove_core = AGD}}
+		}
+	}
+
+	retake_norway = {
+		potential = {
+			has_country_flag = agder
+			OR = {
+				tag = AGD
+				tag = VIN
+			}
+			NOT = {has_country_flag = has_retake_norway}
+		}
+		allow = {
+			war = no
+			tag = VIN
+			empiricism = 1
+			owns = 252
+			owns = 313
+		}
+		effect = {
+			set_country_flag = has_retake_norway
+			DEN_251 = {add_core = VIN}
+			SWE_313 = {add_core = VIN}
+		}
+	}
+
+	retake_denmark = {
+		potential = {
+			has_country_flag = jutland
+			OR = {
+				tag = JUT
+				tag = VIN
+			}
+			NOT = {has_country_flag = has_retake_denmark}
+		}
+		allow = {
+			war = no
+			tag = VIN
+			empiricism = 1
+			owns = 372
+			owns = 366
+		}
+		effect = {
+			set_country_flag = has_retake_denmark
+			DEN_372 = {add_core = VIN}
+			DEN_367 = {add_core = VIN}
+		}
+	}
+
+	retake_sweden = {
+		potential = {
+			has_country_flag = svealand
+			OR = {
+				tag = NSW
+				tag = VIN
+			}
+			NOT = {has_country_flag = has_retake_sweden}
+		}
+		allow = {
+			war = no
+			tag = VIN
+			empiricism = 1
+			owns = 322
+			owns = 332
+		}
+		effect = {
+			set_country_flag = has_retake_sweden
+			SWE_322 = {add_core = VIN}
+			SWE_329 = {add_core = VIN}
+		}
+	}
+
+#	Liberate_scandi = {
+#		potential = {
+#			OR = {
+#				has_country_flag = jutland
+#				has_country_flag = agder
+#				has_country_flag = svealand
+#			}
+#			OR = {
+#				tag = VIN
+#			}
+#			NOT = {has_country_flag = has_liberate_scandi}
+#		}
+#		allow = {
+#			war = no
+#			tag = VIN
+#			OR = {
+#				has_country_flag = has_retake_sweden
+#				has_country_flag = has_retake_denmark
+#				has_country_flag = has_retake_norway
+#			}
+#			revolution_n_counterrevolution = 1
+#			owns = 322
+#			owns = 332
+#			owns = 252
+#			owns = 313
+#			owns = 372
+#			owns = 366
+#		}
+#		effect = {
+#			set_country_flag = has_liberate_scandi
+#			add_accepted_culture = norwegian
+#			add_accepted_culture = icelandic
+#			add_accepted_culture = danish
+#			add_accepted_culture = swedish
+#			SWE_322 = {add_core = VIN}
+#			SWE_329 = {add_core = VIN}
+#			DEN_372 = {add_core = VIN}
+#			DEN_367 = {add_core = VIN}
+#			DEN_251 = {add_core = VIN}
+#			SWE_313 = {add_core = VIN}
+#		}
+#	}
+
+	manifest_vin = {
+		potential = {
+			OR = {
+				tag = VIN
+			}
+			NOT = {has_country_flag = has_manifest_vin}
+		}
+		allow = {
+			war = no
+			tag = VIN
+			nationalism_n_imperialism = 1
+			VIN = {all_core = {owned_by = THIS}}
+		}
+		effect = {
+			set_country_flag = has_manifest_vin
+			USA_149 = {add_core = VIN}
+			USA_154 = {add_core = VIN}
+			USA_125 = {add_core = VIN}
+			USA_117 = {add_core = VIN}
+			ENG_40 = {add_core = VIN}
+		}
+	}
+
+}

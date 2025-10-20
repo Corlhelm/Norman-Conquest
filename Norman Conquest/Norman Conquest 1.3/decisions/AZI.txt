@@ -1,0 +1,139 @@
+political_decisions = {
+   
+    remove_inca_core = {
+        
+        potential = { 
+            tag = AZI
+            NOT = { has_country_flag = genocide_natives}
+        }
+    
+        allow = {
+            INC = {all_core = { owned_by = AZI } }
+        }
+    
+        effect = {
+           set_country_flag = genocide_natives 
+           INC = {all_core = { remove_core = INC } }
+        }
+    }
+
+    accept_emporian = {
+    
+        potential = { 
+            tag = AZI
+            has_country_flag = expand_north
+            NOT = { has_country_flag = emporian_cit }
+        }
+    
+        allow = {
+            EMP = {all_core = {owned_by = THIS} }
+            war = no
+            iron_railroad = 1
+        }
+    
+        effect = {
+            set_country_flag = emporian_cit
+            add_accepted_culture = empurien
+            prestige = 10
+    			any_pop = {
+				limit = {
+					culture = azilian
+				}
+				militancy = 1
+				consciousness = 3
+				ideology = {
+					factor = 0.1
+					value = reactionary
+				}
+			}
+        }
+    }
+
+    claim_nova = {
+    
+        potential = { 
+            tag = AZI
+#            NOT = { has_country_flag = expand_north}
+        }
+    
+        allow = {
+            nationalism_n_imperialism = 1
+            prestige = 40
+            relation = { who = APR value = -10 }
+            war = no
+        }
+    
+        effect = {
+           set_country_flag = expand_north 
+           EMP = {all_core = { add_core = AZI } }
+        }
+
+    }
+
+    claiming_brazil = {
+    
+        potential = { 
+            tag = AZI
+#            has_country_flag = emporian_cit
+#            NOT = { has_country_flag = we_take_brazil}
+        }
+    
+        allow = {
+            iron_steamers = 1
+            iron_railroad = 1
+            semi_automatization = 1
+            prestige = 50
+        }
+    
+        effect = {
+            BRZ = {all_core = { add_core = AZI}}
+            add_accepted_culture = brazilian
+            set_country_flag = we_take_brazil
+            prestige = 10
+            any_pop = {
+				limit = {
+				    	culture = azilian
+				    }
+				    militancy = 1
+				    consciousness = 3
+			    	ideology = {
+			    	factor = 0.1
+				    value = reactionary
+				}
+			}
+        }
+    
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    retake_homeland = {
+    
+        potential = { 
+            tag = AZI
+            has_country_flag = we_take_brazil
+#            NOT = {has_country_flag = stay_in_new_world}
+#            NOT = {has_country_flag = we_go_home}
+        }
+    
+        allow = {
+            AZI = {all_core = { owned_by = THIS}}
+            NAV = {all_core = {owned_by = THIS}}
+            revolution_counterrevolution = 1
+            year = 1865
+            prestige = 70
+        }
+    
+        effect = {
+            NAV = {all_core = {add_core = THIS}}
+            add_accepted_culture = basque
+            country_event = { id=18880 days=0 }
+            prestige = 5
+        }
+    
+        ai_will_do = {
+            factor = 1
+        }
+    }
+}

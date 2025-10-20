@@ -1,0 +1,12 @@
+owner = ALO
+controller = ALO
+trade_goods = coffee
+life_rating = 35
+colonial = 2
+1861.1.1 = {
+	owner = FRA
+	controller = FRA
+	naval_base = 1
+	life_rating = 35
+}
+

@@ -1,0 +1,3734 @@
+#Bukovina Region (164000) #See Romania.txt for balance of region
+#under the rule of Austria in 1836
+#Cernauti (164000/41000 POPS)
+662 = {
+    clergymen = {
+        culture = romanian
+        religion = animist
+        size = 75
+    }
+
+    artisans = {
+        culture = romanian
+        religion = animist
+        size = 400
+    }
+
+    soldiers = {
+        culture = romanian
+        religion = animist
+        size = 100
+    }
+
+    farmers = {
+        culture = romanian
+        religion = animist
+        size = 9425
+    }
+
+    clergymen = {
+        culture = romanian
+        religion = animist
+        size = 200
+    }
+
+    artisans = {
+        culture = romanian
+        religion = animist
+        size = 1100
+    }
+
+    soldiers = {
+        culture = romanian
+        religion = animist
+        size = 200
+    }
+
+    farmers = {
+        culture = romanian
+        religion = animist
+        size = 19600
+    }
+
+    aristocrats = {
+        culture = ukrainian
+        religion = animist
+        size = 700
+    }
+
+    bureaucrats = {
+        culture = ukrainian
+        religion = animist
+        size = 150
+    }
+
+    officers = {
+        culture = ukrainian
+        religion = animist
+        size = 60
+    }
+
+    clergymen = {
+        culture = ukrainian
+        religion = animist
+        size = 50
+    }
+
+    artisans = {
+        culture = ukrainian
+        religion = animist
+        size = 300
+    }
+
+    soldiers = {
+        culture = ukrainian
+        religion = animist
+        size = 50
+    }
+
+    farmers = {
+        culture = ukrainian
+        religion = animist
+        size = 3810
+    }
+
+    bureaucrats = {
+        culture = russian
+        religion = animist
+        size = 175
+    }
+
+    officers = {
+        culture = russian
+        religion = animist
+        size = 40
+    }
+
+    clergymen = {
+        culture = russian
+        religion = animist
+        size = 50
+    }
+
+    artisans = {
+        culture = russian
+        religion = animist
+        size = 200
+    }
+
+    soldiers = {
+        culture = russian
+        religion = animist
+        size = 25
+    }
+
+    farmers = {
+        culture = russian
+        religion = animist
+        size = 2650
+    }
+
+    clergymen = {
+        culture = ukrainian
+        religion = animist
+        size = 50
+    }
+
+    artisans = {
+        culture = ukrainian
+        religion = animist
+        size = 600
+    }
+
+    soldiers = {
+        culture = ukrainian
+        religion = animist
+        size = 25
+    }
+
+    farmers = {
+        culture = ukrainian
+        religion = animist
+        size = 2325
+    }
+}
+#Bessarabia Region (332000) #see Moldova.txt for balance of Region
+#under the rule of Russia in 1836
+#Ismail (332000/83000 POPS)
+678 = {
+    aristocrats = {
+        culture = romanian
+        religion = animist
+        size = 2100
+    }
+
+    clergymen = {
+        culture = romanian
+        religion = animist
+        size = 600
+    }
+
+    artisans = {
+        culture = romanian
+        religion = animist
+        size = 3000
+    }
+
+    soldiers = {
+        culture = romanian
+        religion = animist
+        size = 600
+    }
+
+    farmers = {
+        culture = romanian
+        religion = animist
+        size = 53800
+    }
+
+    clergymen = {
+        culture = ukrainian
+        religion = animist
+        size = 75
+    }
+
+    artisans = {
+        culture = ukrainian
+        religion = animist
+        size = 1400
+    }
+
+    soldiers = {
+        culture = ukrainian
+        religion = animist
+        size = 75
+    }
+
+    farmers = {
+        culture = ukrainian
+        religion = animist
+        size = 5450
+    }
+
+    clergymen = {
+        culture = bulgarian
+        religion = animist
+        size = 50
+    }
+
+    artisans = {
+        culture = bulgarian
+        religion = animist
+        size = 75
+    }
+
+    soldiers = {
+        culture = bulgarian
+        religion = animist
+        size = 25
+    }
+
+    farmers = {
+        culture = bulgarian
+        religion = animist
+        size = 2850
+    }
+
+    clergymen = {
+        culture = russian
+        religion = animist
+        size = 100
+    }
+
+    artisans = {
+        culture = russian
+        religion = animist
+        size = 500
+    }
+
+    soldiers = {
+        culture = russian
+        religion = animist
+        size = 100
+    }
+
+    farmers = {
+        culture = russian
+        religion = animist
+        size = 9300
+    }
+
+    clergymen = {
+        culture = turkish #gagauz
+        religion = animist
+        size = 50
+    }
+
+    artisans = {
+        culture = romanian
+        religion = animist
+        size = 150
+    }
+
+    soldiers = {
+        culture = romanian
+        religion = animist
+        size = 25
+    }
+
+    farmers = {
+        culture = romanian
+        religion = animist
+        size = 2775
+    }
+}
+#Felvidek Region (856000) #see Hungary.txt and Slovakia.txt for balance of Region
+#under the rule of Austria in 1836
+#Uzgorod (856000/214000 POPS) #Part of Ukraine today
+950 = {
+    clergymen = {
+        culture = hungarian
+        religion = animist
+        size = 850
+    }
+
+    artisans = {
+        culture = hungarian
+        religion = animist
+        size = 4600
+    }
+
+    soldiers = {
+        culture = hungarian
+        religion = animist
+        size = 9900
+    }
+
+    farmers = {
+        culture = hungarian
+        religion = animist
+        size = 5650
+    }
+
+    clergymen = {
+        culture = slovak
+        religion = animist
+        size = 150
+    }
+
+    artisans = {
+        culture = slovak
+        religion = animist
+        size = 850
+    }
+
+    soldiers = {
+        culture = slovak
+        religion = animist
+        size = 175
+    }
+
+    farmers = {
+        culture = slovak
+        religion = animist
+        size = 95825
+    }
+
+    aristocrats = {
+        culture = hungarian
+        religion = animist
+        size = 4250
+    }
+
+    clergymen = {
+        culture = hungarian
+        religion = animist
+        size = 425
+    }
+
+    artisans = {
+        culture = hungarian
+        religion = animist
+        size = 2150
+    }
+
+    soldiers = {
+        culture = hungarian
+        religion = animist
+        size = 450
+    }
+
+    farmers = {
+        culture = hungarian
+        religion = animist
+        size = 35725
+    }
+
+    clergymen = {
+        culture = hungarian
+        religion = animist
+        size = 400
+    }
+
+    artisans = {
+        culture = hungarian
+        religion = animist
+        size = 2250
+    }
+
+    soldiers = {
+        culture = hungarian
+        religion = animist
+        size = 400
+    }
+
+    farmers = {
+        culture = hungarian
+        religion = animist
+        size = 38950
+    }
+
+    clergymen = {
+        culture = ukrainian
+        religion = animist
+        size = 75
+    }
+
+    artisans = {
+        culture = ukrainian
+        religion = animist
+        size = 800
+    }
+
+    soldiers = {
+        culture = ukrainian
+        religion = animist
+        size = 50
+    }
+
+    farmers = {
+        culture = ukrainian
+        religion = animist
+        size = 3075
+    }
+
+    clergymen = {
+        culture = hungarian
+        religion = animist
+        size = 25
+    }
+
+    artisans = {
+        culture = hungarian
+        religion = animist
+        size = 75
+    }
+
+    soldiers = {
+        culture = hungarian
+        religion = animist
+        size = 25
+    }
+
+    farmers = {
+        culture = hungarian
+        religion = animist
+        size = 875
+    }
+
+    clergymen = {
+        culture = romanian
+        religion = animist
+        size = 125
+    }
+
+    artisans = {
+        culture = romanian
+        religion = animist
+        size = 750
+    }
+
+    soldiers = {
+        culture = romanian
+        religion = animist
+        size = 150
+    }
+
+    farmers = {
+        culture = romanian
+        religion = animist
+        size = 13975
+    }
+}
+#Galicia Region (2576000) #see Poland.txt for balance of region
+#under the rule of Austria in 1836
+#Lvov (660000/165000 POPS) #now part of Ukraine
+702 = {
+    clergymen = {
+        culture = ukrainian
+        religion = animist
+        size = 750
+    }
+
+    artisans = {
+        culture = ukrainian
+        religion = animist
+        size = 4200
+    }
+
+    soldiers = {
+        culture = ukrainian
+        religion = animist
+        size = 1650
+    }
+
+    farmers = {
+        culture = ukrainian
+        religion = animist
+        size = 118050
+    }
+
+    aristocrats = {
+        culture = polish
+        religion = animist
+        size = 4125
+    }
+
+    bureaucrats = {
+        culture = polish
+        religion = animist
+        size = 7150
+    }
+
+    officers = {
+        culture = polish
+        religion = animist
+        size = 825
+    }
+
+    clergymen = {
+        culture = polish
+        religion = animist
+        size = 852
+    }
+
+    artisans = {
+        culture = polish
+        religion = animist
+        size = 3575
+    }
+
+    soldiers = {
+        culture = polish
+        religion = animist
+        size = 1072
+    }
+
+    farmers = {
+        culture = polish
+        religion = animist
+        size = 20197
+    }
+
+    clergymen = {
+        culture = polish
+        religion = animist
+        size = 125
+    }
+
+    artisans = {
+        culture = polish
+        religion = animist
+        size = 2800
+    }
+
+    soldiers = {
+        culture = polish
+        religion = animist
+        size = 187
+    }
+
+    farmers = {
+        culture = polish
+        religion = animist
+        size = 10950
+    }
+
+    clergymen = {
+        culture = polish
+        religion = animist
+        size = 55
+    }
+
+    artisans = {
+        culture = polish
+        religion = animist
+        size = 110
+    }
+
+    soldiers = {
+        culture = polish
+        religion = animist
+        size = 40
+    }
+
+    farmers = {
+        culture = polish
+        religion = animist
+        size = 2007
+    }
+}
+#Stryi (404000/101000 POPS) #now part of Ukraine
+951 = {
+    clergymen = {
+        culture = ukrainian
+        religion = animist
+        size = 475
+    }
+
+    artisans = {
+        culture = ukrainian
+        religion = animist
+        size = 2550
+    }
+
+    soldiers = {
+        culture = ukrainian
+        religion = animist
+        size = 4750
+    }
+
+    farmers = {
+        culture = ukrainian
+        religion = animist
+        size = 57475
+    }
+
+    aristocrats = {
+        culture = polish
+        religion = animist
+        size = 5500
+    }
+
+    clergymen = {
+        culture = polish
+        religion = animist
+        size = 467
+    }
+
+    artisans = {
+        culture = polish
+        religion = animist
+        size = 2310
+    }
+
+    soldiers = {
+        culture = polish
+        religion = animist
+        size = 742
+    }
+
+    farmers = {
+        culture = polish
+        religion = animist
+        size = 27427
+    }
+
+    clergymen = {
+        culture = polish
+        religion = animist
+        size = 50
+    }
+
+    artisans = {
+        culture = polish
+        religion = animist
+        size = 1400
+    }
+
+    soldiers = {
+        culture = polish
+        religion = animist
+        size = 112
+    }
+
+    farmers = {
+        culture = polish
+        religion = animist
+        size = 5475
+    }
+
+    clergymen = {
+        culture = polish
+        religion = animist
+        size = 22
+    }
+
+    artisans = {
+        culture = polish
+        religion = animist
+        size = 55
+    }
+
+    soldiers = {
+        culture = polish
+        religion = animist
+        size = 16
+    }
+
+    farmers = {
+        culture = polish
+        religion = animist
+        size = 1012
+    }
+}
+#Ternopil (1136000/284000 POPS) #now part of Ukraine
+952 = {
+    clergymen = {
+        culture = russian
+        religion = animist
+        size = 1950
+    }
+
+    artisans = {
+        culture = russian
+        religion = animist
+        size = 9900
+    }
+
+    soldiers = {
+        culture = russian
+        religion = animist
+        size = 2925
+    }
+
+    farmers = {
+        culture = russian
+        religion = animist
+        size = 64200
+    }
+
+    aristocrats = {
+        culture = ukrainian
+        religion = animist
+        size = 7150
+    }
+
+    clergymen = {
+        culture = ukrainian
+        religion = animist
+        size = 770
+    }
+
+    artisans = {
+        culture = ukrainian
+        religion = animist
+        size = 3740
+    }
+
+    soldiers = {
+        culture = ukrainian
+        religion = animist
+        size = 1155
+    }
+
+    farmers = {
+        culture = ukrainian
+        religion = animist
+        size = 182370
+    }
+
+    clergymen = {
+        culture = ukrainian
+        religion = animist
+        size = 175
+    }
+
+    artisans = {
+        culture = ukrainian
+        religion = animist
+        size = 3400
+    }
+
+    soldiers = {
+        culture = ukrainian
+        religion = animist
+        size = 225
+    }
+
+    farmers = {
+        culture = ukrainian
+        religion = animist
+        size = 13275
+    }
+
+    clergymen = {
+        culture = ukrainian
+        religion = animist
+        size = 22
+    }
+
+    artisans = {
+        culture = ukrainian
+        religion = animist
+        size = 55
+    }
+
+    soldiers = {
+        culture = ukrainian
+        religion = animist
+        size = 16
+    }
+
+    farmers = {
+        culture = ukrainian
+        religion = animist
+        size = 1012
+    }
+}
+#Stanislavov (376000/94000 POPS) #now part of Ukraine
+953 = {
+    clergymen = {
+        culture = russian
+        religion = animist
+        size = 500
+    }
+
+    artisans = {
+        culture = russian
+        religion = animist
+        size = 2650
+    }
+
+    soldiers = {
+        culture = russian
+        religion = animist
+        size = 4787
+    }
+
+    farmers = {
+        culture = russian
+        religion = animist
+        size = 9325
+    }
+
+    aristocrats = {
+        culture = ukrainian
+        religion = animist
+        size = 2365
+    }
+
+    clergymen = {
+        culture = ukrainian
+        religion = animist
+        size = 357
+    }
+
+    artisans = {
+        culture = ukrainian
+        religion = animist
+        size = 1815
+    }
+
+    soldiers = {
+        culture = ukrainian
+        religion = animist
+        size = 535
+    }
+
+    farmers = {
+        culture = ukrainian
+        religion = animist
+        size = 71405
+    }
+
+    clergymen = {
+        culture = ukrainian
+        religion = animist
+        size = 50
+    }
+
+    artisans = {
+        culture = ukrainian
+        religion = animist
+        size = 1400
+    }
+
+    soldiers = {
+        culture = ukrainian
+        religion = animist
+        size = 112
+    }
+
+    farmers = {
+        culture = ukrainian
+        religion = animist
+        size = 5475
+    }
+
+    clergymen = {
+        culture = ukrainian
+        religion = animist
+        size = 22
+    }
+
+    artisans = {
+        culture = ukrainian
+        religion = animist
+        size = 55
+    }
+
+    soldiers = {
+        culture = ukrainian
+        religion = animist
+        size = 16
+    }
+
+    farmers = {
+        culture = ukrainian
+        religion = animist
+        size = 1012
+    }
+}
+#Volhynia-Podolia Region (1892000)
+#under the rule of Russia in 1836
+#Vinnitsa (492000/123000 POPS)
+954 = {
+    clergymen = {
+        culture = russian
+        religion = animist
+        size = 1100
+    }
+
+    artisans = {
+        culture = russian
+        religion = animist
+        size = 5850
+    }
+
+    soldiers = {
+        culture = russian
+        religion = animist
+        size = 1575
+    }
+
+    farmers = {
+        culture = russian
+        religion = animist
+        size = 96100
+    }
+
+    aristocrats = {
+        culture = ukrainian
+        religion = animist
+        size = 2200
+    }
+
+    bureaucrats = {
+        culture = ukrainian
+        religion = animist
+        size = 687
+    }
+
+    officers = {
+        culture = ukrainian
+        religion = animist
+        size = 440
+    }
+
+    clergymen = {
+        culture = ukrainian
+        religion = animist
+        size = 82
+    }
+
+    artisans = {
+        culture = ukrainian
+        religion = animist
+        size = 330
+    }
+
+    soldiers = {
+        culture = ukrainian
+        religion = animist
+        size = 82
+    }
+
+    farmers = {
+        culture = ukrainian
+        religion = animist
+        size = 357
+    }
+
+    clergymen = {
+        culture = ukrainian
+        religion = animist
+        size = 125
+    }
+
+    artisans = {
+        culture = ukrainian
+        religion = animist
+        size = 3000
+    }
+
+    soldiers = {
+        culture = ukrainian
+        religion = animist
+        size = 225
+    }
+
+    farmers = {
+        culture = ukrainian
+        religion = animist
+        size = 11725
+    }
+
+    aristocrats = {
+        culture = russian
+        religion = animist
+        size = 675
+    }
+
+    bureaucrats = {
+        culture = russian
+        religion = animist
+        size = 875
+    }
+
+    officers = {
+        culture = russian
+        religion = animist
+        size = 100
+    }
+
+    clergymen = {
+        culture = russian
+        religion = animist
+        size = 50
+    }
+}
+#Proskorov (496000/124000 POPS)
+955 = {
+    clergymen = {
+        culture = russian
+        religion = animist
+        size = 950
+    }
+
+    artisans = {
+        culture = russian
+        religion = animist
+        size = 2450
+    }
+
+    soldiers = {
+        culture = russian
+        religion = animist
+        size = 1650
+    }
+
+    farmers = {
+        culture = russian
+        religion = animist
+        size = 50600
+    }
+
+    aristocrats = {
+        culture = ukrainian
+        religion = animist
+        size = 3025
+    }
+
+    clergymen = {
+        culture = ukrainian
+        religion = animist
+        size = 110
+    }
+
+    artisans = {
+        culture = ukrainian
+        religion = animist
+        size = 715
+    }
+
+    soldiers = {
+        culture = ukrainian
+        religion = animist
+        size = 165
+    }
+
+    farmers = {
+        culture = ukrainian
+        religion = animist
+        size = 50040
+    }
+
+    clergymen = {
+        culture = ukrainian
+        religion = animist
+        size = 125
+    }
+
+    artisans = {
+        culture = ukrainian
+        religion = animist
+        size = 3000
+    }
+
+    soldiers = {
+        culture = ukrainian
+        religion = animist
+        size = 225
+    }
+
+    farmers = {
+        culture = ukrainian
+        religion = animist
+        size = 11725
+    }
+
+    clergymen = {
+        culture = ukrainian
+        religion = animist
+        size = 27
+    }
+
+    artisans = {
+        culture = ukrainian
+        religion = animist
+        size = 110
+    }
+
+    soldiers = {
+        culture = ukrainian
+        religion = animist
+        size = 40
+    }
+
+    farmers = {
+        culture = ukrainian
+        religion = animist
+        size = 935
+    }
+}
+#Rovne (460000/115000 POPS)
+956 = {
+    clergymen = {
+        culture = russian
+        religion = animist
+        size = 825
+    }
+
+    artisans = {
+        culture = russian
+        religion = animist
+        size = 2400
+    }
+
+    soldiers = {
+        culture = russian
+        religion = animist
+        size = 1650
+    }
+
+    farmers = {
+        culture = russian
+        religion = animist
+        size = 23775
+    }
+
+    aristocrats = {
+        culture = ukrainian
+        religion = animist
+        size = 2860
+    }
+
+    clergymen = {
+        culture = ukrainian
+        religion = animist
+        size = 137
+    }
+
+    artisans = {
+        culture = ukrainian
+        religion = animist
+        size = 825
+    }
+
+    soldiers = {
+        culture = ukrainian
+        religion = animist
+        size = 247
+    }
+
+    farmers = {
+        culture = ukrainian
+        religion = animist
+        size = 71412
+    }
+
+    clergymen = {
+        culture = ukrainian
+        religion = animist
+        size = 125
+    }
+
+    artisans = {
+        culture = ukrainian
+        religion = animist
+        size = 2600
+    }
+
+    soldiers = {
+        culture = ukrainian
+        religion = animist
+        size = 187
+    }
+
+    farmers = {
+        culture = ukrainian
+        religion = animist
+        size = 10250
+    }
+}
+#Kovel (444000/111000 POPS)
+957 = {
+    clergymen = {
+        culture = ukrainian
+        religion = animist
+        size = 825
+    }
+
+    artisans = {
+        culture = ukrainian
+        religion = animist
+        size = 2350
+    }
+
+    soldiers = {
+        culture = ukrainian
+        religion = animist
+        size = 1650
+    }
+
+    farmers = {
+        culture = ukrainian
+        religion = animist
+        size = 57825
+    }
+
+    aristocrats = {
+        culture = polish
+        religion = animist
+        size = 2530
+    }
+
+    clergymen = {
+        culture = polish
+        religion = animist
+        size = 110
+    }
+
+    artisans = {
+        culture = polish
+        religion = animist
+        size = 660
+    }
+
+    soldiers = {
+        culture = polish
+        religion = animist
+        size = 205
+    }
+
+    farmers = {
+        culture = polish
+        religion = animist
+        size = 33662
+    }
+
+    clergymen = {
+        culture = polish
+        religion = animist
+        size = 125
+    }
+
+    artisans = {
+        culture = polish
+        religion = animist
+        size = 2600
+    }
+
+    soldiers = {
+        culture = polish
+        religion = animist
+        size = 187
+    }
+
+    farmers = {
+        culture = polish
+        religion = animist
+        size = 10250
+    }
+}
+#Ukraine Region (4028000)
+#under the rule of Russia in 1836
+#Kiev (492000/123000 POPS)
+958 = {
+    aristocrats = {
+        culture = russian
+        religion = animist
+        size = 1365
+    }
+
+    bureaucrats = {
+        culture = russian
+        religion = animist
+        size = 1312
+    }
+
+    officers = {
+        culture = russian
+        religion = animist
+        size = 630
+    }
+
+    clergymen = {
+        culture = russian
+        religion = animist
+        size = 945
+    }
+
+    artisans = {
+        culture = russian
+        religion = animist
+        size = 9975
+    }
+
+    soldiers = {
+        culture = russian
+        religion = animist
+        size = 1155
+    }
+
+    farmers = {
+        culture = russian
+        religion = animist
+        size = 86572
+    }
+
+    aristocrats = {
+        culture = ukrainian
+        religion = animist
+        size = 1575
+    }
+
+    bureaucrats = {
+        culture = ukrainian
+        religion = animist
+        size = 787
+    }
+
+    officers = {
+        culture = ukrainian
+        religion = animist
+        size = 315
+    }
+
+    clergymen = {
+        culture = ukrainian
+        religion = animist
+        size = 105
+    }
+
+    artisans = {
+        culture = ukrainian
+        religion = animist
+        size = 1155
+    }
+
+    soldiers = {
+        culture = ukrainian
+        religion = animist
+        size = 105
+    }
+
+    farmers = {
+        culture = ukrainian
+        religion = animist
+        size = 7192
+    }
+
+    clergymen = {
+        culture = ukrainian
+        religion = animist
+        size = 157
+    }
+
+    artisans = {
+        culture = ukrainian
+        religion = animist
+        size = 3465
+    }
+
+    soldiers = {
+        culture = ukrainian
+        religion = animist
+        size = 183
+    }
+
+    farmers = {
+        culture = ukrainian
+        religion = animist
+        size = 12993
+    }
+
+    aristocrats = {
+        culture = russian
+        religion = animist
+        size = 472
+    }
+
+    bureaucrats = {
+        culture = russian
+        religion = animist
+        size = 1312
+    }
+
+    officers = {
+        culture = russian
+        religion = animist
+        size = 157
+    }
+
+    clergymen = {
+        culture = russian
+        religion = animist
+        size = 52
+    }
+
+    soldiers = {
+        culture = russian
+        religion = animist
+        size = 105
+    }
+}
+#Korosten (448000/112000 POPS)
+959 = {
+    aristocrats = {
+        culture = russian
+        religion = animist
+        size = 1785
+    }
+
+    clergymen = {
+        culture = russian
+        religion = animist
+        size = 918
+    }
+
+    artisans = {
+        culture = russian
+        religion = animist
+        size = 2205
+    }
+
+    soldiers = {
+        culture = russian
+        religion = animist
+        size = 945
+    }
+
+    farmers = {
+        culture = russian
+        religion = animist
+        size = 87596
+    }
+
+    aristocrats = {
+        culture = ukrainian
+        religion = animist
+        size = 945
+    }
+
+    clergymen = {
+        culture = ukrainian
+        religion = animist
+        size = 105
+    }
+
+    artisans = {
+        culture = ukrainian
+        religion = animist
+        size = 787
+    }
+
+    soldiers = {
+        culture = ukrainian
+        religion = animist
+        size = 105
+    }
+
+    farmers = {
+        culture = ukrainian
+        religion = animist
+        size = 8557
+    }
+
+    clergymen = {
+        culture = ukrainian
+        religion = animist
+        size = 131
+    }
+
+    artisans = {
+        culture = ukrainian
+        religion = animist
+        size = 2887
+    }
+
+    soldiers = {
+        culture = ukrainian
+        religion = animist
+        size = 157
+    }
+
+    farmers = {
+        culture = ukrainian
+        religion = animist
+        size = 10473
+    }
+}
+#Zhitomir (460000/115000 POPS)
+960 = {
+    aristocrats = {
+        culture = russian
+        religion = animist
+        size = 1680
+    }
+
+    clergymen = {
+        culture = russian
+        religion = animist
+        size = 1155
+    }
+
+    artisans = {
+        culture = russian
+        religion = animist
+        size = 2730
+    }
+
+    soldiers = {
+        culture = russian
+        religion = animist
+        size = 1155
+    }
+
+    farmers = {
+        culture = russian
+        religion = animist
+        size = 97440
+    }
+
+    aristocrats = {
+        culture = ukrainian
+        religion = animist
+        size = 840
+    }
+
+    clergymen = {
+        culture = ukrainian
+        religion = animist
+        size = 52
+    }
+
+    artisans = {
+        culture = ukrainian
+        religion = animist
+        size = 157
+    }
+
+    soldiers = {
+        culture = ukrainian
+        religion = animist
+        size = 26
+    }
+
+    farmers = {
+        culture = ukrainian
+        religion = animist
+        size = 1023
+    }
+
+    clergymen = {
+        culture = ukrainian
+        religion = animist
+        size = 157
+    }
+
+    artisans = {
+        culture = ukrainian
+        religion = animist
+        size = 3150
+    }
+
+    soldiers = {
+        culture = ukrainian
+        religion = animist
+        size = 157
+    }
+
+    farmers = {
+        culture = ukrainian
+        religion = animist
+        size = 11235
+    }
+}
+#Cherkassy (460000/115000 POPS)
+961 = {
+    aristocrats = {
+        culture = russian
+        religion = animist
+        size = 1680
+    }
+
+    clergymen = {
+        culture = russian
+        religion = animist
+        size = 840
+    }
+
+    artisans = {
+        culture = russian
+        religion = animist
+        size = 2047
+    }
+
+    soldiers = {
+        culture = russian
+        religion = animist
+        size = 945
+    }
+
+    farmers = {
+        culture = russian
+        religion = animist
+        size = 85837
+    }
+
+    aristocrats = {
+        culture = ukrainian
+        religion = animist
+        size = 735
+    }
+
+    clergymen = {
+        culture = ukrainian
+        religion = animist
+        size = 105
+    }
+
+    artisans = {
+        culture = ukrainian
+        religion = animist
+        size = 630
+    }
+
+    soldiers = {
+        culture = ukrainian
+        religion = animist
+        size = 105
+    }
+
+    farmers = {
+        culture = ukrainian
+        religion = animist
+        size = 8925
+    }
+
+    clergymen = {
+        culture = ukrainian
+        religion = animist
+        size = 157
+    }
+
+    artisans = {
+        culture = ukrainian
+        religion = animist
+        size = 3150
+    }
+
+    soldiers = {
+        culture = ukrainian
+        religion = animist
+        size = 157
+    }
+
+    farmers = {
+        culture = ukrainian
+        religion = animist
+        size = 11235
+    }
+
+    aristocrats = {
+        culture = russian
+        religion = animist
+        size = 472
+    }
+
+    clergymen = {
+        culture = russian
+        religion = animist
+        size = 52
+    }
+
+    artisans = {
+        culture = russian
+        religion = animist
+        size = 210
+    }
+
+    soldiers = {
+        culture = russian
+        religion = animist
+        size = 78
+    }
+
+    farmers = {
+        culture = russian
+        religion = animist
+        size = 3491
+    }
+}
+#Chernigov (616000/154000 POPS)
+962 = {
+    aristocrats = {
+        culture = russian
+        religion = animist
+        size = 3150
+    }
+
+    clergymen = {
+        culture = russian
+        religion = animist
+        size = 1470
+    }
+
+    artisans = {
+        culture = russian
+        religion = animist
+        size = 6300
+    }
+
+    soldiers = {
+        culture = russian
+        religion = animist
+        size = 1522
+    }
+
+    farmers = {
+        culture = russian
+        religion = animist
+        size = 138757
+    }
+
+    clergymen = {
+        culture = russian
+        religion = animist
+        size = 78
+    }
+
+    artisans = {
+        culture = russian
+        religion = animist
+        size = 1575
+    }
+
+    soldiers = {
+        culture = russian
+        religion = animist
+        size = 105
+    }
+
+    farmers = {
+        culture = russian
+        religion = animist
+        size = 6641
+    }
+
+    aristocrats = {
+        culture = russian
+        religion = animist
+        size = 525
+    }
+
+    clergymen = {
+        culture = russian
+        religion = animist
+        size = 52
+    }
+
+    artisans = {
+        culture = russian
+        religion = animist
+        size = 157
+    }
+
+    soldiers = {
+        culture = russian
+        religion = animist
+        size = 52
+    }
+
+    farmers = {
+        culture = russian
+        religion = animist
+        size = 1312
+    }
+}
+#Poltava (1552000/388000 POPS)
+963 = {
+    aristocrats = {
+        culture = russian
+        religion = animist
+        size = 6300
+    }
+
+    clergymen = {
+        culture = russian
+        religion = animist
+        size = 3675
+    }
+
+    artisans = {
+        culture = russian
+        religion = animist
+        size = 10500
+    }
+
+    artisans = {
+        culture = russian
+        religion = animist
+        size = 6300
+    }
+
+    soldiers = {
+        culture = russian
+        religion = animist
+        size = 3937
+    }
+
+    farmers = {
+        culture = russian
+        religion = animist
+        size = 359467
+    }
+
+    clergymen = {
+        culture = russian
+        religion = animist
+        size = 157
+    }
+
+    artisans = {
+        culture = russian
+        religion = animist
+        size = 3412
+    }
+
+    soldiers = {
+        culture = russian
+        religion = animist
+        size = 157
+    }
+
+    farmers = {
+        culture = russian
+        religion = animist
+        size = 12547
+    }
+
+    aristocrats = {
+        culture = russian
+        religion = animist
+        size = 525
+    }
+
+    clergymen = {
+        culture = russian
+        religion = animist
+        size = 78
+    }
+
+    artisans = {
+        culture = russian
+        religion = animist
+        size = 105
+    }
+
+    soldiers = {
+        culture = russian
+        religion = animist
+        size = 52
+    }
+
+    farmers = {
+        culture = russian
+        religion = animist
+        size = 288
+    }
+}
+#Taurida Region (360000)
+#under the rule of Russia in 1836
+#Simferopol (126000/29000 POPS)
+964 = {
+    aristocrats = {
+        culture = tatar
+        religion = animist
+        size = 550
+    }
+
+    bureaucrats = {
+        culture = tatar
+        religion = animist
+        size = 375
+    }
+
+    officers = {
+        culture = tatar
+        religion = animist
+        size = 40
+    }
+
+    clergymen = {
+        culture = tatar
+        religion = animist
+        size = 200
+    }
+
+    artisans = {
+        culture = tatar
+        religion = animist
+        size = 950
+    }
+
+    soldiers = {
+        culture = tatar
+        religion = animist
+        size = 1983
+    }
+
+    farmers = {
+        culture = tatar
+        religion = animist
+        size = 18185
+    }
+
+    clergymen = {
+        culture = tatar
+        religion = animist
+        size = 50
+    }
+
+    artisans = {
+        culture = tatar
+        religion = animist
+        size = 150
+    }
+
+    soldiers = {
+        culture = tatar
+        religion = animist
+        size = 88
+    }
+
+    farmers = {
+        culture = tatar
+        religion = animist
+        size = 2750
+    }
+
+    aristocrats = {
+        culture = tatar
+        religion = animist
+        size = 100
+    }
+
+    bureaucrats = {
+        culture = tatar
+        religion = animist
+        size = 875
+    }
+
+    officers = {
+        culture = tatar
+        religion = animist
+        size = 60
+    }
+
+    clergymen = {
+        culture = tatar
+        religion = animist
+        size = 75
+    }
+
+    artisans = {
+        culture = tatar
+        religion = animist
+        size = 75
+    }
+
+    soldiers = {
+        culture = tatar
+        religion = animist
+        size = 88
+    }
+
+    farmers = {
+        culture = tatar
+        religion = animist
+        size = 2465
+    }
+
+    clergymen = {
+        culture = greek
+        religion = animist
+        size = 25
+    }
+
+    artisans = {
+        culture = greek
+        religion = animist
+        size = 200
+    }
+
+    soldiers = {
+        culture = greek
+        religion = animist
+        size = 43
+    }
+
+    farmers = {
+        culture = greek
+        religion = animist
+        size = 750
+    }
+
+    clergymen = {
+        culture = greek
+        religion = animist
+        size = 15
+    }
+
+    artisans = {
+        culture = greek
+        religion = animist
+        size = 75
+    }
+
+    soldiers = {
+        culture = greek
+        religion = animist
+        size = 43
+    }
+
+    farmers = {
+        culture = greek
+        religion = animist
+        size = 5885
+    }
+}
+#Cherson (126000/29000 POPS)
+965 = {
+    aristocrats = {
+        culture = tatar
+        religion = animist
+        size = 450
+    }
+
+    clergymen = {
+        culture = tatar
+        religion = animist
+        size = 125
+    }
+
+    artisans = {
+        culture = tatar
+        religion = animist
+        size = 275
+    }
+
+    soldiers = {
+        culture = tatar
+        religion = animist
+        size = 268
+    }
+
+    farmers = {
+        culture = tatar
+        religion = animist
+        size = 2000
+    }
+
+    aristocrats = {
+        culture = tatar
+        religion = animist
+        size = 100
+    }
+
+    clergymen = {
+        culture = tatar
+        religion = animist
+        size = 75
+    }
+
+    artisans = {
+        culture = tatar
+        religion = animist
+        size = 200
+    }
+
+    soldiers = {
+        culture = tatar
+        religion = animist
+        size = 88
+    }
+
+    farmers = {
+        culture = tatar
+        religion = animist
+        size = 4575
+    }
+
+    aristocrats = {
+        culture = tatar
+        religion = animist
+        size = 100
+    }
+
+    clergymen = {
+        culture = tatar
+        religion = animist
+        size = 75
+    }
+
+    artisans = {
+        culture = tatar
+        religion = animist
+        size = 150
+    }
+
+    soldiers = {
+        culture = tatar
+        religion = animist
+        size = 88
+    }
+
+    farmers = {
+        culture = tatar
+        religion = animist
+        size = 2625
+    }
+
+    clergymen = {
+        culture = ukrainian
+        religion = animist
+        size = 25
+    }
+
+    artisans = {
+        culture = ukrainian
+        religion = animist
+        size = 400
+    }
+
+    soldiers = {
+        culture = ukrainian
+        religion = animist
+        size = 43
+    }
+
+    farmers = {
+        culture = ukrainian
+        religion = animist
+        size = 1550
+    }
+
+    clergymen = {
+        culture = russian
+        religion = animist
+        size = 25
+    }
+
+    artisans = {
+        culture = russian
+        religion = animist
+        size = 200
+    }
+
+    soldiers = {
+        culture = russian
+        religion = animist
+        size = 43
+    }
+
+    farmers = {
+        culture = russian
+        religion = animist
+        size = 10750
+    }
+
+    clergymen = {
+        culture = russian
+        religion = animist
+        size = 50
+    }
+
+    artisans = {
+        culture = russian
+        religion = animist
+        size = 100
+    }
+
+    soldiers = {
+        culture = russian
+        religion = animist
+        size = 43
+    }
+
+    farmers = {
+        culture = russian
+        religion = animist
+        size = 2825
+    }
+
+    clergymen = {
+        culture = russian
+        religion = animist
+        size = 50
+    }
+
+    artisans = {
+        culture = russian
+        religion = animist
+        size = 125
+    }
+
+    soldiers = {
+        culture = russian
+        religion = animist
+        size = 43
+    }
+
+    farmers = {
+        culture = russian
+        religion = animist
+        size = 1800
+    }
+}
+#Kerch (48000/12000 POPS)
+966 = {
+    aristocrats = {
+        culture = tatar
+        religion = animist
+        size = 200
+    }
+
+    clergymen = {
+        culture = tatar
+        religion = animist
+        size = 75
+    }
+
+    artisans = {
+        culture = tatar
+        religion = animist
+        size = 175
+    }
+
+    soldiers = {
+        culture = tatar
+        religion = animist
+        size = 178
+    }
+
+    farmers = {
+        culture = tatar
+        religion = animist
+        size = 7950
+    }
+
+    aristocrats = {
+        culture = tatar
+        religion = animist
+        size = 50
+    }
+
+    clergymen = {
+        culture = tatar
+        religion = animist
+        size = 50
+    }
+
+    artisans = {
+        culture = tatar
+        religion = animist
+        size = 125
+    }
+
+    soldiers = {
+        culture = tatar
+        religion = animist
+        size = 43
+    }
+
+    farmers = {
+        culture = tatar
+        religion = animist
+        size = 1750
+    }
+
+    clergymen = {
+        culture = greek
+        religion = animist
+        size = 5
+    }
+
+    artisans = {
+        culture = greek
+        religion = animist
+        size = 100
+    }
+
+    farmers = {
+        culture = greek
+        religion = animist
+        size = 395
+    }
+
+    clergymen = {
+        culture = greek
+        religion = animist
+        size = 25
+    }
+
+    artisans = {
+        culture = greek
+        religion = animist
+        size = 200
+    }
+
+    soldiers = {
+        culture = greek
+        religion = animist
+        size = 43
+    }
+
+    farmers = {
+        culture = greek
+        religion = animist
+        size = 10750
+    }
+}
+#Sevastopol (60000/15000 POPS)
+967 = {
+    aristocrats = {
+        culture = tatar
+        religion = animist
+        size = 250
+    }
+
+    clergymen = {
+        culture = tatar
+        religion = animist
+        size = 100
+    }
+
+    artisans = {
+        culture = tatar
+        religion = animist
+        size = 175
+    }
+
+    soldiers = {
+        culture = tatar
+        religion = animist
+        size = 178
+    }
+
+    farmers = {
+        culture = tatar
+        religion = animist
+        size = 9375
+    }
+
+    aristocrats = {
+        culture = tatar
+        religion = animist
+        size = 50
+    }
+
+    clergymen = {
+        culture = tatar
+        religion = animist
+        size = 50
+    }
+
+    artisans = {
+        culture = tatar
+        religion = animist
+        size = 100
+    }
+
+    soldiers = {
+        culture = tatar
+        religion = animist
+        size = 43
+    }
+
+    farmers = {
+        culture = tatar
+        religion = animist
+        size = 1775
+    }
+
+    clergymen = {
+        culture = greek
+        religion = animist
+        size = 10
+    }
+
+    artisans = {
+        culture = greek
+        religion = animist
+        size = 150
+    }
+
+    farmers = {
+        culture = greek
+        religion = animist
+        size = 590
+    }
+
+    clergymen = {
+        culture = greek
+        religion = animist
+        size = 25
+    }
+
+    artisans = {
+        culture = greek
+        religion = animist
+        size = 250
+    }
+
+    soldiers = {
+        culture = greek
+        religion = animist
+        size = 25
+    }
+
+    farmers = {
+        culture = greek
+        religion = animist
+        size = 960
+    }
+
+    clergymen = {
+        culture = greek
+        religion = animist
+        size = 25
+    }
+
+    artisans = {
+        culture = greek
+        religion = animist
+        size = 75
+    }
+
+    soldiers = {
+        culture = greek
+        religion = animist
+        size = 43
+    }
+
+    farmers = {
+        culture = greek
+        religion = animist
+        size = 10875
+    }
+}
+#Odessa Region (1488000)
+#under the rule of Russia in 1836
+#Odessa (248000/62000 POPS)
+968 = {
+    aristocrats = {
+        culture = tatar
+        religion = animist
+        size = 550
+    }
+
+    bureaucrats = {
+        culture = tatar
+        religion = animist
+        size = 375
+    }
+
+    officers = {
+        culture = tatar
+        religion = animist
+        size = 200
+    }
+
+    clergymen = {
+        culture = tatar
+        religion = animist
+        size = 425
+    }
+
+    artisans = {
+        culture = tatar
+        religion = animist
+        size = 7500
+    }
+
+    clerks = {
+        culture = tatar
+        religion = animist
+        size = 50
+    }
+
+    craftsmen = {
+        culture = tatar
+        religion = animist
+        size = 0
+    }
+
+    soldiers = {
+        culture = tatar
+        religion = animist
+        size = 1983
+    }
+
+    farmers = {
+        culture = tatar
+        religion = animist
+        size = 10675
+    }
+
+    aristocrats = {
+        culture = ukrainian
+        religion = animist
+        size = 150
+    }
+
+    officers = {
+        culture = ukrainian
+        religion = animist
+        size = 50
+    }
+
+    clergymen = {
+        culture = ukrainian
+        religion = animist
+        size = 50
+    }
+
+    artisans = {
+        culture = ukrainian
+        religion = animist
+        size = 500
+    }
+
+    soldiers = {
+        culture = ukrainian
+        religion = animist
+        size = 43
+    }
+
+    farmers = {
+        culture = ukrainian
+        religion = animist
+        size = 1225
+    }
+
+    clergymen = {
+        culture = ukrainian
+        religion = animist
+        size = 75
+    }
+
+    artisans = {
+        culture = ukrainian
+        religion = animist
+        size = 1300
+    }
+
+    clerks = {
+        culture = ukrainian
+        religion = animist
+        size = 100
+    }
+
+    craftsmen = {
+        culture = ukrainian
+        religion = animist
+        size = 0
+    }
+
+    soldiers = {
+        culture = ukrainian
+        religion = animist
+        size = 132
+    }
+
+    farmers = {
+        culture = ukrainian
+        religion = animist
+        size = 5450
+    }
+
+    aristocrats = {
+        culture = tatar
+        religion = animist
+        size = 100
+    }
+
+    bureaucrats = {
+        culture = tatar
+        religion = animist
+        size = 750
+    }
+
+    officers = {
+        culture = tatar
+        religion = animist
+        size = 150
+    }
+
+    clergymen = {
+        culture = tatar
+        religion = animist
+        size = 25
+    }
+
+    artisans = {
+        culture = tatar
+        religion = animist
+        size = 200
+    }
+
+    soldiers = {
+        culture = tatar
+        religion = animist
+        size = 43
+    }
+
+    farmers = {
+        culture = tatar
+        religion = animist
+        size = 350
+    }
+
+    clergymen = {
+        culture = russian
+        religion = animist
+        size = 25
+    }
+
+    artisans = {
+        culture = russian
+        religion = animist
+        size = 750
+    }
+
+    soldiers = {
+        culture = russian
+        religion = animist
+        size = 43
+    }
+
+    farmers = {
+        culture = russian
+        religion = animist
+        size = 20200
+    }
+
+    clergymen = {
+        culture = russian
+        religion = animist
+        size = 50
+    }
+
+    artisans = {
+        culture = russian
+        religion = animist
+        size = 3900
+    }
+
+    clerks = {
+        culture = russian
+        religion = animist
+        size = 100
+    }
+
+    craftsmen = {
+        culture = russian
+        religion = animist
+        size = 0
+    }
+
+    soldiers = {
+        culture = russian
+        religion = animist
+        size = 88
+    }
+
+    farmers = {
+        culture = russian
+        religion = animist
+        size = 400
+    }
+
+    clergymen = {
+        culture = russian
+        religion = animist
+        size = 50
+    }
+
+    artisans = {
+        culture = russian
+        religion = animist
+        size = 750
+    }
+
+    soldiers = {
+        culture = russian
+        religion = animist
+        size = 43
+    }
+
+    farmers = {
+        culture = russian
+        religion = animist
+        size = 1175
+    }
+}
+#Pervomaisk (496000/124000 POPS)
+969 = {
+    aristocrats = {
+        culture = tatar
+        religion = animist
+        size = 2000
+    }
+
+    clergymen = {
+        culture = tatar
+        religion = animist
+        size = 1100
+    }
+
+    artisans = {
+        culture = tatar
+        religion = animist
+        size = 2650
+    }
+
+    soldiers = {
+        culture = tatar
+        religion = animist
+        size = 1983
+    }
+
+    farmers = {
+        culture = tatar
+        religion = animist
+        size = 21000
+    }
+
+    aristocrats = {
+        culture = ukrainian
+        religion = animist
+        size = 750
+    }
+
+    bureaucrats = {
+        culture = ukrainian
+        religion = animist
+        size = 25000
+    }
+	
+    clergymen = {
+        culture = ukrainian
+        religion = animist
+        size = 50
+    }
+
+    artisans = {
+        culture = ukrainian
+        religion = animist
+        size = 350
+    }
+
+    soldiers = {
+        culture = ukrainian
+        religion = animist
+        size = 88
+    }
+
+    farmers = {
+        culture = ukrainian
+        religion = animist
+        size = 2800
+    }
+
+    clergymen = {
+        culture = ukrainian
+        religion = animist
+        size = 125
+    }
+
+    artisans = {
+        culture = ukrainian
+        religion = animist
+        size = 3000
+    }
+
+    soldiers = {
+        culture = ukrainian
+        religion = animist
+        size = 268
+    }
+
+    farmers = {
+        culture = ukrainian
+        religion = animist
+        size = 11725
+    }
+
+    clergymen = {
+        culture = romanian
+        religion = animist
+        size = 75
+    }
+
+    artisans = {
+        culture = romanian
+        religion = animist
+        size = 200
+    }
+
+    soldiers = {
+        culture = romanian
+        religion = animist
+        size = 88
+    }
+
+    farmers = {
+        culture = russian
+        religion = animist
+        size = 154625
+    }
+
+    farmers = {
+        culture = romanian
+        religion = animist
+        size = 4625
+    }
+}
+#Nikolaev (248000/62000 POPS)
+970 = {
+    aristocrats = {
+        culture = tatar
+        religion = animist
+        size = 850
+    }
+
+    clergymen = {
+        culture = tatar
+        religion = animist
+        size = 275
+    }
+
+    artisans = {
+        culture = tatar
+        religion = animist
+        size = 700
+    }
+
+    soldiers = {
+        culture = tatar
+        religion = animist
+        size = 540
+    }
+
+    farmers = {
+        culture = tatar
+        religion = animist
+        size = 7875
+    }
+
+    aristocrats = {
+        culture = ukrainian
+        religion = animist
+        size = 250
+    }
+
+    clergymen = {
+        culture = ukrainian
+        religion = animist
+        size = 50
+    }
+
+    artisans = {
+        culture = ukrainian
+        religion = animist
+        size = 150
+    }
+
+    soldiers = {
+        culture = ukrainian
+        religion = animist
+        size = 43
+    }
+
+    farmers = {
+        culture = ukrainian
+        religion = animist
+        size = 1525
+    }
+
+    farmers = {
+        culture = russian
+        religion = animist
+        size = 37525
+    }
+
+    clergymen = {
+        culture = ukrainian
+        religion = animist
+        size = 50
+    }
+
+    artisans = {
+        culture = ukrainian
+        religion = animist
+        size = 1500
+    }
+
+    soldiers = {
+        culture = ukrainian
+        religion = animist
+        size = 132
+    }
+
+    farmers = {
+        culture = ukrainian
+        religion = animist
+        size = 5375
+    }
+
+    aristocrats = {
+        culture = tatar
+        religion = animist
+        size = 350
+    }
+
+    clergymen = {
+        culture = tatar
+        religion = animist
+        size = 50
+    }
+
+    artisans = {
+        culture = tatar
+        religion = animist
+        size = 250
+    }
+
+    soldiers = {
+        culture = tatar
+        religion = animist
+        size = 88
+    }
+
+    farmers = {
+        culture = tatar
+        religion = animist
+        size = 4300
+    }
+
+    clergymen = {
+        culture = russian
+        religion = animist
+        size = 50
+    }
+
+    artisans = {
+        culture = russian
+        religion = animist
+        size = 150
+    }
+
+    soldiers = {
+        culture = russian
+        religion = animist
+        size = 43
+    }
+
+    farmers = {
+        culture = russian
+        religion = animist
+        size = 2775
+    }
+
+    clergymen = {
+        culture = romanian
+        religion = animist
+        size = 125
+    }
+
+    artisans = {
+        culture = romanian
+        religion = animist
+        size = 350
+    }
+
+    soldiers = {
+        culture = romanian
+        religion = animist
+        size = 268
+    }
+
+    farmers = {
+        culture = romanian
+        religion = animist
+        size = 14375
+    }
+}
+#Krivoy Rog (244000/61000 POPS)
+971 = {
+    aristocrats = {
+        culture = tatar
+        religion = animist
+        size = 1100
+    }
+
+    clergymen = {
+        culture = tatar
+        religion = animist
+        size = 500
+    }
+
+    artisans = {
+        culture = tatar
+        religion = animist
+        size = 1300
+    }
+
+    soldiers = {
+        culture = tatar
+        religion = animist
+        size = 946
+    }
+
+    farmers = {
+        culture = tatar
+        religion = animist
+        size = 18675
+    }
+
+    aristocrats = {
+        culture = ukrainian
+        religion = animist
+        size = 250
+    }
+
+    clergymen = {
+        culture = ukrainian
+        religion = animist
+        size = 50
+    }
+
+    artisans = {
+        culture = ukrainian
+        religion = animist
+        size = 250
+    }
+
+    soldiers = {
+        culture = ukrainian
+        religion = animist
+        size = 43
+    }
+
+    farmers = {
+        culture = ukrainian
+        religion = animist
+        size = 1425
+    }
+
+    clergymen = {
+        culture = ukrainian
+        religion = animist
+        size = 50
+    }
+
+    artisans = {
+        culture = ukrainian
+        religion = animist
+        size = 1500
+    }
+
+    soldiers = {
+        culture = ukrainian
+        religion = animist
+        size = 132
+    }
+
+    farmers = {
+        culture = russian
+        religion = animist
+        size = 39375
+    }
+
+    farmers = {
+        culture = ukrainian
+        religion = animist
+        size = 5375
+    }
+}
+#Ekaterinoslav (252000/63000 POPS)
+972 = {
+    aristocrats = {
+        culture = tatar
+        religion = animist
+        size = 850
+    }
+
+    clergymen = {
+        culture = tatar
+        religion = animist
+        size = 525
+    }
+
+    artisans = {
+        culture = tatar
+        religion = animist
+        size = 1900
+    }
+
+    soldiers = {
+        culture = tatar
+        religion = animist
+        size = 990
+    }
+
+    farmers = {
+        culture = tatar
+        religion = animist
+        size = 19175
+    }
+
+    aristocrats = {
+        culture = tatar
+        religion = animist
+        size = 550
+    }
+
+    clergymen = {
+        culture = tatar
+        religion = animist
+        size = 75
+    }
+
+    artisans = {
+        culture = tatar
+        religion = animist
+        size = 200
+    }
+
+    soldiers = {
+        culture = tatar
+        religion = animist
+        size = 88
+    }
+
+    farmers = {
+        culture = russian
+        religion = animist
+        size = 82125
+    }
+
+    clergymen = {
+        culture = north_german
+        religion = animist
+        size = 75
+    }
+
+    artisans = {
+        culture = north_german
+        religion = animist
+        size = 300
+    }
+
+    soldiers = {
+        culture = north_german
+        religion = animist
+        size = 88
+    }
+
+    farmers = {
+        culture = north_german
+        religion = animist
+        size = 3575
+    }
+
+    clergymen = {
+        culture = ukrainian
+        religion = animist
+        size = 50
+    }
+
+    artisans = {
+        culture = ukrainian
+        religion = animist
+        size = 750
+    }
+
+    soldiers = {
+        culture = ukrainian
+        religion = animist
+        size = 88
+    }
+
+    farmers = {
+        culture = ukrainian
+        religion = animist
+        size = 2150
+    }
+}
+#Zaporozhia Region (648000)
+#under the rule of Russia in 1836
+#Melitopol (84000/21000 POPS)
+973 = {
+    aristocrats = {
+        culture = tatar
+        religion = animist
+        size = 250
+    }
+
+    bureaucrats = {
+        culture = tatar
+        religion = animist
+        size = 250
+    }
+
+    officers = {
+        culture = tatar
+        religion = animist
+        size = 75
+    }
+
+    clergymen = {
+        culture = tatar
+        religion = animist
+        size = 150
+    }
+
+    artisans = {
+        culture = tatar
+        religion = animist
+        size = 650
+    }
+
+    soldiers = {
+        culture = tatar
+        religion = animist
+        size = 313
+    }
+
+    farmers = {
+        culture = tatar
+        religion = animist
+        size = 5650
+    }
+
+    clergymen = {
+        culture = russian
+        religion = animist
+        size = 10
+    }
+
+    artisans = {
+        culture = russian
+        religion = animist
+        size = 200
+    }
+
+    farmers = {
+        culture = russian
+        religion = animist
+        size = 10540
+    }
+
+    aristocrats = {
+        culture = tatar
+        religion = animist
+        size = 200
+    }
+
+    bureaucrats = {
+        culture = tatar
+        religion = animist
+        size = 125
+    }
+
+    officers = {
+        culture = tatar
+        religion = animist
+        size = 100
+    }
+
+    clergymen = {
+        culture = tatar
+        religion = animist
+        size = 75
+    }
+
+    artisans = {
+        culture = tatar
+        religion = animist
+        size = 200
+    }
+
+    soldiers = {
+        culture = tatar
+        religion = animist
+        size = 88
+    }
+
+    farmers = {
+        culture = tatar
+        religion = animist
+        size = 2600
+    }
+}
+#Kramatorsk (240000/60000 POPS)
+974 = {
+    aristocrats = {
+        culture = tatar
+        religion = animist
+        size = 1250
+    }
+
+    clergymen = {
+        culture = tatar
+        religion = animist
+        size = 550
+    }
+
+    artisans = {
+        culture = tatar
+        religion = animist
+        size = 2250
+    }
+
+    soldiers = {
+        culture = tatar
+        religion = animist
+        size = 1035
+    }
+
+    farmers = {
+        culture = tatar
+        religion = animist
+        size = 32875
+    }
+
+    farmers = {
+        culture = russian
+        religion = animist
+        size = 32875
+    }
+
+    clergymen = {
+        culture = russian
+        religion = animist
+        size = 50
+    }
+
+    artisans = {
+        culture = russian
+        religion = animist
+        size = 750
+    }
+
+    soldiers = {
+        culture = russian
+        religion = animist
+        size = 43
+    }
+
+    farmers = {
+        culture = russian
+        religion = animist
+        size = 51675
+    }
+}
+#Yuzovka (76000/19000 POPS)
+975 = {
+    aristocrats = {
+        culture = tatar
+        religion = animist
+        size = 300
+    }
+
+    clergymen = {
+        culture = tatar
+        religion = animist
+        size = 125
+    }
+
+    artisans = {
+        culture = tatar
+        religion = animist
+        size = 500
+    }
+
+    soldiers = {
+        culture = tatar
+        religion = animist
+        size = 268
+    }
+
+    farmers = {
+        culture = tatar
+        religion = animist
+        size = 22925
+    }
+
+    farmers = {
+        culture = russian
+        religion = animist
+        size = 72925
+    }
+
+    clergymen = {
+        culture = russian
+        religion = animist
+        size = 10
+    }
+
+    artisans = {
+        culture = russian
+        religion = animist
+        size = 200
+    }
+
+    farmers = {
+        culture = russian
+        religion = animist
+        size = 540
+    }
+
+    aristocrats = {
+        culture = tatar
+        religion = animist
+        size = 150
+    }
+
+    clergymen = {
+        culture = tatar
+        religion = animist
+        size = 50
+    }
+
+    artisans = {
+        culture = tatar
+        religion = animist
+        size = 250
+    }
+
+    soldiers = {
+        culture = tatar
+        religion = animist
+        size = 88
+    }
+
+    farmers = {
+        culture = tatar
+        religion = animist
+        size = 3750
+    }
+}
+#Mariopol (248000/62000 POPS)
+976 = {
+    aristocrats = {
+        culture = tatar
+        religion = animist
+        size = 1400
+    }
+
+    clergymen = {
+        culture = tatar
+        religion = animist
+        size = 525
+    }
+
+    artisans = {
+        culture = tatar
+        religion = animist
+        size = 1275
+    }
+
+    soldiers = {
+        culture = tatar
+        religion = animist
+        size = 990
+    }
+
+    farmers = {
+        culture = tatar
+        religion = animist
+        size = 12150
+    }
+
+    clergymen = {
+        culture = russian
+        religion = animist
+        size = 50
+    }
+
+    artisans = {
+        culture = russian
+        religion = animist
+        size = 750
+    }
+
+    soldiers = {
+        culture = russian
+        religion = animist
+        size = 43
+    }
+
+    farmers = {
+        culture = russian
+        religion = animist
+        size = 1675
+    }
+
+    clergymen = {
+        culture = russian
+        religion = animist
+        size = 50
+    }
+
+    artisans = {
+        culture = russian
+        religion = animist
+        size = 1100
+    }
+
+    soldiers = {
+        culture = russian
+        religion = animist
+        size = 88
+    }
+
+    farmers = {
+        culture = russian
+        religion = animist
+        size = 43900
+    }
+
+    clergymen = {
+        culture = russian
+        religion = animist
+        size = 25
+    }
+
+    artisans = {
+        culture = russian
+        religion = animist
+        size = 75
+    }
+
+    soldiers = {
+        culture = russian
+        religion = animist
+        size = 43
+    }
+
+    farmers = {
+        culture = russian
+        religion = animist
+        size = 875
+    }
+}
+#Kursk Region (596000) #see Russia.txt for balance of region
+#under the rule of Russia in 1836
+#Kharkov (596000/149000 POPS) #now part of Ukraine
+978 = {
+    aristocrats = {
+        culture = tatar
+        religion = animist
+        size = 2250
+    }
+
+    clergymen = {
+        culture = tatar
+        religion = animist
+        size = 1375
+    }
+
+    artisans = {
+        culture = tatar
+        religion = animist
+        size = 6200
+    }
+
+    clerks = {
+        culture = tatar
+        religion = animist
+        size = 100
+    }
+
+    craftsmen = {
+        culture = tatar
+        religion = animist
+        size = 0
+    }
+
+    soldiers = {
+        culture = tatar
+        religion = animist
+        size = 2526
+    }
+
+    farmers = {
+        culture = tatar
+        religion = animist
+        size = 25125
+    }
+
+    clergymen = {
+        culture = ukrainian
+        religion = animist
+        size = 10
+    }
+
+    artisans = {
+        culture = ukrainian
+        religion = animist
+        size = 540
+    }
+
+    clerks = {
+        culture = ukrainian
+        religion = animist
+        size = 100
+    }
+
+    craftsmen = {
+        culture = ukrainian
+        religion = animist
+        size = 0
+    }
+
+    aristocrats = {
+        culture = tatar
+        religion = animist
+        size = 250
+    }
+
+    clergymen = {
+        culture = tatar
+        religion = animist
+        size = 75
+    }
+
+    artisans = {
+        culture = tatar
+        religion = animist
+        size = 500
+    }
+
+    soldiers = {
+        culture = tatar
+        religion = animist
+        size = 178
+    }
+
+    farmers = {
+        culture = russian
+        religion = animist
+        size = 110075
+    }
+}
+#Donbass Region (652000) #see Russia.txt for balance of region
+#under the rule of Russia in 1836
+#Luhansk (652000/163000 POPS) #now part of Ukraine
+980 = {
+    aristocrats = {
+        culture = tatar
+        religion = animist
+        size = 2900
+    }
+
+    clergymen = {
+        culture = tatar
+        religion = animist
+        size = 1325
+    }
+
+    artisans = {
+        culture = tatar
+        religion = animist
+        size = 7000
+    }
+
+    soldiers = {
+        culture = tatar
+        religion = animist
+        size = 2570
+    }
+
+    farmers = {
+        culture = tatar
+        religion = animist
+        size = 48350
+    }
+
+    aristocrats = {
+        culture = tatar
+        religion = animist
+        size = 450
+    }
+
+    clergymen = {
+        culture = tatar
+        religion = animist
+        size = 225
+    }
+
+    artisans = {
+        culture = tatar
+        religion = animist
+        size = 1100
+    }
+
+    soldiers = {
+        culture = tatar
+        religion = animist
+        size = 403
+    }
+
+    farmers = {
+        culture = russian
+        religion = animist
+        size = 140000
+    }
+}

@@ -1,0 +1,11 @@
+owner = BAV
+controller = BAV
+add_core = VEN
+add_core = SLO
+add_core = SMA
+trade_goods = grain
+life_rating = 35
+1861.1.1 = { 
+#	naval_base = 2
+}
+

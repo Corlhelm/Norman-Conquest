@@ -1,0 +1,10 @@
+owner = HAL
+controller = HAL
+add_core = FIN
+trade_goods = fish
+life_rating = 37
+fort = 1
+1861.1.1 = {
+	naval_base = 3
+}
+

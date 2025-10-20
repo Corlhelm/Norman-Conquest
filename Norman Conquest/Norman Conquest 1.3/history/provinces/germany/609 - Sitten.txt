@@ -1,0 +1,7 @@
+owner = APR
+controller = APR
+add_core = APR
+add_core = SAR
+trade_goods = coal
+life_rating = 35
+

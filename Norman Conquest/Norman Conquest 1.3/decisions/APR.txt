@@ -1,0 +1,119 @@
+political_decisions = {	
+	secure_burgundy = {
+		potential = {
+			NOT = {has_country_flag = burgundy_claimed}
+			OR = {
+				tag = APR
+			}
+		}
+		allow = {
+			war = no
+			state_n_government = 1
+		}
+		effect = {
+			add_accepted_culture = burgundian 
+			FRA_428 = {add_core = APR}
+			FRA_411 = {add_core = APR}
+			SWI_607 = {add_core = APR}
+			FRA_412 = {add_core = APR}
+			set_country_flag = burgundy_claimed
+		}
+	}
+	italian_expansion = {
+		potential = {
+			NOT = {has_country_flag = italian_expanded}
+			OR = {
+				tag = APR
+			}
+		}
+		allow = {
+			war = no
+			nationalism_n_imperialism = 1
+			owns = 724
+			owns = 765
+			owns = 762
+			owns = 726
+			owns = 739
+		}
+		effect = {
+			add_accepted_culture = sardinian 
+			AUS_726 = {add_core = APR}
+			PAP_738 = {add_core = APR}
+			SAR_765 = {add_core = APR}
+			SIC_763 = {add_core = APR}
+			set_country_flag = italian_expanded
+		}
+	}
+	spanish_domination = {
+		potential = {
+			NOT = {has_country_flag = spain_dominated}
+			OR = {
+				tag = APR
+			}
+		}
+		allow = {
+			war = no
+			owns = 498
+			owns = 503
+			owns = 493
+			owns = 495
+			owns = 506
+			owns = 513
+			owns = 509
+			owns = 487
+			owns = 477
+		}
+		effect = {
+			add_accepted_culture = spanish 
+			add_accepted_culture = basque
+			SPA_506 = {add_core = APR}
+			FRA_444 = {add_core = APR}
+			set_country_flag = spain_dominated
+		}
+	}
+	accept_emporiae = {
+		potential = {
+			NOT = {has_country_flag = emporiae_accepted}
+			OR = {
+				tag = APR
+			}
+		}
+		allow = {
+			war = no
+			empiricism = 1
+			owns = 2463
+		}
+		effect = {
+			add_accepted_culture = empurien 
+			URU_2344 = {add_core = APR}
+			set_country_flag = emporiae_accepted
+		}
+	}
+	reorganize_sumatra = {
+		potential = {
+			NOT = {has_country_flag = sumatra_reorganized}
+			OR = {
+				tag = APR
+			}
+		}
+		allow = {
+			war = no
+			raider_group_doctrine = 1
+		}
+		effect = {
+			badboy = 2
+			any_country = {
+				limit = {
+					vassal_of = APR 
+					OR = {
+						tag = SAK
+						tag = DJA
+					}
+				}
+				country_event = { id = 110001 days = 0 }
+			}
+
+			set_country_flag = sumatra_reorganized
+		}
+	}
+}

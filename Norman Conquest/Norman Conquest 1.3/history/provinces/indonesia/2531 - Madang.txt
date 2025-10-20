@@ -1,0 +1,6 @@
+owner = NGU
+controller = NGU
+add_core = NGU
+trade_goods = grain
+life_rating = 35
+

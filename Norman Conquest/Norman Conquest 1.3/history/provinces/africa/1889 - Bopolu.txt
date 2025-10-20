@@ -1,0 +1,7 @@
+owner = NRM
+controller = NRM
+trade_goods = iron
+life_rating = 20
+
+
+

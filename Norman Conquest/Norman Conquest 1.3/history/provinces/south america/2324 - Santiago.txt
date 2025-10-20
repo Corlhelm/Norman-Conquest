@@ -1,0 +1,6 @@
+owner = AZI
+controller = AZI
+add_core = AZI
+trade_goods = coal
+life_rating = 38
+

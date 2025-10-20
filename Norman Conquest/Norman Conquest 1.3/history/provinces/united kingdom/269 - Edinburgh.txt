@@ -1,0 +1,9 @@
+owner = ALO
+controller = ALO
+add_core = ALO
+trade_goods = coal
+life_rating = 40
+1861.1.1 = { 
+	railroad = 3 
+}
+

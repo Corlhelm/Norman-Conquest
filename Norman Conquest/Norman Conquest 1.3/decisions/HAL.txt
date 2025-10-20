@@ -1,0 +1,120 @@
+political_decisions = {	
+	integrate_scandinavia = {
+		potential = {
+			NOT = {has_country_flag = scandinavia_integrated}
+			tag = HAL
+		}
+		allow = {
+			war = no
+			state_n_government = 1
+		}
+		effect = {
+			add_accepted_culture = swedish 
+			add_accepted_culture = norwegian 
+			NOR = {all_core = {add_core = THIS}}
+			SWE = {all_core = {add_core = THIS}}
+			any_country = {
+				limit = {
+					OR = {
+						tag = SWE
+					}
+				}
+				country_event = { id=11101 days=0 }
+			}
+			any_country = {
+				limit = {
+					OR = {
+						tag = NOR
+					}
+				}
+				country_event = { id=11101 days=0 }
+			}
+			set_country_flag = scandinavia_integrated
+			badboy = 5
+			inherit = NOR
+			inherit = SWE
+		}
+	}
+	integrate_polabian = {
+		potential = {
+			NOT = {has_country_flag = integrated_polabian}
+			tag = HAL
+		}
+		allow = {
+			war = no
+			owns = 546
+			owns = 549
+			owns = 536
+		}
+		effect = {
+			add_accepted_culture = polabian
+			set_country_flag = integrated_polabian
+		}
+	}
+	conquest_lit = {
+		potential = {
+			NOT = {has_country_flag = lit_annex}
+			tag = HAL
+		}
+		allow = {
+			war = no
+			nationalism_n_imperialism = 1
+				360 = { 
+					OR = {
+						owned_by = THIS 
+						owner = { 
+							AND = { 
+								in_sphere = THIS
+								OR = { is_vassal = no vassal_of = THIS }
+							}
+						}
+					}
+				}
+				357 = { 
+					OR = {
+						owned_by = THIS 
+						owner = { 
+							AND = { 
+								in_sphere = THIS
+								OR = { is_vassal = no vassal_of = THIS }
+							}
+						}
+					}
+				}
+		}
+		effect = {
+			badboy = 5
+			LIT = {all_core = {add_core = THIS}}
+			add_accepted_culture = lithuanian
+			set_country_flag = lit_annex
+		}
+	}
+	liberty_enlightening_the_world = {
+		potential = {
+			NOT = {
+				has_global_flag = statue_of_liberty_has_been_built
+			}
+			tag = HAL
+		}
+	
+		allow = {
+			cheap_steel = 1
+			year = 1860
+			money = 100000
+		}
+	
+		effect = {
+			set_global_flag = statue_of_liberty_has_been_built
+			any_pop = {
+				militancy = -0.5
+			}
+			money = -100000
+			HAL = {
+				country_event = { id= 18898 days=0 }
+			}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+}

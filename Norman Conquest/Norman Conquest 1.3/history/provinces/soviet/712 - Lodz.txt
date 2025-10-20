@@ -1,0 +1,34 @@
+owner = LOD
+controller = LOD
+add_core = LOD
+add_core = POL
+add_core = BOH
+trade_goods = cattle
+
+life_rating = 35
+1861.1.1 = {
+	
+	state_building = {
+		
+		level = 1
+		
+		building = fabric_factory
+		
+		upgrade = yes
+	
+	}
+	
+	state_building = {
+		
+		level = 1
+		
+		building = regular_clothes_factory
+		
+		upgrade = yes
+	
+	} 
+
+}
+
+1861.1.1 = { railroad = 3 }
+

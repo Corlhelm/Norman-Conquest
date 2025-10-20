@@ -1,0 +1,6 @@
+owner = AZI
+controller = AZI
+add_core = AZI
+trade_goods = fruit
+
+life_rating = 35

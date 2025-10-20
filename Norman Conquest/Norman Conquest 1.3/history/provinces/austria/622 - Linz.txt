@@ -1,0 +1,12 @@
+owner = BAV
+controller = BAV
+add_core = BAV
+add_core = NGF
+add_core = HUG
+trade_goods = sulphur
+life_rating = 38
+1861.1.1 = { 
+	railroad = 3
+	fort = 2
+}
+

@@ -1,0 +1,7 @@
+owner = NLI
+controller = NLI 
+add_core = NLI 
+add_core = NBE
+
+trade_goods = grain
+life_rating = 35

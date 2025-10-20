@@ -1,0 +1,14 @@
+owner = GNV
+controller = GNV
+add_core = GNV
+add_core = NGF
+trade_goods = iron
+life_rating = 38
+fort = 1
+1861.1.1 = { 
+	railroad = 1 
+	fort = 2
+}
+
+
+

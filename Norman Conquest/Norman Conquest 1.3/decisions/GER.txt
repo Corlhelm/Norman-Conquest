@@ -1,0 +1,237 @@
+political_decisions = {
+	german_federation = {
+		potential = {
+			NOT = {
+				exists = NGF
+				exists = GER
+			}
+			NOT = {has_country_flag = german_federated}
+			OR = {
+				tag = BAV
+				tag = FRC
+				tag = PAL
+				tag = RHI
+				tag = MNR
+				tag = LIP
+				tag = BRA
+				tag = THU
+				tag = BRN
+				tag = SAX
+			}
+		}
+		allow = {
+			war = no
+			state_n_government = 1
+			or = {
+				owns = 599
+				599 = {
+					owner = {
+						vassal_of = THIS
+					}
+				}
+			}
+			or = {
+				owns = 619
+				619 = {
+					owner = {
+						vassal_of = THIS
+					}
+				}
+			}
+			or = {
+				owns = 613
+				613 = {
+					owner = {
+						vassal_of = THIS
+					}
+				}
+			}
+			or = {
+				owns = 603
+				603 = {
+					owner = {
+						vassal_of = THIS
+					}
+				}
+			}
+			or = {
+				owns = 589
+				589 = {
+					owner = {
+						vassal_of = THIS
+					}
+				}
+			}
+			or = {
+				owns = 586
+				586 = {
+					owner = {
+						vassal_of = THIS
+					}
+				}
+			}
+			or = {
+				owns = 597
+				597 = {
+					owner = {
+						vassal_of = THIS
+					}
+				}
+			}
+			or = {
+				owns = 564
+				564 = {
+					owner = {
+						vassal_of = THIS
+					}
+				}
+			}
+			or = {
+				owns = 571
+				571 = {
+					owner = {
+						vassal_of = THIS
+					}
+				}
+			}
+			or = {
+				owns = 561
+				561 = {
+					owner = {
+						vassal_of = THIS
+					}
+				}
+			}
+		}
+		effect = {
+			change_tag = NGF
+			primary_culture = south_german
+			add_accepted_culture = north_german
+			set_country_flag = german_federated
+			BAV = {all_core = {remove_core = BAV}}
+			FRC = {all_core = {remove_core = FRC}}
+		}
+	}
+
+	secure_adriatic_access = {
+		potential = {
+			NOT = {has_country_flag = adriatic_expansion}
+			OR = {
+				tag = BAV
+				tag = NGF
+				capital = 599
+			}
+		}
+		allow = {
+			war = no
+			empiricism = 1
+			owns = 729
+			owns = 736
+			owns = 768
+			capital = 599
+		}
+		effect = {
+			add_accepted_culture = venetian
+			add_accepted_culture = slovene
+			AUS_729 = {add_core = THIS}
+			AUS_778 = {add_core = THIS}
+			AUS_768 = {add_core = THIS}
+			set_country_flag = adriatic_expansion
+		}
+	}
+
+	bring_in_dutch = {
+		potential = {
+			NOT = {has_country_flag = dutch_cored}
+			OR = {
+				tag = FRC
+				tag = NGF
+				capital = 564
+			}
+		}
+		allow = {
+			war = no
+			empiricism = 1
+			owns = 375
+			owns = 379
+			owns = 383
+			capital = 564
+		}
+		effect = {
+			add_accepted_culture = dutch
+			add_accepted_culture = frisian
+			NET_375 = {add_core = THIS}
+			NET_379 = {add_core = THIS}
+			NET_385 = {add_core = THIS}
+			set_country_flag = dutch_cored
+		}
+	}
+
+	integrate_pomerania = {
+		potential = {
+			NOT = {has_country_flag = pomerania_integrated}
+			OR = {
+				tag = BAV
+				tag = FRC
+				tag = PAL
+				tag = RHI
+				tag = MNR
+				tag = LIP
+				tag = BRA
+				tag = THU
+				tag = BRN
+				tag = SAX
+				tag = NGF
+			}
+		}
+		allow = {
+			war = no
+			tag = NGF
+			nationalism_n_imperialism = 1
+			owns = 553
+			owns = 549
+			owns = 558
+			owns = 546
+		}
+		effect = {
+			add_accepted_culture = polabian
+			PRU_549 = {add_core = NGF}
+			MEC_545 = {add_core = NGF}
+			set_country_flag = pomerania_integrated
+		}
+	}
+
+	integrate_lower_saxony = {
+		potential = {
+			NOT = {has_country_flag = lower_saxony_integrated}
+			OR = {
+				tag = BAV
+				tag = FRC
+				tag = PAL
+				tag = RHI
+				tag = MNR
+				tag = LIP
+				tag = BRA
+				tag = THU
+				tag = BRN
+				tag = SAX
+				tag = NGF
+			}
+		}
+		allow = {
+			war = no
+			tag = NGF
+			nationalism_n_imperialism = 1
+			owns = 553
+			owns = 580
+			owns = 534
+			owns = 540
+		}
+		effect = {
+			HAN_536 = {add_core = NGF}
+			HAN_538 = {add_core = NGF}
+			set_country_flag = lower_saxony_integrated
+		}
+	}
+
+}

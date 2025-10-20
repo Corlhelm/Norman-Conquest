@@ -1,0 +1,202 @@
+political_decisions = {	
+	integrate_north = {
+		potential = {
+			tag = PAP
+			NOT = {has_country_flag = integrated_north}
+		}
+		allow = {
+			war = no
+			nationalism_n_imperialism = 1
+		}
+		effect = {
+			set_country_flag = integrated_north
+			add_accepted_culture = north_italian
+			PAP_738 = {add_core = PAP}
+			PAP_741 = {add_core = PAP}
+			TUS_744 = {add_core = PAP}
+			any_country = {
+				limit = {
+					or = {
+						tag = TUS
+						tag = MOD
+						tag = FRR
+					}
+				}
+				country_event = { id=11101 days=0 }
+			}
+		}
+	}
+
+	integrate_sicily = {
+		potential = {
+			tag = PAP
+			NOT = {has_country_flag = integrated_scily}
+		}
+		allow = {
+			war = no
+			owns = 762
+		}
+		effect = {
+			add_accepted_culture = sardinian
+			SIC_763 = {add_core = PAP}
+		}
+	}
+
+	new_form_italy = {
+		potential = {
+			is_culture_group = italian
+			NOT = {has_country_flag = form_italy}
+		}
+		allow = {
+			war = no
+			or = {
+				owns = 749
+				749 = {
+					owner = {
+						vassal_of = THIS
+					}
+				}
+			}
+			or = {
+				owns = 754
+				754 = {
+					owner = {
+						vassal_of = THIS
+					}
+				}
+			}
+			or = {
+				owns = 753
+				753 = {
+					owner = {
+						vassal_of = THIS
+					}
+				}
+			}
+			or = {
+				owns = 758
+				758 = {
+					owner = {
+						vassal_of = THIS
+					}
+				}
+			}
+			or = {
+				owns = 762
+				762 = {
+					owner = {
+						vassal_of = THIS
+					}
+				}
+			}
+			or = {
+				owns = 744
+				744 = {
+					owner = {
+						vassal_of = THIS
+					}
+				}
+			}
+			or = {
+				owns = 741
+				741 = {
+					owner = {
+						vassal_of = THIS
+					}
+				}
+			}
+			or = {
+				owns = 739
+				739 = {
+					owner = {
+						vassal_of = THIS
+					}
+				}
+			}
+			or = {
+				owns = 724
+				724 = {
+					owner = {
+						vassal_of = THIS
+					}
+				}
+			}
+			or = {
+				owns = 726
+				726 = {
+					owner = {
+						vassal_of = THIS
+					}
+				}
+			}
+			or = {
+				owns = 729
+				729 = {
+					owner = {
+						vassal_of = THIS
+					}
+				}
+			}
+		}
+		effect = {
+			change_tag = ITA
+			set_country_flag = form_italy
+			primary_culture = south_italian
+			add_accepted_culture = north_italian
+			add_accepted_culture = venetian
+			add_accepted_culture = sardinian
+			any_country = {
+				limit = {
+					is_culture_group = THIS
+					NOT = {
+						tag = THIS
+					}
+				}
+				country_event = { id=11101 days=0 }
+			}
+			PAP = {all_core = {add_core = ITA remove_core = PAP}}
+			TUS = {all_core = {add_core = ITA remove_core = TUS}}
+			FRR = {all_core = {add_core = ITA remove_core = FRR}}
+			SIC_763 = {add_core = ITA}
+			SAR_720 = {add_core = ITA}
+			AUS_726 = {add_core = ITA}
+			PAP_738 = {add_core = ITA}
+			AUS_729 = {add_core = ITA}
+		}
+	}
+	avanti_yippee = {
+		potential = {
+			NOT = {has_country_flag = has_avanti_yippee}
+			is_culture_group = italian
+		}
+		allow = {
+			war = no
+			tag = ITA
+			empiricism = 1
+		}
+		effect = { 
+			SAR_466 = {add_core = ITA}
+			SAR_765 = {add_core = ITA}
+			AUS_778 = {add_core = ITA}
+			set_country_flag = has_avanti_yippee
+		}
+	}
+	integrate_holy_land = {
+		potential = {
+			NOT = {has_country_flag = integrated_holy_land}
+			has_country_flag = papal
+		}
+		allow = {
+			war = no
+			year = 1840
+		}
+		effect = { 
+			add_accepted_culture = outremer
+			EGY_921 = {add_core = THIS}
+			EGY_1746 = {add_core = THIS}
+			EGY_1757 = {add_core = THIS}
+			inherit = JER
+			set_country_flag = integrated_holy_land
+		}
+	}
+}

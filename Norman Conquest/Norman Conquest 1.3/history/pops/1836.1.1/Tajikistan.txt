@@ -1,0 +1,160 @@
+#Mawarannahr Region (200000) #see turkichstan.txt, turkicistan.txt, Kirghizstan.txt and turkicistan.txt for balance of region
+#under the rule of Kokand in 1836
+#Khujand (200000/50000 POPS) #now part of turkicistan
+1201 = {
+    aristocrats = {
+        culture = turkish
+        religion = orthodox
+        size = 797
+    }
+
+    clergymen = {
+        culture = turkish
+        religion = orthodox
+        size = 411
+    }
+
+    artisans = {
+        culture = turkish
+        religion = orthodox
+        size = 2059
+    }
+
+    soldiers = {
+        culture = turkish
+        religion = orthodox
+        size = 187
+    }
+
+    farmers = {
+        culture = turkish
+        religion = orthodox
+        size = 37503
+    }
+
+    aristocrats = {
+        culture = turkish
+        religion = orthodox
+        size = 180
+    }
+
+    clergymen = {
+        culture = turkish
+        religion = orthodox
+        size = 77
+    }
+
+    artisans = {
+        culture = turkish
+        religion = orthodox
+        size = 514
+    }
+
+    soldiers = {
+        culture = turkish
+        religion = orthodox
+        size = 46
+    }
+
+    farmers = {
+        culture = turkish
+        religion = orthodox
+        size = 9420
+    }
+}
+#Badakhshan Region (212000)
+#under the rule of Kokand in 1836
+#Kulob (120000/30000 POPS)
+1207 = {
+    aristocrats = {
+        culture = turkish
+        religion = orthodox
+        size = 592
+    }
+
+    clergymen = {
+        culture = turkish
+        religion = orthodox
+        size = 283
+    }
+
+    artisans = {
+        culture = turkish
+        religion = orthodox
+        size = 1492
+    }
+
+    soldiers = {
+        culture = turkish
+        religion = orthodox
+        size = 117
+    }
+
+    farmers = {
+        culture = turkish
+        religion = orthodox
+        size = 28262
+    }
+}
+#Khorugh (92000/23000 POPS)
+1208 = {
+    aristocrats = {
+        culture = pashtun
+        religion = orthodox
+        size = 562
+    }
+
+    clergymen = {
+        culture = pashtun
+        religion = orthodox
+        size = 280
+    }
+
+    artisans = {
+        culture = pashtun
+        religion = orthodox
+        size = 1366
+    }
+
+    soldiers = {
+        culture = pashtun
+        religion = orthodox
+        size = 510
+    }
+
+    farmers = {
+        culture = pashtun
+        religion = orthodox
+        size = 28071
+    }
+
+    aristocrats = {
+        culture = turkish
+        religion = orthodox
+        size = 120
+    }
+
+    clergymen = {
+        culture = turkish
+        religion = orthodox
+        size = 120
+    }
+
+    artisans = {
+        culture = turkish
+        religion = orthodox
+        size = 280
+    }
+
+    soldiers = {
+        culture = turkish
+        religion = orthodox
+        size = 71
+    }
+
+    farmers = {
+        culture = turkish
+        religion = orthodox
+        size = 5871
+    }
+}

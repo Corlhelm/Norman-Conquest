@@ -1,0 +1,888 @@
+#Xinjiang Region (1356000)
+#under the "rule" of China in 1836
+#Kashgar (268000/67000 POPS)
+1594 = {
+    aristocrats = {
+        culture = turkic
+        religion = orthodox
+        size = 1650
+    }
+
+    bureaucrats = {
+        culture = turkic
+        religion = orthodox
+        size = 375
+    }
+
+    officers = {
+        culture = turkic
+        religion = orthodox
+        size = 487
+    }
+
+    clergymen = {
+        culture = turkic
+        religion = orthodox
+        size = 787
+    }
+
+    artisans = {
+        culture = turkic
+        religion = orthodox
+        size = 3900
+    }
+
+    soldiers = {
+        culture = turkic
+        religion = orthodox
+        size = 787
+    }
+
+    farmers = {
+        culture = turkic
+        religion = orthodox
+        size = 70162
+    }
+
+    aristocrats = {
+        culture = turkic
+        religion = orthodox
+        size = 337
+    }
+
+    clergymen = {
+        culture = turkic
+        religion = orthodox
+        size = 187
+    }
+
+    artisans = {
+        culture = turkic
+        religion = orthodox
+        size = 862
+    }
+
+    soldiers = {
+        culture = turkic
+        religion = orthodox
+        size = 150
+    }
+
+    farmers = {
+        culture = turkic
+        religion = orthodox
+        size = 16462
+    }
+
+    clergymen = {
+        culture = turkic
+        religion = orthodox
+        size = 75
+    }
+
+    artisans = {
+        culture = turkic
+        religion = orthodox
+        size = 750
+    }
+
+    farmers = {
+        culture = turkic
+        religion = orthodox
+        size = 2175
+    }
+
+    clergymen = {
+        culture = turkic
+        religion = orthodox
+        size = 37
+    }
+
+    artisans = {
+        culture = turkic
+        religion = orthodox
+        size = 1462
+    }
+}
+#Ili (168000/42000 POPS)
+1595 = {
+    aristocrats = {
+        culture = turkic
+        religion = orthodox
+        size = 862
+    }
+
+    clergymen = {
+        culture = turkic
+        religion = orthodox
+        size = 450
+    }
+
+    artisans = {
+        culture = turkic
+        religion = orthodox
+        size = 2250
+    }
+
+    soldiers = {
+        culture = turkic
+        religion = orthodox
+        size = 450
+    }
+
+    farmers = {
+        culture = turkic
+        religion = orthodox
+        size = 40987
+    }
+
+    aristocrats = {
+        culture = turkic
+        religion = orthodox
+        size = 150
+    }
+
+    clergymen = {
+        culture = turkic
+        religion = orthodox
+        size = 75
+    }
+
+    artisans = {
+        culture = turkic
+        religion = orthodox
+        size = 450
+    }
+
+    soldiers = {
+        culture = turkic
+        religion = orthodox
+        size = 112
+    }
+
+    farmers = {
+        culture = turkic
+        religion = orthodox
+        size = 8212
+    }
+
+    aristocrats = {
+        culture = turkic
+        religion = orthodox
+        size = 7
+    }
+
+    clergymen = {
+        culture = turkic
+        religion = orthodox
+        size = 7
+    }
+
+    artisans = {
+        culture = turkic
+        religion = orthodox
+        size = 17
+    }
+
+    soldiers = {
+        culture = turkic
+        religion = orthodox
+        size = 2
+    }
+
+    farmers = {
+        culture = turkic
+        religion = orthodox
+        size = 337
+    }
+
+    aristocrats = {
+        culture = turkic
+        religion = orthodox
+        size = 150
+    }
+
+    clergymen = {
+        culture = turkic
+        religion = orthodox
+        size = 75
+    }
+
+    artisans = {
+        culture = turkic
+        religion = orthodox
+        size = 375
+    }
+
+    soldiers = {
+        culture = turkic
+        religion = orthodox
+        size = 75
+    }
+
+    farmers = {
+        culture = turkic
+        religion = orthodox
+        size = 6825
+    }
+
+    aristocrats = {
+        culture = turkic
+        religion = orthodox
+        size = 7
+    }
+
+    clergymen = {
+        culture = turkic
+        religion = orthodox
+        size = 7
+    }
+
+    artisans = {
+        culture = turkic
+        religion = orthodox
+        size = 17
+    }
+
+    soldiers = {
+        culture = turkic
+        religion = orthodox
+        size = 2
+    }
+
+    farmers = {
+        culture = turkic
+        religion = orthodox
+        size = 337
+    }
+}
+#Tulta (88000/22000 POPS)
+1596 = {
+    aristocrats = {
+        culture = turkic
+        religion = orthodox
+        size = 187
+    }
+
+    clergymen = {
+        culture = turkic
+        religion = orthodox
+        size = 112
+    }
+
+    artisans = {
+        culture = turkic
+        religion = orthodox
+        size = 525
+    }
+
+    soldiers = {
+        culture = turkic
+        religion = orthodox
+        size = 112
+    }
+
+    farmers = {
+        culture = turkic
+        religion = orthodox
+        size = 9562
+    }
+
+    aristocrats = {
+        culture = turkic
+        religion = orthodox
+        size = 187
+    }
+
+    clergymen = {
+        culture = turkic
+        religion = orthodox
+        size = 112
+    }
+
+    artisans = {
+        culture = turkic
+        religion = orthodox
+        size = 525
+    }
+
+    soldiers = {
+        culture = turkic
+        religion = orthodox
+        size = 112
+    }
+
+    farmers = {
+        culture = turkic
+        religion = orthodox
+        size = 9562
+    }
+
+    aristocrats = {
+        culture = turkic
+        religion = orthodox
+        size = 7
+    }
+
+    clergymen = {
+        culture = turkic
+        religion = orthodox
+        size = 7
+    }
+
+    artisans = {
+        culture = turkic
+        religion = orthodox
+        size = 17
+    }
+
+    soldiers = {
+        culture = turkic
+        religion = orthodox
+        size = 2
+    }
+
+    farmers = {
+        culture = turkic
+        religion = orthodox
+        size = 337
+    }
+
+    aristocrats = {
+        culture = turkic
+        religion = orthodox
+        size = 187
+    }
+
+    clergymen = {
+        culture = turkic
+        religion = orthodox
+        size = 112
+    }
+
+    artisans = {
+        culture = turkic
+        religion = orthodox
+        size = 525
+    }
+
+    soldiers = {
+        culture = turkic
+        religion = orthodox
+        size = 112
+    }
+
+    farmers = {
+        culture = turkic
+        religion = orthodox
+        size = 9562
+    }
+
+    aristocrats = {
+        culture = turkic
+        religion = orthodox
+        size = 7
+    }
+
+    clergymen = {
+        culture = turkic
+        religion = orthodox
+        size = 7
+    }
+
+    artisans = {
+        culture = turkic
+        religion = orthodox
+        size = 17
+    }
+
+    soldiers = {
+        culture = turkic
+        religion = orthodox
+        size = 2
+    }
+
+    farmers = {
+        culture = turkic
+        religion = orthodox
+        size = 337
+    }
+}
+#Aksu (192000/48000 POPS)
+1597 = {
+    aristocrats = {
+        culture = turkic
+        religion = orthodox
+        size = 1425
+    }
+
+    clergymen = {
+        culture = turkic
+        religion = orthodox
+        size = 750
+    }
+
+    artisans = {
+        culture = turkic
+        religion = orthodox
+        size = 3600
+    }
+
+    soldiers = {
+        culture = turkic
+        religion = orthodox
+        size = 750
+    }
+
+    farmers = {
+        culture = turkic
+        religion = orthodox
+        size = 65475
+    }
+}
+#Khotan (88000/22000 POPS)
+1598 = {
+    aristocrats = {
+        culture = turkic
+        religion = orthodox
+        size = 637
+    }
+
+    clergymen = {
+        culture = turkic
+        religion = orthodox
+        size = 337
+    }
+
+    artisans = {
+        culture = turkic
+        religion = orthodox
+        size = 1650
+    }
+
+    soldiers = {
+        culture = turkic
+        religion = orthodox
+        size = 337
+    }
+
+    farmers = {
+        culture = turkic
+        religion = orthodox
+        size = 30037
+    }
+}
+#Kumul (188000/47000 POPS)
+1599 = {
+    aristocrats = {
+        culture = turkic
+        religion = orthodox
+        size = 1275
+    }
+
+    clergymen = {
+        culture = turkic
+        religion = orthodox
+        size = 637
+    }
+
+    artisans = {
+        culture = turkic
+        religion = orthodox
+        size = 3225
+    }
+
+    soldiers = {
+        culture = turkic
+        religion = orthodox
+        size = 637
+    }
+
+    farmers = {
+        culture = turkic
+        religion = orthodox
+        size = 58800
+    }
+
+    aristocrats = {
+        culture = turkic
+        religion = orthodox
+        size = 17
+    }
+
+    clergymen = {
+        culture = turkic
+        religion = orthodox
+        size = 26
+    }
+
+    artisans = {
+        culture = turkic
+        religion = orthodox
+        size = 55
+    }
+
+    soldiers = {
+        culture = turkic
+        religion = orthodox
+        size = 8
+    }
+
+    farmers = {
+        culture = turkic
+        religion = orthodox
+        size = 1012
+    }
+
+    clergymen = {
+        culture = turkic
+        religion = orthodox
+        size = 8
+    }
+
+    artisans = {
+        culture = turkic
+        religion = orthodox
+        size = 17
+    }
+
+    soldiers = {
+        culture = turkic
+        religion = orthodox
+        size = 8
+    }
+
+    farmers = {
+        culture = turkic
+        religion = orthodox
+        size = 337
+    }
+
+    aristocrats = {
+        culture = turkic
+        religion = orthodox
+        size = 17
+    }
+
+    clergymen = {
+        culture = turkic
+        religion = orthodox
+        size = 27
+    }
+
+    artisans = {
+        culture = turkic
+        religion = orthodox
+        size = 55
+    }
+
+    soldiers = {
+        culture = turkic
+        religion = orthodox
+        size = 8
+    }
+
+    farmers = {
+        culture = turkic
+        religion = orthodox
+        size = 1012
+    }
+
+    clergymen = {
+        culture = turkic
+        religion = orthodox
+        size = 8
+    }
+
+    artisans = {
+        culture = turkic
+        religion = orthodox
+        size = 17
+    }
+
+    soldiers = {
+        culture = turkic
+        religion = orthodox
+        size = 8
+    }
+
+    farmers = {
+        culture = turkic
+        religion = orthodox
+        size = 337
+    }
+}
+#Urumqi (332000/83000 POPS)
+1600 = {
+    aristocrats = {
+        culture = turkic
+        religion = orthodox
+        size = 1800
+    }
+
+    clergymen = {
+        culture = turkic
+        religion = orthodox
+        size = 900
+    }
+
+    artisans = {
+        culture = turkic
+        religion = orthodox
+        size = 4950
+    }
+
+    soldiers = {
+        culture = turkic
+        religion = orthodox
+        size = 1012
+    }
+
+    farmers = {
+        culture = turkic
+        religion = orthodox
+        size = 90337
+    }
+
+    aristocrats = {
+        culture = turkic
+        religion = orthodox
+        size = 46
+    }
+
+    clergymen = {
+        culture = turkic
+        religion = orthodox
+        size = 26
+    }
+
+    artisans = {
+        culture = turkic
+        religion = orthodox
+        size = 150
+    }
+
+    soldiers = {
+        culture = turkic
+        religion = orthodox
+        size = 26
+    }
+
+    farmers = {
+        culture = turkic
+        religion = orthodox
+        size = 2746
+    }
+
+    bureaucrats = {
+        culture = turkic
+        religion = orthodox
+        size = 17
+    }
+
+    clergymen = {
+        culture = turkic
+        religion = orthodox
+        size = 17
+    }
+
+    artisans = {
+        culture = turkic
+        religion = orthodox
+        size = 55
+    }
+
+    soldiers = {
+        culture = turkic
+        religion = orthodox
+        size = 17
+    }
+
+    farmers = {
+        culture = turkic
+        religion = orthodox
+        size = 1030
+    }
+
+    aristocrats = {
+        culture = turkic
+        religion = orthodox
+        size = 37
+    }
+
+    clergymen = {
+        culture = turkic
+        religion = orthodox
+        size = 75
+    }
+
+    artisans = {
+        culture = turkic
+        religion = orthodox
+        size = 150
+    }
+
+    soldiers = {
+        culture = turkic
+        religion = orthodox
+        size = 37
+    }
+
+    farmers = {
+        culture = turkic
+        religion = orthodox
+        size = 2700
+    }
+
+    aristocrats = {
+        culture = turkic
+        religion = orthodox
+        size = 112
+    }
+
+    clergymen = {
+        culture = turkic
+        religion = orthodox
+        size = 112
+    }
+
+    artisans = {
+        culture = turkic
+        religion = orthodox
+        size = 300
+    }
+
+    soldiers = {
+        culture = turkic
+        religion = orthodox
+        size = 75
+    }
+
+    farmers = {
+        culture = turkic
+        religion = orthodox
+        size = 5400
+    }
+
+    aristocrats = {
+        culture = turkic
+        religion = orthodox
+        size = 46
+    }
+
+    clergymen = {
+        culture = turkic
+        religion = orthodox
+        size = 27
+    }
+
+    artisans = {
+        culture = turkic
+        religion = orthodox
+        size = 150
+    }
+
+    soldiers = {
+        culture = turkic
+        religion = orthodox
+        size = 27
+    }
+
+    farmers = {
+        culture = turkic
+        religion = orthodox
+        size = 2746
+    }
+
+    bureaucrats = {
+        culture = turkic
+        religion = orthodox
+        size = 17
+    }
+
+    clergymen = {
+        culture = turkic
+        religion = orthodox
+        size = 17
+    }
+
+    artisans = {
+        culture = turkic
+        religion = orthodox
+        size = 55
+    }
+
+    soldiers = {
+        culture = turkic
+        religion = orthodox
+        size = 17
+    }
+
+    farmers = {
+        culture = turkic
+        religion = orthodox
+        size = 1030
+    }
+}
+#Lopnur (32000/8000 POPS)
+2607 = {
+    aristocrats = {
+        culture = turkic
+        religion = orthodox
+        size = 112
+    }
+
+    clergymen = {
+        culture = turkic
+        religion = orthodox
+        size = 75
+    }
+
+    artisans = {
+        culture = turkic
+        religion = orthodox
+        size = 375
+    }
+
+    soldiers = {
+        culture = turkic
+        religion = orthodox
+        size = 75
+    }
+
+    farmers = {
+        culture = turkic
+        religion = orthodox
+        size = 6862
+    }
+
+    aristocrats = {
+        culture = turkic
+        religion = orthodox
+        size = 75
+    }
+
+    clergymen = {
+        culture = turkic
+        religion = orthodox
+        size = 112
+    }
+
+    artisans = {
+        culture = turkic
+        religion = orthodox
+        size = 225
+    }
+
+    soldiers = {
+        culture = turkic
+        religion = orthodox
+        size = 37
+    }
+
+    farmers = {
+        culture = turkic
+        religion = orthodox
+        size = 4050
+    }
+}

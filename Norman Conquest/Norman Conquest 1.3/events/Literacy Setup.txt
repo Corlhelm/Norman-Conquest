@@ -1,0 +1,183 @@
+country_event = {
+    id = 10000001
+    title = "Literacy Setup"
+    desc = " "
+
+    is_triggered_only = yes
+
+    option = {
+        name = "Cool"
+        set_country_flag = lit_setup
+        any_pop = {
+            limit = {
+                OR = {
+                    has_pop_culture = scottish
+		}
+            }
+            literacy = 0.74
+        }
+        any_pop = {
+            limit = {
+                OR = {
+                    has_pop_culture = danish
+                    has_pop_culture = swedish
+                    has_pop_culture = norwegian
+                    has_pop_culture = icelandic
+		}
+            }
+            literacy = 0.64
+        }
+        any_pop = {
+            limit = {
+                OR = {
+                    has_pop_culture = dutch
+                    has_pop_culture = flemish
+                    has_pop_culture = frisian
+                    has_pop_culture = vinlander
+                    has_pop_culture = finnish
+		}
+            }
+            literacy = 0.59
+        }
+        any_pop = {
+            limit = {
+                OR = {
+                    has_pop_culture = welsh
+                    has_pop_culture = czech
+                    has_pop_culture = ashkenazi
+		}
+            }
+            literacy = 0.54
+        }
+        any_pop = {
+            limit = {
+                OR = {
+                    has_pop_culture = french
+                    has_pop_culture = pomeranian
+                    has_pop_culture = north_german
+                    has_pop_culture = south_german
+                    has_pop_culture = polabian
+		}
+            }
+            literacy = 0.49
+        }
+        any_pop = {
+            limit = {
+                OR = {
+                    has_pop_culture = provencal
+                    has_pop_culture = burgundian
+                }
+            }
+            literacy = 0.44
+        }
+        any_pop = {
+            limit = {
+                OR = {
+                    has_pop_culture = irish
+                    has_pop_culture = sephardic
+                }
+            }
+            literacy = 0.39
+        }
+        any_pop = {
+            limit = {
+                OR = {
+                    has_pop_culture = north_italian
+                    has_pop_culture = venetian
+                    has_pop_culture = english
+                    has_pop_culture = breton
+                }
+            }
+            literacy = 0.34
+        }
+        any_pop = {
+            limit = {
+                OR = {
+                    has_pop_culture = leonese
+                    has_pop_culture = catalan
+                    has_pop_culture = sardinian
+                    has_pop_culture = hungarian
+                    has_pop_culture = romanian
+                }
+            }
+            literacy = 0.29
+        }
+        any_pop = {
+            limit = {
+                OR = {
+                    has_pop_culture = portuguese
+                    has_pop_culture = south_italian
+                    has_pop_culture = basque
+                    has_pop_culture = azilian
+                    has_pop_culture = caledonian
+                    has_pop_culture = greek
+                    has_pop_culture = slovak
+                    has_pop_culture = estonian
+                    has_pop_culture = lithuanian
+                    has_pop_culture = outremer
+                }
+            }
+            literacy = 0.24
+        }
+        any_pop = {
+            limit = {
+                OR = {
+                    has_pop_culture = spanish
+                    has_pop_culture = turkish
+                    has_pop_culture = polish
+                    has_pop_culture = ukrainian
+                    has_pop_culture = boer
+                }
+            }
+            literacy = 0.19
+        }
+        any_pop = {
+            limit = {
+                OR = {
+                    has_pop_culture = brazilian
+                    has_pop_culture = empurien
+                    has_pop_culture = bulgarian
+                    has_pop_culture = serb
+                    has_pop_culture = croat
+                    has_pop_culture = ugrian
+                    has_pop_culture = russian
+                    has_pop_culture = afro-asiatic
+                }
+            }
+            literacy = 0.14
+        }
+        any_pop = {
+            limit = {
+                OR = {
+                    has_pop_culture = armenian
+                    has_pop_culture = azerbaijani
+                    has_pop_culture = mashriqi
+                    has_pop_culture = pashtun
+                    has_pop_culture = baluchi
+                    has_pop_culture = aryan
+                    has_pop_culture = misri
+                    has_pop_culture = maghrebi
+                }
+            }
+            literacy = 0.09
+        }
+        any_pop = {
+            limit = {
+                OR = {
+                    has_pop_culture = afro_brazilian
+                    has_pop_culture = afro_celtic
+                    has_pop_culture = afro_caribbean
+                    has_pop_culture = native_american_minor
+                    has_pop_culture = quechua
+                    has_pop_culture = filipino
+                    has_pop_culture = indo_aryan
+                    has_pop_culture = dravidian
+                    has_pop_culture = malagasy
+                    has_pop_culture = niger_congo_a
+                    has_pop_culture = bantu
+                }
+            }
+            literacy = 0.04
+        }
+    }
+}
